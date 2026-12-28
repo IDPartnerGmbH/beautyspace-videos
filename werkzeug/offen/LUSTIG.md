@@ -22,3 +22,13 @@ Ideen:
 - Hund der Kundin sitzt im Stuhl und bekommt die bessere Beratung.
 
 Regeln: mit Kundinnen lachen, nie über Aussehen, Alter, Figur, Herkunft oder Sprache. Gut laufende Figuren als Folge 2 und 3 weiterführen.
+
+## Serien: gleiche Idee, nur eine Kleinigkeit ändern
+
+Dem Inhaber gefällt „Bin in fünf Minuten da“ besonders. Was gut ankommt, wird zur Serie: gleicher Aufbau, gleicher Witz, nur Ausrede, Bereich oder Pointe wechseln. Pro Woche höchstens zwei Folgen derselben Serie, nie an zwei Tagen hintereinander.
+
+Serie „Zu spät“ (Folge 1: 17-lustig-fuenf-minuten):
+- Folge 2, Friseur: „Ich park nur noch schnell.“ Der Friseurin wächst inzwischen das Haar bis zum Boden.
+- Folge 3, Kosmetik: „Bin schon im Lift.“ Die Kosmetikerin schläft selbst auf der Liege, mit Maske im Gesicht.
+- Folge 4, Make-up: „Bin quasi schon da.“ Die Kundin steht dabei daheim im Bademantel.
+- Folge 5, umgekehrt: Die Kundin kommt eine Stunde zu früh und schaut durch die Scheibe zu.
