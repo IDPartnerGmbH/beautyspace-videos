@@ -7,14 +7,12 @@ Aufbau: 1) Satz, den jede kennt. 2) Pointe im Bild. 3) echtes Foto mit Aufforder
 Fertig: Pony um zwei Uhr selbst geschnitten; „Bin in fünf Minuten da“; „Mach einfach, was du willst“ und dann 47 Fotos.
 
 Ideen:
-- „Nur die Spitzen.“ Ein Millimeter fällt, die Kundin fasst sich ans Herz.
 - Frische Nägel, und jetzt die Dose öffnen / die Bankomatkarte herausziehen / den Knopf zumachen.
 - Nägel noch nass, da juckt die Nase.
 - „Ich schlaf nie ein.“ Zehn Sekunden später schnarcht die Kundin auf der Kosmetikliege.
 - Gesichtsmaske im Gesicht, der Paketbote läutet.
 - „Geht sich das noch schnell aus?“ Um 17:59.
 - Kundin sagt „super schön“ und richtet im Auto alles neu.
-- „So wie immer.“ Die Friseurin sieht die Kundin zum ersten Mal.
 - Föhn an, und genau jetzt erzählt die Kundin ihr größtes Geheimnis.
 - Friseurin geht auf Urlaub, die Kundin leidet wie bei einer Trennung.
 - Frisch vom Friseur, draußen beginnt es zu schütten.
@@ -32,3 +30,9 @@ Serie „Zu spät“ (Folge 1: 17-lustig-fuenf-minuten):
 - Folge 3, Kosmetik: „Bin schon im Lift.“ Die Kosmetikerin schläft selbst auf der Liege, mit Maske im Gesicht.
 - Folge 4, Make-up: „Bin quasi schon da.“ Die Kundin steht dabei daheim im Bademantel.
 - Folge 5, umgekehrt: Die Kundin kommt eine Stunde zu früh und schaut durch die Scheibe zu.
+
+Neujahr (28-lustig-neues-jahr-gleich) zählt als Folge 2, die Folgen darüber rücken nach.
+
+Zu Feiertagen immer eigene Clips machen (wie 24 bis 28): vorher „noch schnell ein Termin“, danach „alles anders“ und doch gleich. Nächste Anlässe: Valentinstag, Ballsaison, Muttertag, Ostern, Maturaball, Hochzeitssaison, Weihnachten.
+
+Hinweis: Die Szene mit langen Nägeln und Bankkarte ergab drei Hände im Bild. Neu versuchen mit nur einer Hand im Bild.
