@@ -37,21 +37,22 @@ def video(prompt, dauer, ziel):
     if not fund: sys.exit("Kein Video erhalten: " + r.stdout[:600] + r.stderr)
     open(ziel, "wb").write(base64.b64decode(fund[0]))
 
-job = json.load(open(sys.argv[1])); t = tempfile.mkdtemp(); dauer = job.get("dauer", 6)
-roh = job.get("roh") or f"{t}/roh.mp4"
-for i, x in enumerate(job["texte"]): tafel(f"{t}/{i}.png", x["zeilen"], x.get("gold"))
-if not job.get("roh"): video(job["prompt"], dauer, roh)
-fc, letzt, von = "[0]scale=1080:1920:flags=lanczos,setsar=1[v]", "v", 0
-for i, x in enumerate(job["texte"]):
-    fc += f";[{letzt}][{i+1}]overlay=enable='gte(t,{von})*lt(t,{x['bis'] if i < len(job['texte'])-1 else 99})'[o{i}]"; letzt, von = f"o{i}", x["bis"]
-extra = []
-if job.get("foto"):
-    n, start = len(job["texte"]) + 1, job["texte"][-2]["bis"]
-    extra = ["-loop", "1", "-framerate", "24", "-t", str(dauer), "-i", f"{ROOT}/{job['foto']}"]
-    fc = (f"[{n}]scale=1188:2112:force_original_aspect_ratio=increase:flags=lanczos,crop=1188:2112:(iw-1188)*{job.get('foto_mitte', 0.5)}:0,"
-          f"crop=1080:1920:'108*max(0,t-{start})/{dauer-start}':96,setsar=1[f];" + fc.replace("[v];", "[r];[r][f]overlay=enable='gte(t," + str(start) + ")':eof_action=pass[v];", 1))
-aus = f"{ROOT}/{job['name']}.mp4"
-subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", roh] + [a for i in range(len(job["texte"])) for a in ("-i", f"{t}/{i}.png")] + extra + ["-filter_complex", fc + f";[{letzt}]format=yuv420p[z]", "-map", "[z]", "-map", "0:a?", "-t", str(dauer), "-c:v", "libx264", "-crf", "18", "-preset", "fast", "-r", "24", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", aus], check=True)
-bogen = f"/tmp/{job['name']}-bogen.png"
-subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", aus, "-vf", f"fps=1,scale=360:-1,tile={dauer}x1", "-frames:v", "1", bogen], check=True)
-print("fertig:", aus, "| Kontaktbogen:", bogen, "| Rohvideo:", roh)
+if __name__ == "__main__":
+    job = json.load(open(sys.argv[1])); t = tempfile.mkdtemp(); dauer = job.get("dauer", 6)
+    roh = job.get("roh") or f"{t}/roh.mp4"
+    for i, x in enumerate(job["texte"]): tafel(f"{t}/{i}.png", x["zeilen"], x.get("gold"))
+    if not job.get("roh"): video(job["prompt"], dauer, roh)
+    fc, letzt, von = "[0]scale=1080:1920:flags=lanczos,setsar=1[v]", "v", 0
+    for i, x in enumerate(job["texte"]):
+        fc += f";[{letzt}][{i+1}]overlay=enable='gte(t,{von})*lt(t,{x['bis'] if i < len(job['texte'])-1 else 99})'[o{i}]"; letzt, von = f"o{i}", x["bis"]
+    extra = []
+    if job.get("foto"):
+        n, start = len(job["texte"]) + 1, job["texte"][-2]["bis"]
+        extra = ["-loop", "1", "-framerate", "24", "-t", str(dauer), "-i", f"{ROOT}/{job['foto']}"]
+        fc = (f"[{n}]scale=1188:2112:force_original_aspect_ratio=increase:flags=lanczos,crop=1188:2112:(iw-1188)*{job.get('foto_mitte', 0.5)}:0,"
+              f"crop=1080:1920:'108*max(0,t-{start})/{dauer-start}':96,setsar=1[f];" + fc.replace("[v];", "[r];[r][f]overlay=enable='gte(t," + str(start) + ")':eof_action=pass[v];", 1))
+    aus = f"{ROOT}/{job['name']}.mp4"
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", roh] + [a for i in range(len(job["texte"])) for a in ("-i", f"{t}/{i}.png")] + extra + ["-filter_complex", fc + f";[{letzt}]format=yuv420p[z]", "-map", "[z]", "-map", "0:a?", "-t", str(dauer), "-c:v", "libx264", "-crf", "18", "-preset", "fast", "-r", "24", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", aus], check=True)
+    bogen = f"/tmp/{job['name']}-bogen.png"
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", aus, "-vf", f"fps=1,scale=360:-1,tile={dauer}x1", "-frames:v", "1", bogen], check=True)
+    print("fertig:", aus, "| Kontaktbogen:", bogen, "| Rohvideo:", roh)
