@@ -1,0 +1,179 @@
+{
+ "video": "Vertical 9:16 photorealistic comedy scene, 7 seconds, one continuous static medium shot in a bright modern European hair salon with two styling chairs. In the empty second chair sits a large potted cactus wearing a black hairdressing cape. A woman hair stylist in her thirties, black apron, very seriously combs the air around the cactus, then carefully sprays it with a water spray bottle and turns the chair slightly to check the look in the mirror. In the last two seconds she stops and looks straight into the camera, completely deadpan. Natural soft daylight, warm neutral colours with blush and green accents, real skin texture, subtle handheld realism. Only natural salon sounds: hair dryer in the distance, spray bottle. No dialogue, no music, no text, no logos, no captions.",
+ "bilder": {
+  "a": "A living room that doubles as an improvised nail studio: a woman nail artist in her thirties stands between sofa and dining table holding a nail lamp and a laundry basket, looking slightly overwhelmed but amused.",
+  "b": "A man on a sofa in a living room, eating crisps extremely carefully and quietly with a finger on his lips, while in the background a beautician treats a client lying on a folding massage table.",
+  "c": "A full laundry drying rack with socks and towels standing directly next to a folding beauty treatment bed in a cosy living room, a client on the bed looking sideways at the socks. Fully clothed, blanket over her.",
+  "d": "A relaxed woman nail artist in her thirties at a tidy professional manicure desk in a bright shared beauty studio, smiling while working on a client's hands, seen from the side."
+ },
+ "sprachen": {
+  "de": {
+   "hook": "Der zweite Stuhl?<br>Ist besetzt.",
+   "schluss": "Vermiete ihn lieber<br>an Profis.",
+   "folien": [
+    {
+     "typ": "cover",
+     "pos": "50% 22%",
+     "bild": "a",
+     "h": "5 Zeichen, dass dein Business aus dem Wohnzimmer rausmuss",
+     "sub": "Wie viele hast du?"
+    },
+    {
+     "typ": "foto",
+     "bild": "b",
+     "h": "1. Deine Familie isst Chips nur noch lautlos.",
+     "sub": "Weil nebenan gerade ein Termin läuft."
+    },
+    {
+     "typ": "foto",
+     "bild": "c",
+     "h": "2. Deine Kundin kennt deine Socken.",
+     "sub": "Der Wäscheständer steht immer im Bild."
+    },
+    {
+     "typ": "text",
+     "h": "Und dann noch:",
+     "liste": [
+      "3. Du räumst länger auf, als du arbeitest.",
+      "4. Es klingelt, und du weißt nicht: Paket oder Kundin?",
+      "5. Feierabend heißt bei dir: Liege zusammenklappen."
+     ]
+    },
+    {
+     "typ": "ende",
+     "bild": "d",
+     "h": "Ab 3 Punkten brauchst du einen Platz.",
+     "sub": "Wie viele treffen auf dich zu?"
+    }
+   ],
+   "text_reel": "Der zweite Stuhl ist besetzt. Sehr ruhiger Kunde, trinkt wenig, gibt aber auch kein Trinkgeld. 🌵\n\nSteht bei dir auch ein Platz leer? Auf BeautySpaceBooking kannst du ihn an selbstständige Profis vermieten.\n\n👉 beautyspacebooking.com/de\n\nWas steht bei dir gerade auf dem leeren Stuhl? Ehrlich.\n\nVideo mit KI erstellt.\n\n#Stuhlmiete #Friseursalon #SalonInhaberin",
+   "text_karussell": "Nummer 5 ist der Klassiker. 👉\n\nArbeitest du daheim oder kommst du gerade raus aus der Phase? Zähl mit und schreib deine Punktzahl in die Kommentare.\n\nEinen Arbeitsplatz für deine Termine findest du hier:\n👉 beautyspacebooking.com/de\n\nBilder mit KI erstellt.\n\n#BeautySelbstständig #KosmetikraumMieten #Nageldesignerin"
+  },
+  "en": {
+   "hook": "The second chair?<br>It’s taken.",
+   "schluss": "Rent it out<br>to a pro instead.",
+   "folien": [
+    {
+     "typ": "cover",
+     "pos": "50% 22%",
+     "bild": "a",
+     "h": "5 signs your business has outgrown your living room",
+     "sub": "How many have you got?"
+    },
+    {
+     "typ": "foto",
+     "bild": "b",
+     "h": "1. Your family has learned to eat crisps in silence.",
+     "sub": "Because there’s an appointment going on next door."
+    },
+    {
+     "typ": "foto",
+     "bild": "c",
+     "h": "2. Your client knows your socks.",
+     "sub": "The drying rack is always in the picture."
+    },
+    {
+     "typ": "text",
+     "h": "And also:",
+     "liste": [
+      "3. You spend longer tidying up than working.",
+      "4. The doorbell rings: parcel or client?",
+      "5. Finishing work means folding up the treatment bed."
+     ]
+    },
+    {
+     "typ": "ende",
+     "bild": "d",
+     "h": "3 or more? You need a space.",
+     "sub": "How many apply to you?"
+    }
+   ],
+   "text_reel": "The second chair is taken. Very quiet client. Doesn’t drink much, doesn’t tip either. 🌵\n\nGot an empty chair too? List it on BeautySpaceBooking and rent it out to independent beauty pros.\n\n👉 beautyspacebooking.com/en\n\nWhat’s sitting in your empty chair right now? Be honest.\n\nVideo made with AI.\n\n#SalonOwner #ChairRental #HairSalon"
+  },
+  "es": {
+   "hook": "¿El segundo sillón?<br>Está ocupado.",
+   "schluss": "Mejor alquílalo<br>a profesionales.",
+   "folien": [
+    {
+     "typ": "cover",
+     "pos": "50% 22%",
+     "bild": "a",
+     "h": "5 señales de que tu negocio ya no cabe en el salón de casa",
+     "sub": "¿Cuántas tienes?"
+    },
+    {
+     "typ": "foto",
+     "bild": "b",
+     "h": "1. Tu familia ha aprendido a comer patatas sin hacer ruido.",
+     "sub": "Porque al lado hay una clienta."
+    },
+    {
+     "typ": "foto",
+     "bild": "c",
+     "h": "2. Tu clienta ya conoce tus calcetines.",
+     "sub": "El tendedero siempre está a la vista."
+    },
+    {
+     "typ": "text",
+     "h": "Y además:",
+     "liste": [
+      "3. Tardas más en recoger que en trabajar.",
+      "4. Suena el timbre: ¿paquete o clienta?",
+      "5. Acabar la jornada es plegar la camilla."
+     ]
+    },
+    {
+     "typ": "ende",
+     "bild": "d",
+     "h": "¿3 o más? Necesitas un espacio.",
+     "sub": "¿Cuántas te pasan a ti?"
+    }
+   ],
+   "text_reel": "El segundo sillón está ocupado. Cliente muy tranquilo, bebe poco y no deja propina. 🌵\n\n¿Tú también tienes un puesto vacío? En BeautySpaceBooking puedes alquilarlo a profesionales autónomos.\n\n👉 beautyspacebooking.com/es\n\n¿Qué hay ahora mismo en tu sillón vacío? Sé sincera.\n\nVídeo creado con IA.\n\n#AlquilerDeSillón #Peluquería #SalónDeBelleza",
+   "text_karussell": "La número 5 es un clásico. 👉\n\n¿Trabajas en casa? Cuenta cuántas te pasan y escríbelo en los comentarios.\n\nEncuentra un espacio para tus citas:\n👉 beautyspacebooking.com/es\n\nImágenes creadas con IA.\n\n#AutónomasBeauty #AlquilerDeCabina #Manicurista"
+  },
+  "pl": {
+   "hook": "Drugi fotel?<br>Zajęty.",
+   "schluss": "Lepiej wynajmij go<br>profesjonalistom.",
+   "folien": [
+    {
+     "typ": "cover",
+     "pos": "50% 22%",
+     "bild": "a",
+     "h": "5 znaków, że Twój biznes wyrósł z domowego salonu",
+     "sub": "Ile masz u siebie?"
+    },
+    {
+     "typ": "foto",
+     "bild": "b",
+     "h": "1. Rodzina nauczyła się jeść chipsy bezgłośnie.",
+     "sub": "Bo obok trwa wizyta."
+    },
+    {
+     "typ": "foto",
+     "bild": "c",
+     "h": "2. Klientka zna już Twoje skarpetki.",
+     "sub": "Suszarka z praniem zawsze stoi obok."
+    },
+    {
+     "typ": "text",
+     "h": "A do tego:",
+     "liste": [
+      "3. Sprzątasz dłużej, niż pracujesz.",
+      "4. Dzwonek do drzwi: paczka czy klientka?",
+      "5. Koniec pracy to składanie łóżka do zabiegów."
+     ]
+    },
+    {
+     "typ": "ende",
+     "bild": "d",
+     "h": "3 lub więcej? Potrzebujesz miejsca.",
+     "sub": "Ile punktów pasuje do Ciebie?"
+    }
+   ],
+   "text_reel": "Drugi fotel jest zajęty. Klient bardzo spokojny, mało pije, ale napiwków też nie daje. 🌵\n\nTeż masz wolne stanowisko? Na BeautySpaceBooking możesz je wynająć niezależnym specjalistom.\n\n👉 beautyspacebooking.com/pl\n\nCo stoi teraz na Twoim pustym fotelu? Szczerze.\n\nWideo stworzone przez AI.\n\n#WynajemFotela #SalonFryzjerski #BranżaBeauty",
+   "text_karussell": "Numer 5 to klasyk. 👉\n\nPracujesz w domu? Policz swoje punkty i napisz wynik w komentarzu.\n\nMiejsce na swoje wizyty znajdziesz tutaj:\n👉 beautyspacebooking.com/pl\n\nZdjęcia stworzone przez AI.\n\n#StylistkaPaznokci #WynajemGabinetu #BranżaBeauty"
+  }
+ },
+ "hook_oben": 1240
+}

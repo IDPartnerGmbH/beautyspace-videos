@@ -1,0 +1,210 @@
+{
+ "video": "Vertical 9:16 photorealistic comedy scene, 7 seconds, one continuous static wide full-length side view in a small cosy European apartment living room. Clearly visible in the centre at full length: a household ironing board with a bright patterned cover and thin crossed metal legs, standing at normal height, used as an improvised beauty treatment bed. A fully dressed adult woman in jeans and a sweater, with a white towel headband and a cosmetic face mask, lies stiffly on top of the narrow ironing board, arms and legs hanging slightly over the edges, no blanket. A clothes iron stands upright next to her feet on the board. A beautician in her thirties in a white tunic stands behind the board and calmly applies cream to her face with a brush. The board wobbles slightly, the client grips its edges with wide eyes. In the last two seconds the beautician looks straight into the camera, completely deadpan. Nobody falls. All heads are in the vertical middle of the frame; the top quarter shows only plain wall, the bottom quarter only floor and the metal legs. Natural soft daylight, warm neutral colours with blush and green accents. Only natural sounds: squeaking ironing board. No dialogue, no music, no text, no logos, no captions.",
+ "bilder": {
+  "a": "A woman beautician in her thirties in a cosy apartment writes in an open notebook at a table on a winter evening, a cup of tea and nail polish bottles beside her, a few warm fairy lights in the background, hopeful smile. The notebook pages show no legible text.",
+  "b": "A woman switches off the light in a tidy beauty treatment room at the end of the working day, coat already on and bag over her shoulder, relaxed smile.",
+  "c": "Close view of a desk with a calculator, a simple blank notebook, a pen, small cosmetic jars and brushes, a woman's hands calculating. No legible text.",
+  "d": "A tidy bright beauty treatment room with a white treatment bed, fresh towels, a plant and a large window, nobody in the picture."
+ },
+ "sprachen": {
+  "de": {
+   "hook": "„Die Liege<br>kommt noch.“",
+   "schluss": "2027 lieber mit<br>richtigem Platz.",
+   "folien": [
+    {
+     "typ": "cover",
+     "bild": "a",
+     "h": "3 Vorsätze für dein Beauty-Business 2027",
+     "sub": "Kein Fitnessstudio dabei."
+    },
+    {
+     "typ": "foto",
+     "bild": "b",
+     "h": "1. Feierabend, der auch einer ist.",
+     "sub": "Licht aus, Tür zu, heimgehen. Das Wohnzimmer ist wieder Wohnzimmer."
+    },
+    {
+     "typ": "foto",
+     "bild": "c",
+     "h": "2. Preise neu rechnen.",
+     "sub": "Material, Zeit, Miete, Steuern: Was bleibt dir pro Termin wirklich?"
+    },
+    {
+     "typ": "text",
+     "h": "3. Einen Platz ausprobieren.",
+     "bloecke": [
+      [
+       "Klein anfangen",
+       "Viele Plätze kannst du je nach Angebot tageweise mieten."
+      ],
+      [
+       "Termine bündeln",
+       "Leg deine Kundinnen auf ein oder zwei feste Tage."
+      ],
+      [
+       "Dann entscheiden",
+       "Passt es, buchst du mehr. Passt es nicht, suchst du weiter."
+      ]
+     ]
+    },
+    {
+     "typ": "ende",
+     "bild": "d",
+     "h": "Welcher Vorsatz ist deiner?",
+     "sub": "Schreib uns 1, 2 oder 3."
+    }
+   ],
+   "text_reel": "„Die Liege kommt noch.“ Seit März. 🫠\n\nFür 2027 gibt es eine bessere Lösung: einen Platz mieten, an dem die Liege schon steht. Die Ausstattung siehst du im Inserat.\n\n👉 beautyspacebooking.com/de\n\nWas war deine kreativste Notlösung? Erzähl!\n\nGuten Rutsch! 🎆\n\nVideo mit KI erstellt.\n\n#Kosmetikerin #KosmetikraumMieten #BeautySelbstständig",
+   "text_karussell": "Neues Jahr, neuer Plan. 👉\n\nWelchen Vorsatz nimmst du mit: 1, 2 oder 3? Schreib’s in die Kommentare und speichere dir die Liste für Jänner.\n\n👉 beautyspacebooking.com/de\n\nBilder mit KI erstellt.\n\n#Vorsätze2027 #BeautyBusiness #BeautySelbstständig"
+  },
+  "en": {
+   "hook": "“The treatment bed<br>is on its way.”",
+   "schluss": "2027: time for<br>a proper space.",
+   "folien": [
+    {
+     "typ": "cover",
+     "bild": "a",
+     "h": "3 resolutions for your beauty business in 2027",
+     "sub": "No gym involved."
+    },
+    {
+     "typ": "foto",
+     "bild": "b",
+     "h": "1. Finish work and actually be finished.",
+     "sub": "Lights off, door closed, go home. Your living room is a living room again."
+    },
+    {
+     "typ": "foto",
+     "bild": "c",
+     "h": "2. Redo your prices.",
+     "sub": "Products, time, rent, taxes: what do you really keep per appointment?"
+    },
+    {
+     "typ": "text",
+     "h": "3. Try out a space.",
+     "bloecke": [
+      [
+       "Start small",
+       "Many spaces can be rented by the day, depending on the listing."
+      ],
+      [
+       "Group your appointments",
+       "Put your clients on one or two fixed days."
+      ],
+      [
+       "Then decide",
+       "If it works, book more. If not, keep looking."
+      ]
+     ]
+    },
+    {
+     "typ": "ende",
+     "bild": "d",
+     "h": "Which one is yours?",
+     "sub": "Comment 1, 2 or 3."
+    }
+   ]
+  },
+  "es": {
+   "hook": "«La camilla<br>está de camino.»",
+   "schluss": "En 2027, mejor con<br>un espacio de verdad.",
+   "folien": [
+    {
+     "typ": "cover",
+     "bild": "a",
+     "h": "3 propósitos para tu negocio beauty en 2027",
+     "sub": "Y ninguno es el gimnasio."
+    },
+    {
+     "typ": "foto",
+     "bild": "b",
+     "h": "1. Terminar la jornada de verdad.",
+     "sub": "Luz apagada, puerta cerrada y a casa. Tu casa vuelve a ser tu casa."
+    },
+    {
+     "typ": "foto",
+     "bild": "c",
+     "h": "2. Recalcular tus precios.",
+     "sub": "Material, tiempo, alquiler, impuestos: ¿cuánto te queda por cita?"
+    },
+    {
+     "typ": "text",
+     "h": "3. Probar un espacio.",
+     "bloecke": [
+      [
+       "Empieza poco a poco",
+       "Muchos espacios se alquilan por días, según el anuncio."
+      ],
+      [
+       "Agrupa tus citas",
+       "Reúne a tus clientas en uno o dos días fijos."
+      ],
+      [
+       "Decide después",
+       "Si te encaja, reserva más. Si no, sigue buscando."
+      ]
+     ]
+    },
+    {
+     "typ": "ende",
+     "bild": "d",
+     "h": "¿Cuál es el tuyo?",
+     "sub": "Escríbenos 1, 2 o 3."
+    }
+   ],
+   "text_reel": "«La camilla está de camino.» Desde marzo. 🫠\n\nPara 2027 hay una solución mejor: alquilar un espacio donde la camilla ya está. El equipamiento lo ves en cada anuncio.\n\n👉 beautyspacebooking.com/es\n\n¿Cuál ha sido tu apaño más creativo? ¡Cuéntanos!\n\n¡Feliz año nuevo! 🎆\n\nVídeo creado con IA.\n\n#Esteticista #AlquilerDeCabina #AutónomasBeauty",
+   "text_karussell": "Año nuevo, plan nuevo. 👉\n\n¿Con cuál te quedas: 1, 2 o 3? Escríbelo en los comentarios y guarda la lista para enero.\n\n👉 beautyspacebooking.com/es\n\nImágenes creadas con IA.\n\n#Propósitos2027 #NegocioBeauty #AutónomasBeauty"
+  },
+  "pl": {
+   "hook": "„Łóżko do zabiegów<br>już jedzie.”",
+   "schluss": "W 2027 lepiej<br>w prawdziwym gabinecie.",
+   "folien": [
+    {
+     "typ": "cover",
+     "bild": "a",
+     "h": "3 postanowienia dla Twojego biznesu beauty na 2027",
+     "sub": "Bez siłowni."
+    },
+    {
+     "typ": "foto",
+     "bild": "b",
+     "h": "1. Kończyć pracę naprawdę.",
+     "sub": "Światło zgaszone, drzwi zamknięte, do domu. Dom znów jest domem."
+    },
+    {
+     "typ": "foto",
+     "bild": "c",
+     "h": "2. Przeliczyć ceny.",
+     "sub": "Materiały, czas, czynsz, podatki: ile naprawdę zostaje Ci z wizyty?"
+    },
+    {
+     "typ": "text",
+     "h": "3. Wypróbować stanowisko.",
+     "bloecke": [
+      [
+       "Zacznij od małego",
+       "Wiele miejsc wynajmiesz na dni, zależnie od oferty."
+      ],
+      [
+       "Zbierz wizyty",
+       "Umów klientki na jeden lub dwa stałe dni."
+      ],
+      [
+       "Potem zdecyduj",
+       "Pasuje? Rezerwujesz więcej. Nie pasuje? Szukasz dalej."
+      ]
+     ]
+    },
+    {
+     "typ": "ende",
+     "bild": "d",
+     "h": "Które postanowienie jest Twoje?",
+     "sub": "Napisz 1, 2 lub 3."
+    }
+   ],
+   "text_reel": "„Łóżko do zabiegów już jedzie.” Od marca. 🫠\n\nNa 2027 jest lepsze rozwiązanie: wynajmij miejsce, w którym łóżko już stoi. Wyposażenie sprawdzisz w ogłoszeniu.\n\n👉 beautyspacebooking.com/pl\n\nJaka była Twoja najbardziej kreatywna prowizorka? Opowiedz!\n\nSzczęśliwego Nowego Roku! 🎆\n\nWideo stworzone przez AI.\n\n#Kosmetolog #WynajemGabinetu #BranżaBeauty",
+   "text_karussell": "Nowy rok, nowy plan. 👉\n\nKtóre postanowienie wybierasz: 1, 2 czy 3? Napisz w komentarzu i zapisz listę na styczeń.\n\n👉 beautyspacebooking.com/pl\n\nZdjęcia stworzone przez AI.\n\n#Postanowienia2027 #BiznesBeauty #BranżaBeauty"
+  }
+ },
+ "hook_oben": 1240
+}

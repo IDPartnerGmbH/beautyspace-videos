@@ -1,2 +1,0 @@
-cd "$(dirname "$0")/.."
-for l in de en es pl; do ffmpeg -v error -y -i quellen/szene.mp4 -loop 1 -t 7 -i quellen/$l-a.png -loop 1 -t 7 -i quellen/$l-b.png -loop 1 -t 7 -i quellen/$l-u.png -filter_complex "[0:v]scale=1080:1920:flags=lanczos[v];[1:v]format=rgba,fade=out:st=2.0:d=0.2:alpha=1[a];[2:v]format=rgba,fade=in:st=5.1:d=0.25:alpha=1[b];[v][a]overlay=enable='lt(t,2.25)'[x];[x][b]overlay=enable='gte(t,5.1)'[y];[y][3:v]overlay" -t 7 -c:v libx264 -crf 18 -preset veryfast -pix_fmt yuv420p -c:a aac -movflags +faststart $l/reel.mp4 & done; wait
