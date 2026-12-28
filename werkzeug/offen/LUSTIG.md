@@ -36,3 +36,5 @@ Neujahr (28-lustig-neues-jahr-gleich) zählt als Folge 2, die Folgen darüber r�
 Zu Feiertagen immer eigene Clips machen (wie 24 bis 28): vorher „noch schnell ein Termin“, danach „alles anders“ und doch gleich. Nächste Anlässe: Valentinstag, Ballsaison, Muttertag, Ostern, Maturaball, Hochzeitssaison, Weihnachten.
 
 Hinweis: Die Szene mit langen Nägeln und Bankkarte ergab drei Hände im Bild. Neu versuchen mit nur einer Hand im Bild.
+
+Metricool-Tags: Jeder neue Beitrag bekommt beim Einplanen im Feld brandTags genau einen Tag: „Selbstständige“, „Angestellte“, „Lustig“ oder „Echte Mieterin“. Im Wochenbericht die vier Gruppen vergleichen. Keine weiteren Tags anlegen.
