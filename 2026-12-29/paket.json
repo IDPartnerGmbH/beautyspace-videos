@@ -1,0 +1,80 @@
+{
+ "video": "Vertical 9:16 photorealistic deadpan comedy scene, 7 seconds, one continuous static wide full-length shot in a bright modern fitness studio with light wooden floor, plain light wall and large windows on one side. In place of people, five large inflatable exercise balls in white, grey and lime green sit neatly on five dark yoga mats arranged in two rows, each ball wearing a small terry sweatband stretched around its upper part and with a folded towel and a water bottle beside its mat. No other people. A studio owner, a woman in her forties in a plain black t-shirt and black leggings with a tied-back ponytail, stands behind the balls in the centre of the frame, leading the class seriously: she claps twice to encourage them, then leans over and carefully corrects the position of one ball with both hands, gives it an approving nod. In the last two seconds she straightens up, stands still and looks straight into the camera, completely deadpan, while one single ball slowly rolls off its mat. Her head is in the vertical middle of the frame; the top quarter shows only plain wall and ceiling, the bottom quarter only floor and mats. Natural daylight, neutral graphite, white and light wood colours with lime green accents. Only natural sounds: two claps, soft rubber squeak. No dialogue, no music, no text, no logos, no captions.",
+ "bilder": {
+  "a": "Wide shot: a personal trainer in his thirties in a dark rain jacket holds an umbrella over a woman client in sportswear who is doing a squat on a yoga mat on wet grass in a grey winter city park, both adults, both keeping a serious determined face, heavy rain, puddles. Slightly comical.",
+  "b": "In a small living room a woman personal trainer in sportswear and her adult male client in a t-shirt and jogging trousers push a heavy grey sofa aside together, a coffee table already stands upended against the wall, a rolled-up yoga mat lies on the floor. Slightly comical effort in their faces, full heads visible with space above.",
+  "c": "Rear view into the open boot of a small plain car in a city street, crammed full with rolled yoga mats, kettlebells, resistance bands, a foam roller and a large lime green exercise ball that is about to fall out. A woman in sportswear holds the ball back with one hand, amused resigned look, full head visible. No car brand badge, no licence plate visible.",
+  "d": "A bright empty training room with light wooden floor, a mirror wall, neatly stacked dark mats, a few dumbbells on a rack and large windows, nobody in the picture."
+ },
+ "sprachen": {
+  "de": {
+   "hook": "Dienstag, 14 Uhr. Der Kurs läuft.",
+   "schluss": "Leere Stunden?<br>Vermiete sie.<small>Neu: in Wien und ganz Österreich</small>",
+   "folien": [
+    {
+     "typ": "cover",
+     "bild": "a",
+     "h": "5 Zeichen, dass du einen Trainingsraum brauchst",
+     "sub": "Nummer 4 fährt immer mit.",
+     "pos": "50% 46%",
+     "px": 66
+    },
+    {
+     "typ": "foto",
+     "bild": "b",
+     "nr": "1",
+     "h": "Zum Aufwärmen wird das Sofa verschoben.",
+     "sub": "Dann der Couchtisch.<br>Dann seid ihr eigentlich schon fertig.",
+     "pos": "50% 38%"
+    },
+    {
+     "typ": "text",
+     "bloecke": [
+      [
+       "2",
+       "Der Wetterbericht macht deinen Stundenplan.",
+       "Sonne: Training im Park.<br>Regen: absagen und verschieben."
+      ],
+      [
+       "3",
+       "Die Nachbarn kennen deine Playlist.",
+       "Und beim Seilspringen klopfen sie den Takt mit."
+      ]
+     ]
+    },
+    {
+     "typ": "foto",
+     "bild": "c",
+     "nr": "4",
+     "h": "Dein Kofferraum ist der Geräteraum.",
+     "sub": "Der Wocheneinkauf fährt auf dem Beifahrersitz."
+    },
+    {
+     "typ": "text",
+     "bloecke": [
+      [
+       "5",
+       "„Wo kann ich mich umziehen?“",
+       "Und du sagst: „Ähm.“"
+      ],
+      [
+       "Neu",
+       "Trainiere selbstständig mit deiner eigenen Gruppe.",
+       "Wir haben gerade gestartet, in Wien und in ganz Österreich. Registrieren ist für dich kostenlos. Warte nicht!"
+      ]
+     ]
+    },
+    {
+     "typ": "ende",
+     "bild": "d",
+     "h": "Wie viele treffen auf dich zu?",
+     "sub": "Schreib uns deine Zahl: 1 bis 5."
+    }
+   ],
+   "text_reel": "Volle Konzentration. Null Beschwerden. Leider auch null Umsatz. 🫠\n\nAm Nachmittag trainieren bei dir nur die Bälle? Dann vermiete genau diese Stunden an Trainerinnen und Trainer. Zeiten, Preis und Regeln bestimmst du. Keine Provision auf Buchungen.\n\n🚀 Wir haben gerade gestartet, in Wien und in ganz Österreich. Warte nicht: Stell deinen Raum jetzt ein und sei eines der ersten Studios.\n\n👉 trainingsraummieten.at\n\nWann ist es bei dir im Studio am ruhigsten? Schreib’s in die Kommentare.\n\nVideo mit KI erstellt.\n\n#StudioVermieten #TrainingsraumVermieten #TrainingsraumWien #Pilatesstudio #Österreich",
+   "text_karussell": "Bei wie vielen hast du genickt? 😅\n\nSchreib deine Zahl in die Kommentare und schick den Beitrag an jemanden, dessen Kofferraum auch so aussieht.\n\n💪 Du willst selbstständig mit deiner eigenen Gruppe trainieren? Dafür brauchst du kein eigenes Studio, nur einen Raum für die Stunden, die du wirklich brauchst.\n\n🚀 trainingsraummieten.at ist neu, in Wien und in ganz Österreich. Wir haben gerade erst gestartet. Registriere dich kostenlos und sei von Anfang an dabei. Du hast selbst einen Raum? Dann stell ihn gleich ein.\n\n👉 trainingsraummieten.at\n\nBilder mit KI erstellt.\n\n#PersonalTrainer #Trainerleben #TrainingsraumWien #Yogalehrerin #Österreich",
+   "hook_px": 42
+  }
+ },
+ "schluss_oben": 1200
+}

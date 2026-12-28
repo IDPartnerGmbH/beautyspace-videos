@@ -1,0 +1,32 @@
+# trainingsraummieten.at: tägliche Beiträge
+
+Dieser Zweig (`trainingsraummieten`) gehört nur zu trainingsraummieten.at. Die Zweige `main` und `beautyspacebooking` gehören zu anderen Marken und werden hier nie angefasst. Diese Ablage ist öffentlich: keine Zahlen aus Statistik oder Werbung, keine Kontaktdaten.
+
+## Paket bauen
+1. `<tag>/paket.json` schreiben (Vorlage: letzter Tag). Felder: `video` (Szene, englisch), `bilder` (Name: Beschreibung), `sprachen.de` mit `hook`, `schluss`, `folien`, `text_reel`, `text_karussell`. Optional `hook_oben`, `schluss_oben` (Pixel von oben), `hook_px`, `schluss_px`.
+2. `python3 werkzeug/paket.py <tag>`. Meldet das Werkzeug OVERLAP: Text kürzen oder verkleinern.
+3. `quellen/kontrolle-*.jpg` und alle Folien einzeln ansehen: Köpfe nicht angeschnitten, Hände natürlich, Witz ohne Ton verständlich, Text verdeckt kein Gesicht, keine Markenzeichen (auch auf Schuhen, Kleidung, Autos). `pos` verschiebt den Bildausschnitt.
+4. Auf diesen Zweig pushen und Links mit Commit-Nummer verwenden.
+
+## Kanäle und Uhrzeiten (Europe/Vienna), nur Deutsch
+Metricool-Marke 9367931, Instagram und Facebook. 12:30 Karussell, 18:00 Reel. TikTok, sobald es verbunden ist (nur Reel).
+
+## Aussehen
+- Graphit #17181c, Limette #c6f432, auf Limette nur dunkle Schrift. Überschriften Archivo, Text Inter. Macht das Werkzeug.
+- Immer der volle Name trainingsraummieten.at, nie abgekürzt. Das T-Logo NIE neben dem Namen. Ab und zu darf es allein auf einer Folie stehen (`"logo":"T"`), der Name muss im Beitrag trotzdem vorkommen.
+- Karussell: Text mittig, mindestens 140 Pixel Rand links und rechts (Instagram schneidet Seiten ab).
+- Reel: Webadresse vom ersten bis zum letzten Bild bei 285 Pixel. Alles Wichtige zwischen 240 und 1680 Pixel (Zuschnitt im Profil). Aufhänger am besten in einer Zeile; Köpfe im Video unterhalb von 490 Pixel.
+
+## Inhalt
+- Reel: 7 Sekunden, eine Szene, trockener Alltagshumor, Blick in die Kamera am Schluss, keine Sprache.
+- Zielgruppen abwechseln: Studios mit leeren Stunden und Trainer. Solange keine Räume online sind, mehr für Studios.
+- Botschaft zum Start: „Wir haben gerade gestartet, in Wien und in ganz Österreich. Warte nicht.“ Nicht so tun, als gäbe es schon Räume zum Buchen.
+- Für Trainer: Sie können selbstständig mit ihrer eigenen Gruppe trainieren, ohne eigenes Studio.
+- Für Studios (Stand 28.12.2026, vor Verwendung auf der Webseite prüfen): Preis, Zeiten und Regeln bestimmen sie selbst, keine Provision auf Buchungen.
+- Karussell: 5 bis 6 Folien, eine klare Idee, am Ende eine Frage.
+- Mietpreise nur aus echten Inseraten, am selben Tag nachgesehen, mit Datum. Nichts erfinden: keine Kundenstimmen, Nutzerzahlen, Verdienst- oder Trainingserfolge, kein „nur noch X Plätze“.
+- KI-Räume nie als echtes Inserat zeigen. KI immer kennzeichnen (Text, `isAiGenerated`, TikTok `isAigc`).
+- Keine Kinder, echten Personen, fremden Marken oder Musiktitel.
+
+## Bisherige Ideen (nicht wiederholen)
+- 29.12.: Reel Kurs mit Gymnastikbällen (Studios); Karussell 5 Zeichen, dass du einen Trainingsraum brauchst (Trainer)
