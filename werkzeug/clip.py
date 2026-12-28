@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Erstellt einen Werbeclip: python3 werkzeug/clip.py job.json
-job: {"name": "02-...", "prompt": "...", "texte": [{"bis": 2.1, "zeilen": [..]}, {"bis": 6, "zeilen": [..], "gold": "..."}], "dauer": 6}"""
+job: {"name": "02-...", "prompt": "...", "texte": [{"bis": 2.1, "zeilen": [..]}, {"bis": 6, "zeilen": [..], "gold": "..."}], "dauer": 6,
+ "foto": "fotos/x.jpg", "foto_mitte": 0.5}  foto: echtes Bild unter dem letzten Text, foto_mitte: Ausschnitt 0 links bis 1 rechts"""
 import base64, json, os, subprocess, sys, tempfile
 from PIL import Image, ImageDraw, ImageFont
 H = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(H)
@@ -43,8 +44,14 @@ if not job.get("roh"): video(job["prompt"], dauer, roh)
 fc, letzt, von = "[0]scale=1080:1920:flags=lanczos,setsar=1[v]", "v", 0
 for i, x in enumerate(job["texte"]):
     fc += f";[{letzt}][{i+1}]overlay=enable='gte(t,{von})*lt(t,{x['bis'] if i < len(job['texte'])-1 else 99})'[o{i}]"; letzt, von = f"o{i}", x["bis"]
+extra = []
+if job.get("foto"):
+    n, start = len(job["texte"]) + 1, job["texte"][-2]["bis"]
+    extra = ["-loop", "1", "-framerate", "24", "-t", str(dauer), "-i", f"{ROOT}/{job['foto']}"]
+    fc = (f"[{n}]scale=1188:2112:force_original_aspect_ratio=increase:flags=lanczos,crop=1188:2112:(iw-1188)*{job.get('foto_mitte', 0.5)}:0,"
+          f"crop=1080:1920:'108*max(0,t-{start})/{dauer-start}':96,setsar=1[f];" + fc.replace("[v];", "[r];[r][f]overlay=enable='gte(t," + str(start) + ")':eof_action=pass[v];", 1))
 aus = f"{ROOT}/{job['name']}.mp4"
-subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", roh] + [a for i in range(len(job["texte"])) for a in ("-i", f"{t}/{i}.png")] + ["-filter_complex", fc + f";[{letzt}]format=yuv420p[z]", "-map", "[z]", "-map", "0:a?", "-c:v", "libx264", "-crf", "18", "-preset", "fast", "-r", "24", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", aus], check=True)
+subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", roh] + [a for i in range(len(job["texte"])) for a in ("-i", f"{t}/{i}.png")] + extra + ["-filter_complex", fc + f";[{letzt}]format=yuv420p[z]", "-map", "[z]", "-map", "0:a?", "-t", str(dauer), "-c:v", "libx264", "-crf", "18", "-preset", "fast", "-r", "24", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", aus], check=True)
 bogen = f"/tmp/{job['name']}-bogen.png"
 subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", aus, "-vf", f"fps=1,scale=360:-1,tile={dauer}x1", "-frames:v", "1", bogen], check=True)
 print("fertig:", aus, "| Kontaktbogen:", bogen, "| Rohvideo:", roh)
