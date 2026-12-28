@@ -1,0 +1,34 @@
+{
+ "name": "17-kosmetik-kind-krank",
+ "dauer": 6,
+ "prompt": "A home kitchen early in the morning. An employed beautician in a white tunic holds a thermometer in one hand and a phone to her ear with the other, a mug of tea and a teddy bear with a bandage on the table. From the phone she hears a very long sigh. She slowly lowers the phone and looks deadpan into the camera. No child is visible. Vertical smartphone comedy video, 6 seconds, photorealistic, one continuous handheld shot, natural light, ordinary generic hair or beauty salon. The joke is visible in the very first second. All people are adults. Natural sound only: no music, no speech, no on-screen text, no logos, no brand names, no children.",
+ "texte": [
+  {
+   "bis": 2.4,
+   "zeilen": [
+    "Das Kind ist krank.",
+    "Der Chef seufzt."
+   ]
+  },
+  {
+   "bis": 4.2,
+   "zeilen": [
+    "Mach dich",
+    "selbstständig.",
+    "Dann planst du."
+   ]
+  },
+  {
+   "bis": 6,
+   "zeilen": [
+    "Kosmetikraum",
+    "in Wien"
+   ],
+   "gold": "80 € am Tag"
+  }
+ ],
+ "foto": "fotos/kosmetik-hell-raum.jpg",
+ "foto_mitte": 0.45,
+ "beitrag": "Das Kind ist krank. Der Chef seufzt.\nUnd du hast ein schlechtes Gewissen. Auf beiden Seiten.\nMach dich selbstständig. Dann planst du.\nKosmetikraum in Wien: 80 € am Tag.\nSchreib uns „START“ und wir sagen dir, was frei ist.\nbeautyspace.at",
+ "titel": "Das Kind ist krank. Der Chef seufzt."
+}
