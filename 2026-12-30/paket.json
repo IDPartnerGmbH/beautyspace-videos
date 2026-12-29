@@ -1,0 +1,73 @@
+{
+ "video": "Vertical 9:16 photorealistic deadpan comedy scene, 7 seconds, one continuous static wide full-length shot, looking straight into the open doors of a small old residential lift in a plain light-coloured apartment building hallway. Inside the tiny lift cabin five adults are squeezed shoulder to shoulder in plain unbranded sportswear in black, grey and lime green: a male fitness trainer in his thirties with a short beard and a whistle around his neck in the centre front, and four adult participants, women and men of different ages, each hugging a rolled-up yoga mat. They all do tiny synchronized squats in the cramped space, bumping elbows, very serious and concentrated, the trainer counting silently with his fingers. In the last two seconds everybody stops and the trainer looks straight into the camera, completely deadpan, while the others stand frozen with their mats. The lift doors stay open the whole time. All heads are in the vertical middle of the frame, well below the upper third; the top quarter shows only plain wall above the lift doors, the bottom quarter only the tiled hallway floor. Everyone is barefoot or in plain black shoes without any marks. Natural neutral light, graphite, white and light colours with lime green accents. Only natural sounds: shuffling, soft creak of the lift. No dialogue, no music, no text, no numbers, no logos, no captions.",
+ "bilder": {
+  "a": "A bright empty fitness and yoga studio with light wooden floor and large windows in the early afternoon. In the middle a single large potted houseplant stands alone on a dark yoga mat, with a small folded towel and a plain water bottle beside it, as if it were attending a class. Nobody in the picture. Dry comical mood.",
+  "b": "Low angle view across the wooden floor of an empty bright yoga studio: a neat row of dark yoga mats lying unrolled and perfectly aligned, one lime green mat among them, long afternoon sunlight stripes, nobody in the picture.",
+  "c": "Close view of a single plain black kettlebell without any markings standing alone in the centre of a wooden studio floor in warm afternoon light, a small folded white towel draped over its handle, empty bright studio blurred in the background, nobody in the picture.",
+  "d": "An empty bright Pilates and fitness studio with a large plain round wall clock without numbers or brand, light wooden floor, a mirror wall, stacked dark mats and one lime green exercise ball in the corner, afternoon light, nobody in the picture."
+ },
+ "sprachen": {
+  "de": {
+   "hook": "Wir haben einen<br>Raum gefunden.",
+   "hook_px": 62,
+   "schluss": "Deine Gruppe<br>braucht Platz.<small>Neu: in Wien und ganz Österreich</small>",
+   "folien": [
+    {
+     "typ": "cover",
+     "bild": "a",
+     "px": 62,
+     "h": "Was dein Studio macht, wenn keiner da ist",
+     "sub": "Ein Protokoll."
+    },
+    {
+     "typ": "foto",
+     "bild": "b",
+     "nr": "13 Uhr",
+     "h": "Die Matten liegen.",
+     "sub": "Das können sie wirklich gut."
+    },
+    {
+     "typ": "text",
+     "bloecke": [
+      [
+       "14 Uhr",
+       "Der Spiegel schaut sich selbst an.",
+       "Seit einer Stunde. Er blinzelt nicht."
+      ],
+      [
+       "15 Uhr",
+       "Der Staub macht Cardio.",
+       "Offene Stunde, ohne Anmeldung."
+      ]
+     ]
+    },
+    {
+     "typ": "foto",
+     "bild": "c",
+     "nr": "16 Uhr",
+     "h": "Die Kettlebell macht Pause.",
+     "sub": "Gleich kommt der erste Satz. Seit Montag."
+    },
+    {
+     "typ": "text",
+     "bloecke": [
+      [
+       "Neu",
+       "Vermiete genau diese Stunden.",
+       "Zeiten, Preis und Regeln bestimmst du. Keine Provision auf Buchungen.<br><br>Wir haben gerade gestartet, in Wien und in ganz Österreich. <br>Warte nicht: Sei eines der ersten Studios."
+      ]
+     ]
+    },
+    {
+     "typ": "ende",
+     "bild": "d",
+     "h": "Welche Stunde ist bei dir immer leer?",
+     "px": 52,
+     "sub": "Schreib uns die Uhrzeit."
+    }
+   ],
+   "text_reel": "Zentrale Lage. Gut erreichbar. Leider nur bis zum vierten Stock. 🛗\n\nDu willst selbstständig mit deiner eigenen Gruppe trainieren? Dafür brauchst du kein eigenes Studio. Nur einen Raum, in dem alle gleichzeitig die Arme heben können.\n\n🚀 trainingsraummieten.at ist neu, in Wien und in ganz Österreich. Wir haben gerade erst gestartet. Registriere dich kostenlos und sei von Anfang an dabei.\n\n👉 trainingsraummieten.at\n\nWo war dein kuriosestes Training? Erzähl!\n\nVideo mit KI erstellt.\n\n#PersonalTrainer #Gruppentraining #TrainingsraumMieten #TrainingsraumWien #Österreich",
+   "text_karussell": "Protokoll eines ganz normalen Nachmittags. 📋\n\nAbends ist dein Studio voll, dazwischen trainiert nur der Staub? Diese Stunden kannst du vermieten: an Trainerinnen und Trainer, die einen Raum für ihre eigene Gruppe suchen. Zeiten, Preis und Regeln bestimmst du. Keine Provision auf Buchungen.\n\n🚀 Wir haben gerade gestartet, in Wien und in ganz Österreich. Warte nicht: Stell deinen Raum jetzt ein und sei eines der ersten Studios.\n\n👉 trainingsraummieten.at\n\nWelche Stunde ist bei dir immer leer? Schreib uns die Uhrzeit.\n\nBilder mit KI erstellt.\n\n#StudioVermieten #TrainingsraumVermieten #Yogastudio #Pilatesstudio #Österreich"
+  }
+ }
+}

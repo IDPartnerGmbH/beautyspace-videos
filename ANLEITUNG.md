@@ -30,3 +30,4 @@ Metricool-Marke 9367931, Instagram und Facebook. 12:30 Karussell, 18:00 Reel. Ti
 
 ## Bisherige Ideen (nicht wiederholen)
 - 29.12.: Reel Kurs mit Gymnastikbällen (Studios); Karussell 5 Zeichen, dass du einen Trainingsraum brauchst (Trainer)
+- 30.12.: Reel Gruppentraining im Aufzug (Trainer); Karussell Was dein Studio macht, wenn keiner da ist, Protokoll 13 bis 16 Uhr (Studios)
