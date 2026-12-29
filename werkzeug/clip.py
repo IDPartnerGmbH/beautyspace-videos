@@ -8,19 +8,28 @@ H = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(H)
 GRUEN, GOLD = (23, 63, 53, 255), (224, 190, 104)
 ft = lambda w, s: ImageFont.truetype(f"{H}/fonts/Barlow-{w}.ttf", s)
 
-def tafel(pfad, zeilen, gold=None):
+def tafel(pfad, zeilen, gold=None, ende=False):
+    """Ein gemeinsames Schild: Text, Goldzeile, Linie, beautyspace.at. Szene: unten links. ende=True: gross in der Bildmitte.
+    Instagram zeigt im Profil nur y 240 bis 1680, darum muss alles dazwischen liegen."""
     im = Image.new("RGBA", (1080, 1920)); d = ImageDraw.Draw(im)
-    a, b, fa, fb = "beautyspace.at", "Beauty Coworking in Wien", ft("Bold", 76), ft("SemiBold", 46)
-    w = max(d.textlength(a, font=fa), d.textlength(b, font=fb))
-    d.rounded_rectangle((70, 150, 150 + w, 330), 28, fill=GRUEN)
-    d.text((110, 214), a, font=fa, fill="white", anchor="lm"); d.text((110, 287), b, font=fb, fill=GOLD, anchor="lm")
-    f, g = ft("Bold", 82), ft("SemiBold", 62)
-    w = max([d.textlength(z, font=f) for z in zeilen] + ([d.textlength(gold, font=g)] if gold else []))
-    if w > 790: sys.exit(f"Textzeile zu lang ({w:.0f} > 790): {zeilen} {gold}")
-    y = 1480 - (92 * len(zeilen) + (82 if gold else 0) + 64)
-    d.rounded_rectangle((70, y, 158 + w, 1480), 34, fill=GRUEN); y += 32
-    for z in zeilen: d.text((114, y + 46), z, font=f, fill="white", anchor="lm"); y += 92
-    if gold: d.text((114, y + 44), gold, font=g, fill=GOLD, anchor="lm")
+    k, maxw = (1.3, 860) if ende else (1.0, 790)
+    a, b = "beautyspace.at", "Beauty Coworking in Wien"
+    if any("Beauty Coworking" in z for z in zeilen): b = None
+    breite = lambda k: max([d.textlength(z, font=ft("Bold", int(82*k))) for z in zeilen] + ([d.textlength(gold, font=ft("SemiBold", int(62*k)))] if gold else []))
+    if not ende and breite(1) > maxw: sys.exit(f"Textzeile zu lang ({breite(1):.0f} > {maxw}): {zeilen} {gold}")
+    while breite(k) > maxw: k -= 0.02
+    f, g, fa, fb = ft("Bold", int(82*k)), ft("SemiBold", int(62*k)), ft("Bold", int(60*k)), ft("SemiBold", int(38*k))
+    w = max([breite(k), d.textlength(a, font=fa)] + ([d.textlength(b, font=fb)] if b else []))
+    p, zh, gh = 44*k, 92*k, 82*k if gold else 0
+    h = 28*k + zh*len(zeilen) + gh + 30*k + 70*k + (48*k if b else 0) + 24*k
+    x0, y0 = ((1080 - w - 2*p) / 2, 960 - h/2) if ende else (70, 1500 - h)
+    d.rounded_rectangle((x0, y0, x0 + w + 2*p, y0 + h), 34, fill=GRUEN)
+    x, anker = (540, "mm") if ende else (x0 + p, "lm"); y = y0 + 28*k
+    for z in zeilen: d.text((x, y + zh/2), z, font=f, fill="white", anchor=anker); y += zh
+    if gold: d.text((x, y + gh/2 - 2*k), gold, font=g, fill=GOLD, anchor=anker); y += gh
+    y += 13*k; d.line((x0 + p, y, x0 + p + w, y), fill=GOLD, width=3); y += 17*k
+    d.text((x, y + 33*k), a, font=fa, fill="white", anchor=anker); y += 70*k
+    if b: d.text((x, y + 20*k), b, font=fb, fill=GOLD, anchor=anker)
     im.save(pfad)
 
 def video(prompt, dauer, ziel):
@@ -39,8 +48,9 @@ def video(prompt, dauer, ziel):
 
 if __name__ == "__main__":
     job = json.load(open(sys.argv[1])); t = tempfile.mkdtemp(); dauer = job.get("dauer", 6)
-    roh = job.get("roh") or f"{t}/roh.mp4"
-    for i, x in enumerate(job["texte"]): tafel(f"{t}/{i}.png", x["zeilen"], x.get("gold"))
+    os.makedirs(f"{ROOT}/roh", exist_ok=True)
+    roh = job.get("roh") or f"{ROOT}/roh/{job['name']}.mp4"   # aufheben: Schrift spaeter gratis aenderbar
+    for i, x in enumerate(job["texte"]): tafel(f"{t}/{i}.png", x["zeilen"], x.get("gold"), ende=i == len(job["texte"]) - 1 and bool(job.get("foto")))
     if not job.get("roh"): video(job["prompt"], dauer, roh)
     fc, letzt, von = "[0]scale=1080:1920:flags=lanczos,setsar=1[v]", "v", 0
     for i, x in enumerate(job["texte"]):

@@ -38,3 +38,5 @@ Zu Feiertagen immer eigene Clips machen (wie 24 bis 28): vorher „noch schnell 
 Hinweis: Die Szene mit langen Nägeln und Bankkarte ergab drei Hände im Bild. Neu versuchen mit nur einer Hand im Bild.
 
 Metricool-Tags: Jeder neue Beitrag bekommt beim Einplanen im Feld brandTags genau einen Tag: „Selbstständige“, „Angestellte“, „Lustig“ oder „Echte Mieterin“. Im Wochenbericht die vier Gruppen vergleichen. Keine weiteren Tags anlegen.
+
+Titelbild: Beim Einplanen immer setzen: videoCoverMilliseconds 1000 (erster Satz, damit man im Profil den Witz versteht). Instagram schneidet im Profil oben und unten ab, sichtbar ist nur y 240 bis 1680. Text und beautyspace.at bleiben darum immer zusammen in einem Schild, das macht clip.py von selbst. Rohvideos liegen in roh/, Aufträge in werkzeug/fertig/: Schrift ändern kostet nichts.

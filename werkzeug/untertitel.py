@@ -29,7 +29,7 @@ for i, s in enumerate(job["stuecke"]):
         fc += f";[{l}][{k}]overlay=enable='gte(t,{max(0, ab-s['von'])})*lt(t,{bis-s['von']})'[v{k}]"; l = f"v{k}"; k += 1
     fc += f";[0:a]afade=t=in:d=0.03,afade=t=out:st={d-0.05}:d=0.05[x]"
     ff(*ein, "-filter_complex", fc, "-map", f"[{l}]", "-map", "[x]", "-t", d, *X, f"{t}/{i}.mov"); teile.append(f"{t}/{i}.mov")
-e = job["ende"]; tafel(f"{t}/e.png", e["zeilen"], e.get("gold"))
+e = job["ende"]; tafel(f"{t}/e.png", e["zeilen"], e.get("gold"), ende=True)
 ff("-loop", "1", "-framerate", "30", "-t", ENDE, "-i", f"{ROOT}/{e['foto']}", "-i", f"{t}/e.png", "-f", "lavfi", "-t", ENDE, "-i", "anullsrc=r=48000:cl=stereo",
    "-filter_complex", foto(0, ENDE, e.get("mitte", .5)) + "[f];[f][1]overlay[v]", "-map", "[v]", "-map", "2:a", "-t", ENDE, *X, f"{t}/e.mov"); teile.append(f"{t}/e.mov")
 open(f"{t}/l.txt", "w").write("".join(f"file '{x}'\n" for x in teile)); ff("-f", "concat", "-safe", "0", "-i", f"{t}/l.txt", "-c", "copy", f"{t}/ganz.mov")
