@@ -9,7 +9,7 @@ Dieser Zweig (`trainingsraummieten`) gehört nur zu trainingsraummieten.at. Die 
 4. Auf diesen Zweig pushen und Links mit Commit-Nummer verwenden.
 
 ## Kanäle und Uhrzeiten (Europe/Vienna), nur Deutsch
-Metricool-Marke 9367931, Instagram und Facebook. 12:30 Karussell, 18:00 Reel. TikTok, sobald es verbunden ist (nur Reel).
+Metricool-Marke 9367931, Instagram und Facebook. 10:00 nützlicher Kurzclip, 12:30 Karussell, 18:00 lustiges Reel. Mehr als 3 pro Tag nie. TikTok, sobald es verbunden ist (nur Reel).
 
 ## Aussehen
 - Graphit #17181c, Limette #c6f432, auf Limette nur dunkle Schrift. Überschriften Archivo, Text Inter. Macht das Werkzeug.
@@ -27,6 +27,13 @@ Metricool-Marke 9367931, Instagram und Facebook. 12:30 Karussell, 18:00 Reel. Ti
 - Mietpreise nur aus echten Inseraten, am selben Tag nachgesehen, mit Datum. Nichts erfinden: keine Kundenstimmen, Nutzerzahlen, Verdienst- oder Trainingserfolge, kein „nur noch X Plätze“.
 - KI-Räume nie als echtes Inserat zeigen. KI immer kennzeichnen (Text, `isAiGenerated`, TikTok `isAigc`).
 - Keine Kinder, echten Personen, fremden Marken oder Musiktitel.
+
+## Nützliche Kurzclips (10:00)
+- Zeigen, wie einfach die Plattform funktioniert. 7 Sekunden, ein Vorteil pro Clip: Frage, Lösung, Aufforderung.
+- Bauen: `python3 werkzeug/clip.py <ordner>/clips.json <ordner mit bildschirmaufnahmen>` (Vorlage: nuetzlich/clips.json).
+- Echte Bildschirmaufnahmen vom Inhaber, keine KI. Immer „Beispielansicht mit Musterdaten“. Keine Beispielpreise, keine graue Karte, keine fremden Marken (Kalender-Knöpfe) zeigen.
+- Nur zeigen, was wirklich so funktioniert.
+- Fertig und eingeplant: zeiten-freigeben 30.12., text-hilfe 31.12., buchungen 1.1., firmendaten 2.1., assistent 3.1., vertrag 4.1.
 
 ## Bisherige Ideen (nicht wiederholen)
 - 29.12.: Reel Kurs mit Gymnastikbällen (Studios); Karussell 5 Zeichen, dass du einen Trainingsraum brauchst (Trainer)
