@@ -1,0 +1,92 @@
+{
+ "video": "(siehe quellen/szene.mp4)",
+ "bilder": {
+  "k1": "vorhanden",
+  "k3": "vorhanden",
+  "k4": "vorhanden",
+  "k6": "vorhanden"
+ },
+ "sprachen": {
+  "de": {
+   "hook": "„Arbeite doch<br>einfach daheim.“",
+   "schluss": "Zeit für einen<br>eigenen Platz.",
+   "folien": []
+  },
+  "en": {
+   "hook": "“Why don’t you just<br>work from home?”",
+   "schluss": "Time for a space<br>of your own.",
+   "folien": [
+    {
+     "typ": "cover",
+     "bild": "k1",
+     "h": "Your own salon or a rented space?",
+     "sub": "Let’s do the maths.",
+     "pos": "50% 75%"
+    },
+    {
+     "typ": "foto",
+     "bild": "k3",
+     "pos": "50% 78%",
+     "h": "Your own salon: you pay before the first client walks in.",
+     "sub": "Deposit, renovation, furniture. And rent, even when your calendar is empty."
+    },
+    {
+     "typ": "foto",
+     "bild": "k4",
+     "pos": "50% 85%",
+     "h": "A rented space: you pay for the time you book.",
+     "sub": "By the hour, day, week or month, depending on the listing."
+    },
+    {
+     "typ": "rechnung",
+     "h": "A real example",
+     "ort": "Treatment room, Berlin-Wilmersdorf",
+     "zeilen": [
+      [
+       "2 days a week",
+       "8 days × €110",
+       "€880"
+      ],
+      [
+       "Full month",
+       "Monthly rent",
+       "€1,100"
+      ]
+     ],
+     "fazit": "From 11 days a month, the monthly rent is cheaper.",
+     "quelle": "Prices as listed on 28 Dec 2026"
+    },
+    {
+     "typ": "text",
+     "h": "Which one fits you?",
+     "bloecke": [
+      [
+       "Rented space",
+       "You’re just starting out, building your client base or working part-time."
+      ],
+      [
+       "Your own salon",
+       "You have plenty of regulars, the capital, and want to lead a team."
+      ]
+     ]
+    },
+    {
+     "typ": "ende",
+     "bild": "k6",
+     "h": "You’ve got the skills. Now find the space.",
+     "sub": "Which city are you looking in?"
+    }
+   ]
+  },
+  "es": {
+   "hook": "«¿Y por qué no<br>trabajas en casa?»",
+   "schluss": "Es hora de tener<br>tu propio espacio.",
+   "folien": []
+  },
+  "pl": {
+   "hook": "„A nie możesz po prostu<br>pracować w domu?”",
+   "schluss": "Czas na własne<br>miejsce pracy.",
+   "folien": []
+  }
+ }
+}

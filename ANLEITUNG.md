@@ -3,7 +3,7 @@
 Dieser Zweig (`beautyspacebooking`) gehört zum Marktplatz beautyspacebooking.com. Der Zweig `main` gehört zu Beauty Space Wien und wird hier nie angefasst. Diese Ablage ist öffentlich: keine Zahlen aus Statistik oder Werbung, keine Kontaktdaten.
 
 ## Paket bauen
-1. `<tag>/paket.json` schreiben (Vorlage: letzter Tag). Felder: `video` (Szene, englisch), `bilder` (Name: Beschreibung), `hook_oben` (300 = oben, 1240 = unten, wenn oben ein Gesicht ist), `sprachen` de/en/es/pl mit `hook`, `schluss`, `folien`, `text_reel`, `text_karussell`.
+1. `<tag>/paket.json` schreiben (Vorlage: letzter Tag). Felder: `video` (Szene, englisch), `bilder` (Name: Beschreibung), `sprachen` de/en/es/pl mit `hook`, `schluss`, `folien`, `text_reel`, `text_karussell`.
 2. `python3 werkzeug/paket.py <tag>`. Meldet das Werkzeug OVERLAP, Text kürzen.
 3. `quellen/kontrolle-*.jpg` ansehen: Köpfe nicht angeschnitten, Hände natürlich, Witz ohne Ton verständlich, Text verdeckt kein Gesicht. Bei `cover`, `foto` und `ende` verschiebt `pos` den Bildausschnitt.
 4. Auf diesen Zweig pushen und Links mit Commit-Nummer verwenden.
@@ -20,11 +20,22 @@ Dieser Zweig (`beautyspacebooking`) gehört zum Marktplatz beautyspacebooking.co
 Coworking Wien (7717293) nie anfassen.
 
 ## Aussehen und Name
-- Immer „BeautySpaceBooking“, nie nur „Beauty Space“. Web-Adresse im Video vom ersten Bild an.
+- Immer „BeautySpaceBooking“, nie nur „Beauty Space“. Webadresse im Video vom ersten bis zum letzten Bild.
 - Rosa #e8476f, Verlauf Rosa, Pfirsich, Grün, Schrift Manrope. Macht das Werkzeug.
 
+## Schrift und Titelbild (Regeln des Inhabers vom 29.12.2026)
+Alles Wichtige muss lesbar sein, ohne dass jemand den Beitrag antippt.
+- Ein Schild: Satz, dünne Linie, Webadresse. Nie Adresse oben und Text unten. Macht das Werkzeug (1210 bis 1500 Pixel von oben, damit im Profil 3:4 nichts abgeschnitten wird).
+- Aufhänger 0 bis 4,7 Sekunden, Pointe bis zum Ende. Je höchstens 2 kurze Zeilen, der erste Satz nennt das Thema. Meldet das Werkzeug ZU LANG, kürzen.
+- Titelbild immer bewusst setzen: `videoCoverMilliseconds` 1000 bei lustigen Reels (erster Satz), bei Werbung und Kundenstimmen eine Stelle im letzten Teil mit dem Angebot.
+- Szenen so beschreiben, dass Gesichter und das Lustige über 1200 Pixel liegen, also im oberen und mittleren Teil. Das Schild darf sie nicht verdecken.
+- Karussell: Webadresse steht auf der ersten Folie unter der Überschrift, Rand mindestens 80 Pixel.
+- Vor dem Einplanen `kontrolle-reel-*.jpg` ansehen (zeigt genau den Profil-Ausschnitt in Handygröße).
+- Beiträge zu einem echten Inserat: am Schluss mindestens 1,5 Sekunden echtes Foto mit was, wo, Preis, Webadresse. Erst wenn der Inhaber die Nutzung der Vermieterfotos bestätigt hat.
+- Rohvideos ohne Schrift (`quellen/szene.mp4`) immer aufheben.
+
 ## Inhalt
-- Reel: 7 Sekunden, eine komische Alltagsszene, trockener Blick in die Kamera, keine Sprache. Oberes Viertel frei, Köpfe in der Mitte.
+- Reel: 7 Sekunden, eine komische Alltagsszene, trockener Blick in die Kamera, keine Sprache. Köpfe und Handlung in der oberen Hälfte bis Mitte, unten Platz für das Schild.
 - Zielgruppen abwechseln: Profis, die einen Platz suchen, und Salons mit leerem Stuhl oder Raum. Berufe abwechseln.
 - Karussell: 5 bis 6 Folien, eine klare Idee, am Ende eine Frage.
 - Preise nur aus echten Inseraten auf beautyspacebooking.com, am selben Tag nachgesehen, mit Stand-Datum. Nichts erfinden: keine Kundenstimmen, Nutzerzahlen, Verdienstversprechen oder „nur noch X Plätze“.
