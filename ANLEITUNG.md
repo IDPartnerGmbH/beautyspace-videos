@@ -47,3 +47,13 @@ Alles Wichtige muss lesbar sein, ohne dass jemand den Beitrag antippt.
 - 29.12.: Staubsauger im Wohnzimmer; Eigener Salon oder gemieteter Platz (Rechnung)
 - 30.12.: Kaktus im Friseurstuhl; 5 Zeichen, dass dein Business aus dem Wohnzimmer rausmuss
 - 31.12.: Bügelbrett statt Liege; 3 Vorsätze für 2027
+
+## Vorgemerkt: Salon-Musik (Wunsch des Inhabers vom 29.12.2026, zuerst für 01.01.2027 umsetzen)
+Neue Funktion auf der Webseite, online unter beautyspacebooking.com/<sprache>/music und auf der Startseite.
+- Was dort steht (geprüft 29.12.): Musik für deinen Salon, läuft stundenlang, ohne Werbung und ohne Unterbrechung. Drei Stimmungen: Ruhig (Massage und Kosmetik), Modern (Haare und Nägel), Barber (Barbershop). Bezeichnungen der anderen Sprachen von der jeweiligen Seite übernehmen.
+- Nie behaupten: GEMA-frei, AKM-frei, lizenzfrei oder ohne Gebühren. Auf der Seite steht, dass man eine Meldepflicht selbst klären muss. „Kostenlos“ erst sagen, wenn der Inhaber es bestätigt. In den Text: „Musik mit KI erstellt.“
+- Reel 1: Kundin liegt entspannt auf der Massageliege, aus dem Lautsprecher platzt plötzlich laute Radiowerbung, sie reißt die Augen auf, die Masseurin schaut trocken in die Kamera. Aufhänger „Entspannung. Und dann: Werbung.“, Schluss „Musik für deinen Salon. Ohne Werbung.“ Keine verständliche Sprache, keine echte Marke.
+- Schluss des Reels und eine Karussell-Folie: echte Handy-Ansicht der Musik-Seite in der jeweiligen Sprache, frisch mit Playwright aufnehmen, ohne Konto. Das Bild aus dem Chat nicht verwenden, dort ist noch das alte Logo „beautyspace“. Vor dem Verwenden prüfen, dass das neue Logo „beautyspacebooking“ zu sehen ist (29.12.: ja, in allen vier Sprachen). Vor der Aufnahme beim Cookie-Hinweis „Nur notwendige“ wählen.
+- Titelbild: Aufhänger, weil lustig.
+- Karussell: „Welche Musik passt zu deinem Salon?“ mit Ruhig, Modern, Barber, je eine Folie, am Ende Frage nach 1, 2 oder 3.
+- Später, nicht alles in einer Woche: Barber-Reel (falsche Stimmung im Barbershop, zum Beispiel Wellnessklänge beim harten Bartschnitt), Reel „Immer dieselben fünf Lieder“.
