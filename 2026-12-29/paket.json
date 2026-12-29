@@ -8,7 +8,7 @@
  },
  "sprachen": {
   "de": {
-   "hook": "Dienstag, 14 Uhr. Der Kurs läuft.",
+   "hook": "Dienstag, 14 Uhr.<br>Der Kurs läuft.<small>Leere Stunden im Studio? Vermiete sie.</small>",
    "schluss": "Leere Stunden?<br>Vermiete sie.<small>Neu: in Wien und ganz Österreich</small>",
    "folien": [
     {
@@ -73,8 +73,7 @@
    ],
    "text_reel": "Volle Konzentration. Null Beschwerden. Leider auch null Umsatz. 🫠\n\nAm Nachmittag trainieren bei dir nur die Bälle? Dann vermiete genau diese Stunden an Trainerinnen und Trainer. Zeiten, Preis und Regeln bestimmst du. Keine Provision auf Buchungen.\n\n🚀 Wir haben gerade gestartet, in Wien und in ganz Österreich. Warte nicht: Stell deinen Raum jetzt ein und sei eines der ersten Studios.\n\n👉 trainingsraummieten.at\n\nWann ist es bei dir im Studio am ruhigsten? Schreib’s in die Kommentare.\n\nVideo mit KI erstellt.\n\n#StudioVermieten #TrainingsraumVermieten #TrainingsraumWien #Pilatesstudio #Österreich",
    "text_karussell": "Bei wie vielen hast du genickt? 😅\n\nSchreib deine Zahl in die Kommentare und schick den Beitrag an jemanden, dessen Kofferraum auch so aussieht.\n\n💪 Du willst selbstständig mit deiner eigenen Gruppe trainieren? Dafür brauchst du kein eigenes Studio, nur einen Raum für die Stunden, die du wirklich brauchst.\n\n🚀 trainingsraummieten.at ist neu, in Wien und in ganz Österreich. Wir haben gerade erst gestartet. Registriere dich kostenlos und sei von Anfang an dabei. Du hast selbst einen Raum? Dann stell ihn gleich ein.\n\n👉 trainingsraummieten.at\n\nBilder mit KI erstellt.\n\n#PersonalTrainer #Trainerleben #TrainingsraumWien #Yogalehrerin #Österreich",
-   "hook_px": 42
+   "hook_px": 70
   }
- },
- "schluss_oben": 1200
+ }
 }

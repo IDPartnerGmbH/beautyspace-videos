@@ -8,8 +8,8 @@
  },
  "sprachen": {
   "de": {
-   "hook": "Wir haben einen<br>Raum gefunden.",
-   "hook_px": 62,
+   "hook": "Wir haben einen<br>Raum gefunden.<small>Trainingsraum für deine Gruppe</small>",
+   "hook_px": 72,
    "schluss": "Deine Gruppe<br>braucht Platz.<small>Neu: in Wien und ganz Österreich</small>",
    "folien": [
     {
@@ -17,7 +17,7 @@
      "bild": "a",
      "px": 62,
      "h": "Was dein Studio macht, wenn keiner da ist",
-     "sub": "Ein Protokoll."
+     "sub": "Leere Stunden? Vermiete sie."
     },
     {
      "typ": "foto",
@@ -54,7 +54,7 @@
       [
        "Neu",
        "Vermiete genau diese Stunden.",
-       "Zeiten, Preis und Regeln bestimmst du. Keine Provision auf Buchungen.<br><br>Wir haben gerade gestartet, in Wien und in ganz Österreich. <br>Warte nicht: Sei eines der ersten Studios."
+       "Zeiten, Preis und Regeln bestimmst du.<br>Neu in Wien und ganz Österreich."
       ]
      ]
     },

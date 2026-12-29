@@ -30,7 +30,7 @@ with ThreadPoolExecutor(5) as e: F=[x for x in e.map(job,A) if x]
 if F: sys.exit("\n".join(F))
 subprocess.run(["node",f"{W}/paket.js",D],check=True)
 def reel(l):
-    subprocess.run(["ffmpeg","-v","error","-y","-i",f"{K}/szene.mp4"]+sum([["-loop","1","-t","7","-i",f"{K}/{l}-{x}.png"] for x in "abu"],[])+["-filter_complex","[0:v]scale=1080:1920:flags=lanczos[v];[1:v]format=rgba,fade=out:st=2.0:d=0.2:alpha=1[a];[2:v]format=rgba,fade=in:st=5.1:d=0.25:alpha=1[b];[v][a]overlay=enable='lt(t,2.25)'[x];[x][b]overlay=enable='gte(t,5.1)'[y];[y][3:v]overlay","-t","7","-c:v","libx264","-crf","18","-preset","veryfast","-pix_fmt","yuv420p","-c:a","aac","-movflags","+faststart",f"{D}/{l}/reel.mp4"],check=True)
+    subprocess.run(["ffmpeg","-v","error","-y","-i",f"{K}/szene.mp4"]+sum([["-loop","1","-t","7","-i",f"{K}/{l}-{x}.png"] for x in "abu"],[])+["-filter_complex","[0:v]scale=1080:1920:flags=lanczos[v];[v][1:v]overlay=enable='lt(t,2.2)'[x];[x][3:v]overlay=enable='gte(t,2.2)*lt(t,5)'[y];[y][2:v]overlay=enable='gte(t,5)'","-t","7","-c:v","libx264","-crf","18","-preset","veryfast","-pix_fmt","yuv420p","-c:a","aac","-movflags","+faststart",f"{D}/{l}/reel.mp4"],check=True)
     subprocess.run(["ffmpeg","-v","error","-y","-i",f"{D}/{l}/reel.mp4","-vf","fps=8/7,scale=300:-1,tile=8x1","-frames:v","1",f"{K}/kontrolle-reel-{l}.jpg"],check=True)
     subprocess.run(["ffmpeg","-v","error","-y","-i",f"{D}/{l}/karussell-%d.jpg","-vf",f"scale=440:-1,tile={len(J['sprachen'][l]['folien'])}x1","-frames:v","1",f"{K}/kontrolle-karussell-{l}.jpg"],check=True)
 with ThreadPoolExecutor(4) as e: list(e.map(reel,J["sprachen"]))
