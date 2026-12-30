@@ -34,6 +34,8 @@ Alles Wichtige muss lesbar sein, ohne dass jemand den Beitrag antippt.
 - Beiträge zu einem echten Inserat: am Schluss mindestens 1,5 Sekunden echtes Foto mit was, wo, Preis, Webadresse. Erst wenn der Inhaber die Nutzung der Vermieterfotos bestätigt hat.
 - Rohvideos ohne Schrift (`quellen/szene.mp4`) immer aufheben.
 
+- Nichts Abgeschnittenes und keine leeren Flächen (Wunsch des Inhabers vom 30.12.): Handy-Ansichten und Fotos füllen immer das ganze Bild (1080x1920), Schild an der üblichen Stelle darüber. Keine halben Handys, halben Karten auf Karussell-Folien oder halben Buchstaben neben dem Schild. Neben dem Profil-Ausschnitt immer auch das ganze Bild ansehen.
+
 ## Inhalt
 - Reel: insgesamt 10 Sekunden (Wunsch des Inhabers vom 30.12.: 4 bis 5 Sekunden Szene sind zu kurz, man versteht das Thema nicht). Aufbau: 0 bis 4 s Problem, 4 bis 6 s trockener Blick in die Kamera mit Frage an den Zuschauer, 6 bis 10 s Lösung klar gezeigt (Handy-Ansicht oder Angebot). Muss ohne Ton verständlich sein: was man nur hört, zusätzlich als Sprechblase zeigen. Die Pointe nie abschneiden. Vorlage: `ablauf`, `dauer`, `blase`, `musik_ab` in 2027-01-01/paket.json. Köpfe und Handlung in der oberen Hälfte bis Mitte, unten Platz für das Schild.
 - Zielgruppen abwechseln: Profis, die einen Platz suchen, und Salons mit leerem Stuhl oder Raum. Berufe abwechseln.
