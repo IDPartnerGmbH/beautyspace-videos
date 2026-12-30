@@ -15,3 +15,5 @@ Die Felder beitrag und titel in den Drehbüchern sind die fertigen Texte für de
 Metricool-Tags: Jeder neue Beitrag bekommt beim Einplanen im Feld brandTags genau einen Tag: „Selbstständige“, „Angestellte“, „Lustig“ oder „Echte Mieterin“. Im Wochenbericht die vier Gruppen vergleichen. Keine weiteren Tags anlegen.
 
 Titelbild: Beim Einplanen immer setzen: videoCoverMilliseconds 5500 (Schlussbild mit Platz und Preis). Instagram schneidet im Profil oben und unten ab, sichtbar ist nur y 240 bis 1680. Text und beautyspace.at bleiben darum immer zusammen in einem Schild, das macht clip.py von selbst. Rohvideos liegen in roh/, Aufträge in werkzeug/fertig/: Schrift ändern kostet nichts.
+
+ANGEBOTE: Vor dem Planen zusätzlich ANGEBOT.md lesen (Startguthaben zwei Clips, Empfehlung ein Clip pro Woche, innerhalb der drei Beiträge pro Tag).

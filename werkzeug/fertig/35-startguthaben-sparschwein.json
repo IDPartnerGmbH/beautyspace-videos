@@ -1,0 +1,31 @@
+{
+ "name": "35-startguthaben-sparschwein",
+ "prompt": "A kitchen table in an ordinary flat. A nail technician in her thirties in a cosy jumper holds a pink ceramic piggy bank upside down and shakes it hard with both hands. Only a single shirt button and a small puff of dust fall onto the table. She looks at the button, then slowly up into the camera, deadpan. The lower third of the picture is just the table. Vertical smartphone comedy video, 6 seconds, photorealistic, one continuous handheld shot, natural light. The joke is visible in the very first second. All people are adults, anatomically correct hands. Natural sound only: no music, no speech, no on-screen text, no logos, no brand names, no children.",
+ "dauer": 6,
+ "foto": "fotos/naegel-gruen-raum.jpg",
+ "foto_mitte": 0.5,
+ "texte": [
+  {
+   "bis": 2.2,
+   "zeilen": [
+    "Kein Geld für",
+    "den Start?"
+   ]
+  },
+  {
+   "bis": 4.2,
+   "zeilen": [
+    "Wir helfen dir",
+    "beim Anfangen."
+   ]
+  },
+  {
+   "bis": 6,
+   "zeilen": [
+    "Bis zu 500 €",
+    "Startguthaben"
+   ],
+   "gold": "bei Monatsmiete"
+  }
+ ]
+}

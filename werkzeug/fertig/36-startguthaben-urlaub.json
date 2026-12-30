@@ -1,0 +1,32 @@
+{
+ "name": "36-startguthaben-urlaub",
+ "prompt": "A bright small beauty studio. A nail technician in her thirties sits alone at a white desk wearing a black work tunic, a big straw sun hat and sunglasses. She slams a large wooden rubber stamp with great importance onto a blank sheet of paper, lifts the sheet, nods strictly like a boss, then leans back in the chair, delighted, and grins into the camera. The paper stays blank. Vertical smartphone comedy video, 6 seconds, photorealistic, one continuous handheld shot, natural light. The joke is visible in the very first second. All people are adults, anatomically correct hands. Natural sound only: no music, no speech, no on-screen text, no logos, no brand names, no children.",
+ "dauer": 6,
+ "foto": "fotos/naegel-salbei-raum.jpg",
+ "foto_mitte": 0.5,
+ "texte": [
+  {
+   "bis": 2.2,
+   "zeilen": [
+    "Urlaub genehmigt.",
+    "Von dir selbst."
+   ]
+  },
+  {
+   "bis": 4.2,
+   "zeilen": [
+    "Mach dich",
+    "selbstständig.",
+    "Miete nur den Platz."
+   ]
+  },
+  {
+   "bis": 6,
+   "zeilen": [
+    "Bis zu 500 €",
+    "Startguthaben"
+   ],
+   "gold": "bei Monatsmiete"
+  }
+ ]
+}

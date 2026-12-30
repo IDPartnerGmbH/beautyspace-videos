@@ -1,0 +1,31 @@
+{
+ "name": "37-empfehlung-kueche",
+ "prompt": "A tiny home kitchen. A freelance hairdresser in her thirties blow-dries the hair of an adult client who sits on a kitchen chair right next to the stove. The strong air of the hairdryer blows a cloud of white flour from a bowl on the worktop over both of them. Both freeze, white with flour, and slowly look into the camera, deadpan. Vertical smartphone comedy video, 6 seconds, photorealistic, one continuous handheld shot, natural light. The joke is visible in the very first second. All people are adults, anatomically correct hands. Natural sound only: no music, no speech, no on-screen text, no logos, no brand names, no children.",
+ "dauer": 6,
+ "foto": "fotos/friseur-gruen-raum.jpg",
+ "foto_mitte": 0.42,
+ "texte": [
+  {
+   "bis": 2.2,
+   "zeilen": [
+    "Deine Freundin föhnt",
+    "in der Küche?"
+   ]
+  },
+  {
+   "bis": 4.2,
+   "zeilen": [
+    "Erzähl ihr",
+    "von uns."
+   ]
+  },
+  {
+   "bis": 6,
+   "zeilen": [
+    "Empfiehl uns.",
+    "10 % für dich."
+   ],
+   "gold": "auf eine Behandlung"
+  }
+ ]
+}
