@@ -3,7 +3,7 @@
 Dieser Zweig (`trainingsraummieten`) gehört nur zu trainingsraummieten.at. Die Zweige `main` und `beautyspacebooking` gehören zu anderen Marken und werden hier nie angefasst. Diese Ablage ist öffentlich: keine Zahlen aus Statistik oder Werbung, keine Kontaktdaten.
 
 ## Paket bauen
-1. `<tag>/paket.json` schreiben (Vorlage: letzter Tag). Felder: `video` (Szene, englisch), `bilder` (Name: Beschreibung), `sprachen.de` mit `hook`, `schluss`, `folien`, `text_reel`, `text_karussell`. Optional `hook_oben`, `schluss_oben` (Pixel von oben), `hook_px`, `schluss_px`, je Folie `pos` (Ausschnitt) und `foto_h` (Fotohöhe, normal 680).
+1. `<tag>/paket.json` schreiben (Vorlage: letzter Tag). Felder: `video` (Szene, englisch), `bilder` (Name: Beschreibung), `sprachen.de` mit `texte` (oder `hook`, `schluss`), `folien`, `text_reel`, `text_karussell`. Optional `hook_oben`, `schluss_oben` (Pixel von oben), `hook_px`, `schluss_px`, je Folie `pos` (Ausschnitt) und `foto_h` (Fotohöhe, normal 680).
 2. `python3 werkzeug/paket.py <tag>`. Meldet das Werkzeug OVERLAP: Text kürzen oder verkleinern.
 3. `quellen/kontrolle-*.jpg` und alle Folien einzeln ansehen: Köpfe nicht angeschnitten, Hände natürlich, Witz ohne Ton verständlich, Text verdeckt kein Gesicht, keine Markenzeichen (auch auf Schuhen, Kleidung, Autos). `pos` verschiebt den Bildausschnitt.
 4. Auf diesen Zweig pushen und Links mit Commit-Nummer verwenden.
@@ -22,7 +22,24 @@ Metricool-Marke 9367931, Instagram und Facebook. 10:00 nützlicher Kurzclip, 12:
 - Vor dem Einplanen Anfang, Mitte, Ende im Zuschnitt 3:4 und in Handygröße ansehen. Bilder und Videos ohne Schrift immer aufheben (`quellen/`, `nuetzlich/roh/`).
 
 ## Inhalt
-- Reel: 7 Sekunden, eine Szene, trockener Alltagshumor, Blick in die Kamera am Schluss, keine Sprache.
+- Reel: so lang, wie die Geschichte braucht, meist 8 bis 10 Sekunden, nie über 10 (Wunsch des Inhabers 30.12.2026). `"dauer":10` in paket.json. Lehnt Google die Länge ab: 8 versuchen, sonst 7. Trockener Alltagshumor, keine Sprache nötig.
+- Reel, Texte: `"texte":[[von,bis,Text,Schriftgröße],...]` in Sekunden statt `hook` und `schluss`. 2 bis 3 Texte, jeder mindestens 2,5 Sekunden lesbar.
+
+### Zuerst das Drehbuch, dann das Video (Pflicht)
+Vor jeder Videoerzeugung aufschreiben und prüfen:
+1. Die Idee in einem Satz, den jeder sofort versteht, auch ohne Fitness-Wissen. Klappt das nicht: andere Idee.
+2. Anfang (0 bis 3 s): Das Komische oder Überraschende ist im ersten Bild schon zu sehen, nicht erst später. Danach steigert es sich, am Ende kommt eine Pointe.
+3. Text und Bild gehören zusammen. Der Text sagt etwas, das das Bild lustiger macht, statt es zu beschreiben.
+4. Alle Texte hintereinander laut lesen: Ergeben sie allein eine kleine Geschichte? Klingt es so, wie man in Österreich wirklich spricht? Keine Werbesprache, keine halben Sätze, die man deuten muss, keine wörtlichen Übersetzungen.
+5. Würde eine Trainerin das einer Kollegin schicken? Mindestens drei Ideen vergleichen und die beste nehmen.
+6. Lustige Reels: Werbung nur im letzten Schild. Angebot und Preise gehören in die Texte unter dem Beitrag, in Karussells und Kurzclips.
+Nach der Erzeugung: Ist die Geschichte ohne Erklärung verständlich? Wenn nicht, einmal neu, sonst Termin frei lassen.
+
+### Drehbücher auf Vorrat
+- A (Trainer): Training im Schneesturm im Park. Trainerin strahlt vor Begeisterung, die Gruppe macht zugeschneit Kniebeugen. Texte: „Training im Freien“, hat sie gesagt. / „Das wird lustig“, hat sie gesagt. / Nächstes Mal mit Dach.
+- B (Trainer): Personal Training im winzigen Wohnzimmer. Kunde macht einen Ausfallschritt und steht mit einem Fuß im Hundekorb, der Hund schaut in die Kamera. Texte: Personal Training im Wohnzimmer. / „Und jetzt ein großer Schritt nach vorn.“ / Zeit für einen richtigen Raum.
+- C (Studios): Studiobesitzer schleicht auf Zehenspitzen durch das leere Studio und deckt die Kettlebells mit einer Decke zu. Texte: Pssst. Um 14 Uhr schläft unser Studio. / (nur Webadresse) / Weck es auf. Vermiete die leeren Stunden.
+
 - Zielgruppen abwechseln: Studios mit leeren Stunden und Trainer. Solange keine Räume online sind, mehr für Studios.
 - Botschaft zum Start: „Wir haben gerade gestartet, in Wien und in ganz Österreich. Warte nicht.“ Nicht so tun, als gäbe es schon Räume zum Buchen.
 - Für Trainer: Sie können selbstständig mit ihrer eigenen Gruppe trainieren, ohne eigenes Studio.

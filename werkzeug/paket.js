@@ -46,5 +46,7 @@ const slide=f=>{const sy=f.bild?`<div class="sym">${SYM}</div>`:'';const pic=(t,
  await p.setViewportSize({width:1080,height:1920});
  const v=async(h,f)=>{await p.setContent(`<html lang="${l}"><style>${css}html,body{background:transparent}</style><div class="v">${h}</div></html>`);await p.evaluate(()=>document.fonts.ready);const w=await p.evaluate(()=>Math.max(...[...document.querySelectorAll('.card,.pill')].map(x=>Math.max(x.scrollWidth-x.clientWidth,x.getBoundingClientRect().right-1000))));if(w>0)console.log('OVERLAP',l,f,w);await p.screenshot({path:`${K}/${l}-${f}.png`,omitBackground:true})};
  const card=(top,px,x)=>`<div class="card d" style="top:${top}px;font-size:${px}px">${x}<div class="web${x?'':' solo'}">trainingsraummieten.at</div></div>`;
- const Y=J.schild_oben||1000;await v(card(Y,t.hook_px||62,t.hook),'a');await v(card(J.web_oben||Y,10,''),'u');await v(card(J.schluss_oben||Y,t.schluss_px||76,t.schluss),'b');
+ // texte: [[von, bis, Text, Schriftgroesse], ...] in Sekunden; ohne texte gelten hook (0 bis 2.2) und schluss (5 bis 7). Dazwischen nur die Webadresse.
+ const Y=J.schild_oben||1000;const X=t.texte||[[0,2.2,t.hook,t.hook_px||62],[5,7,t.schluss,t.schluss_px||76]];
+ await v(card(J.web_oben||Y,10,''),'u');for(let i=0;i<X.length;i++)await v(card(Y,X[i][3]||72,X[i][2]),'t'+i);
 }await b.close()})();
