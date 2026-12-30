@@ -1,0 +1,79 @@
+{
+ "video": "Vertical 9:16 photorealistic deadpan comedy scene, 7 seconds, one continuous static wide shot from inside a beautiful bright empty fitness studio with light wooden floor, looking straight at one very large floor-to-ceiling window onto a grey winter street. Outside, directly behind the glass, stand four adults in plain unbranded winter jackets in black, grey and one in lime green, each hugging a rolled-up yoga mat: in the centre a personal trainer, a woman in her thirties with a dark ponytail and a plain whistle around her neck, beside her two men and one older woman. They all press their noses and one hand longingly against the window glass and stare into the empty studio like children in front of a cake shop, their breath fogging the glass. Their eyes slowly wander together over the empty room from left to right. In the last two seconds the trainer looks straight into the camera, completely deadpan, and politely knocks on the glass twice with one finger. All faces are in the upper half of the frame, clearly below the top quarter, which shows only the upper part of the window frame and plain wall; the lower half of the frame shows only their jackets behind the glass and the empty wooden studio floor. Nobody is inside the studio. Natural soft winter light, neutral graphite, white and light wood colours with lime green accents. Only natural sounds: muffled street, two soft knocks on glass. No dialogue, no music, no text, no numbers, no logos, no signs, no captions.",
+ "bilder": {
+  "a": "An inviting bright empty fitness studio in an old building with light wooden floor, tall windows and one single lime green yoga mat lying perfectly straight in the lower half of the picture. The upper half shows only the calm bright wall and windows. Nobody in the picture.",
+  "b": "A studio owner, a man in his forties in a plain black t-shirt, lies flat on his stomach on the wooden floor of an empty bright studio and takes a photo of a single lime green yoga mat with a plain black smartphone without any logo, extremely concentrated, like a wildlife photographer. Slightly comical. His full head and the mat are visible in the centre of the picture.",
+  "c": "A studio owner, a woman in her fifties in plain black sportswear, lies completely relaxed on a tall neat stack of dark gym mats in an empty bright studio, legs crossed, holding a plain white cup of tea, content smile. Slightly comical. Her full head and the whole stack are visible in the centre of the picture with space above.",
+  "d": "The open door of an empty bright training room seen from the hallway, light wooden floor, a few dark mats in a neat row and one lime green exercise ball, warm winter morning light falling through the door, nobody in the picture. No signs."
+ },
+ "sprachen": {
+  "de": {
+   "hook": "Leeres Studio<br>entdeckt.<small>Kennst du auch eines?</small>",
+   "hook_px": 76,
+   "schluss": "Schick das<br>deinem Studio.<small>Erste 20 Inserate: 6 Monate gratis</small>",
+   "schluss_px": 76,
+   "folien": [
+    {
+     "typ": "cover",
+     "bild": "a",
+     "pos": "50% 100%",
+     "px": 68,
+     "h": "6 Monate gratis inserieren",
+     "sub": "Erste 20 Inserate, Code START6"
+    },
+    {
+     "typ": "foto",
+     "bild": "b",
+     "nr": "1",
+     "h": "Raum fotografieren.",
+     "sub": "Tief durchatmen. Die Matte läuft nicht weg.",
+     "pos": "50% 60%"
+    },
+    {
+     "typ": "text",
+     "bloecke": [
+      [
+       "2",
+       "Zeiten und Preis festlegen.",
+       "Du bestimmst, wann offen ist."
+      ],
+      [
+       "3",
+       "Code START6 verwenden.",
+       "Dann sind 6 Monate gratis."
+      ]
+     ]
+    },
+    {
+     "typ": "foto",
+     "bild": "c",
+     "nr": "4",
+     "h": "Zurücklehnen.",
+     "sub": "Keine Provision auf Buchungen.",
+     "pos": "50% 60%"
+    },
+    {
+     "typ": "text",
+     "bloecke": [
+      [
+       "Danach",
+       "9,99 € + USt. pro Monat.",
+       "Egal, wie viele Räume.<br>In der Gratis-Zeit kostenlos kündbar."
+      ]
+     ]
+    },
+    {
+     "typ": "ende",
+     "bild": "d",
+     "h": "Kennst du ein Studio mit leeren Stunden?",
+     "sub": "Schick ihm diesen Beitrag.",
+     "px": 50,
+     "pos": "50% 70%"
+    }
+   ],
+   "text_reel": "Wie vor der Konditorei. Nur mit Yogamatten. 👃🪟\n\nDu kennst ein Studio, das am Nachmittag leer steht? Schick ihm dieses Video. Zum Kopieren:\n\n„Schau mal, hier kannst du deine leeren Stunden vermieten. Die ersten 20 Inserate sind 6 Monate gratis mit Code START6, danach 9,99 € + USt. pro Monat: trainingsraummieten.at“\n\n🎁 Für dich als Trainerin oder Trainer: Bringst du ein Studio zu uns, bekommst du 3 Monate Pro-Mitgliedschaft gratis, sobald sein erster Raum online ist. Schreib uns dann einfach eine Nachricht.\n\n🚀 Neu in Wien und in ganz Österreich.\n\n👉 trainingsraummieten.at\n\nIn welchem Bezirk oder Ort suchst du einen Raum? Schreib’s in die Kommentare.\n\nVideo mit KI erstellt.\n\n#PersonalTrainer #TrainingsraumMieten #TrainingsraumWien #Gruppentraining #Österreich",
+   "text_karussell": "Neues Jahr, neue Einnahmequelle: die Stunden, in denen dein Studio leer steht. 🎉\n\n🎁 Die ersten 20 Inserate: 6 Monate gratis mit Code START6.\nDanach 9,99 € + USt. pro Monat, egal wie viele Räume. In der Gratis-Zeit kostenlos kündbar, danach mit 30 Tagen Frist zum Monatsende. Keine Provision auf Buchungen. (Stand 30.12.2026)\n\n⭐ Dazu stellen wir die ersten 20 Studios hier in einem eigenen Beitrag als Gründungsstudio vor.\n\n🚀 Neu in Wien und in ganz Österreich. Warte nicht und sei von Anfang an dabei.\n\n👉 trainingsraummieten.at\n\nKennst du ein Studio mit leeren Stunden? Schick ihm diesen Beitrag.\n\nBilder mit KI erstellt.\n\n#StudioVermieten #TrainingsraumVermieten #Yogastudio #Pilatesstudio #Österreich"
+  }
+ },
+ "schild_oben": 1110
+}

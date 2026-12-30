@@ -36,7 +36,8 @@ Metricool-Marke 9367931, Instagram und Facebook. 10:00 nützlicher Kurzclip, 12:
   - Läuft: „Schick das deinem Studio“. Etwa jeder dritte Beitrag, vor allem für Trainer: am Ende bitten, ihn an ein Studio mit leeren Stunden weiterzuleiten. Im Text ein fertiger Satz zum Kopieren mit START6 und dem Preis danach.
   - Läuft: Gründungsstudios. Aufruf: Die ersten 20 Studios bekommen einen eigenen Vorstellungsbeitrag. Vorstellen nur mit echten Fotos und Zustimmung, die der Inhaber bestätigt.
   - Läuft: Wunschraum. Trainer nach Bezirk, Sportart und Uhrzeit fragen. Nur echte Antworten verwenden, ohne Namen, keine Zahlen erfinden.
-  - Noch NICHT veröffentlichen: Studio wirbt Studio (Belohnung und Ablauf offen) und Trainer bringt Studio (3 Monate Pro-Mitgliedschaft, Leistungen und Ablauf offen). Erst nach Bestätigung des Inhabers.
+  - Läuft (vom Inhaber freigegeben 30.12.2026): Trainer bringt Studio. 3 Monate Pro-Mitgliedschaft gratis, sobald der erste Raum des Studios online ist; der Trainer meldet sich per Nachricht. Leistungen von Pro nicht beschreiben, solange der Inhaber sie nicht genannt hat. Nicht „Top-Trainer“ nennen.
+  - Noch NICHT veröffentlichen: Studio wirbt Studio (Belohnung offen), erst wenn die ersten Studios online sind.
   - Kein „Teile und gewinne“, keine Belohnung fürs Teilen oder Markieren.
 - Karussell: 5 bis 6 Folien, eine klare Idee, am Ende eine Frage.
 - Mietpreise nur aus echten Inseraten, am selben Tag nachgesehen, mit Datum. Nichts erfinden: keine Kundenstimmen, Nutzerzahlen, Verdienst- oder Trainingserfolge, kein „nur noch X Plätze“.
@@ -54,3 +55,4 @@ Metricool-Marke 9367931, Instagram und Facebook. 10:00 nützlicher Kurzclip, 12:
 - 29.12.: Reel Kurs mit Gymnastikbällen (Studios); Karussell 5 Zeichen, dass du einen Trainingsraum brauchst (Trainer)
 - 30.12.: Reel Gruppentraining im Aufzug (Trainer); Karussell Was dein Studio macht, wenn keiner da ist, Protokoll 13 bis 16 Uhr (Studios)
 - 31.12.: Reel Letzter Kurs 2026, einziger Teilnehmer ist ein Saugroboter (Studios); Karussell 5 Vorsätze für Trainer 2027 (Trainer)
+- 1.1.2027: Reel Gruppe drückt sich am Fenster eines leeren Studios die Nase platt, „Schick das deinem Studio“ (Trainer); Karussell 6 Monate gratis inserieren mit START6 in 4 Schritten (Studios)
