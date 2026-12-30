@@ -26,7 +26,7 @@ Coworking Wien (7717293) nie anfassen.
 ## Schrift und Titelbild (Regeln des Inhabers vom 29.12.2026)
 Alles Wichtige muss lesbar sein, ohne dass jemand den Beitrag antippt.
 - Ein Schild: Satz, dünne Linie, Webadresse. Nie Adresse oben und Text unten. Macht das Werkzeug (1210 bis 1500 Pixel von oben, damit im Profil 3:4 nichts abgeschnitten wird).
-- Aufhänger 0 bis 4,7 Sekunden, Pointe bis zum Ende. Je höchstens 2 kurze Zeilen, der erste Satz nennt das Thema. Meldet das Werkzeug ZU LANG, kürzen.
+- Drei Schilder nacheinander (Aufhänger, Frage, Lösung). Je höchstens 2 kurze Zeilen, der erste Satz nennt das Thema. Meldet das Werkzeug ZU LANG, kürzen.
 - Titelbild immer bewusst setzen: `videoCoverMilliseconds` 1000 bei lustigen Reels (erster Satz), bei Werbung und Kundenstimmen eine Stelle im letzten Teil mit dem Angebot.
 - Szenen so beschreiben, dass Gesichter und das Lustige über 1200 Pixel liegen, also im oberen und mittleren Teil. Das Schild darf sie nicht verdecken.
 - Karussell: Webadresse steht auf der ersten Folie unter der Überschrift, Rand mindestens 80 Pixel.
@@ -35,7 +35,7 @@ Alles Wichtige muss lesbar sein, ohne dass jemand den Beitrag antippt.
 - Rohvideos ohne Schrift (`quellen/szene.mp4`) immer aufheben.
 
 ## Inhalt
-- Reel: 7 Sekunden, eine komische Alltagsszene, trockener Blick in die Kamera, keine Sprache. Köpfe und Handlung in der oberen Hälfte bis Mitte, unten Platz für das Schild.
+- Reel: insgesamt 10 Sekunden (Wunsch des Inhabers vom 30.12.: 4 bis 5 Sekunden Szene sind zu kurz, man versteht das Thema nicht). Aufbau: 0 bis 4 s Problem, 4 bis 6 s trockener Blick in die Kamera mit Frage an den Zuschauer, 6 bis 10 s Lösung klar gezeigt (Handy-Ansicht oder Angebot). Muss ohne Ton verständlich sein: was man nur hört, zusätzlich als Sprechblase zeigen. Die Pointe nie abschneiden. Vorlage: `ablauf`, `dauer`, `blase`, `musik_ab` in 2027-01-01/paket.json. Köpfe und Handlung in der oberen Hälfte bis Mitte, unten Platz für das Schild.
 - Zielgruppen abwechseln: Profis, die einen Platz suchen, und Salons mit leerem Stuhl oder Raum. Berufe abwechseln.
 - Karussell: 5 bis 6 Folien, eine klare Idee, am Ende eine Frage.
 - Preise nur aus echten Inseraten auf beautyspacebooking.com, am selben Tag nachgesehen, mit Stand-Datum. Nichts erfinden: keine Kundenstimmen, Nutzerzahlen, Verdienstversprechen oder „nur noch X Plätze“.
