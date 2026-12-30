@@ -27,11 +27,17 @@ Metricool-Marke 9367931, Instagram und Facebook. 10:00 nützlicher Kurzclip, 12:
 - Botschaft zum Start: „Wir haben gerade gestartet, in Wien und in ganz Österreich. Warte nicht.“ Nicht so tun, als gäbe es schon Räume zum Buchen.
 - Für Trainer: Sie können selbstständig mit ihrer eigenen Gruppe trainieren, ohne eigenes Studio.
 - Für Studios (Stand 28.12.2026, vor Verwendung auf der Webseite prüfen): Preis, Zeiten und Regeln bestimmen sie selbst, keine Provision auf Buchungen.
-- STARTAKTION für Studios (vom Inhaber bestätigt 30.12.2026): Die ersten 20 Inserate sind 6 Monate gratis mit Code START6. Danach 9,99 € + USt. pro Monat, keine Bindung, jederzeit kündbar. Regeln:
+- STARTAKTION für Studios (vom Inhaber bestätigt 30.12.2026): Die ersten 20 Inserate sind 6 Monate gratis mit Code START6. Danach 9,99 € + USt. pro Monat. Kündigung laut Webseite (/legal/gebuehrenuebersicht, Stand 26.12.2026): in der Gratis-Zeit kostenlos, danach 30 Tage Frist zum Monatsende. Deshalb NICHT „jederzeit kündbar“ oder „keine Bindung“ schreiben, solange das dort so steht, sondern „In der Gratis-Zeit kostenlos kündbar, danach 30 Tage zum Monatsende“. Regeln:
   - Vor jeder Verwendung auf der Startseite nachsehen, ob die Aktion noch dort steht. Wenn nicht: weglassen und dem Inhaber melden.
   - Der Preis danach steht immer dabei (im Bild oder im Text), Code immer genau START6.
   - Nie behaupten, wie viele Plätze noch frei oder schon vergeben sind.
   - In jedem Text für Studios kurz erwähnen. Als Hauptthema im Bild etwa zweimal pro Woche, immer mit neuer Idee. Zuerst: Karussell am 1.1.2027.
+- TEILEN UND EMPFEHLEN (vom Inhaber gewünscht 30.12.2026):
+  - Läuft: „Schick das deinem Studio“. Etwa jeder dritte Beitrag, vor allem für Trainer: am Ende bitten, ihn an ein Studio mit leeren Stunden weiterzuleiten. Im Text ein fertiger Satz zum Kopieren mit START6 und dem Preis danach.
+  - Läuft: Gründungsstudios. Aufruf: Die ersten 20 Studios bekommen einen eigenen Vorstellungsbeitrag. Vorstellen nur mit echten Fotos und Zustimmung, die der Inhaber bestätigt.
+  - Läuft: Wunschraum. Trainer nach Bezirk, Sportart und Uhrzeit fragen. Nur echte Antworten verwenden, ohne Namen, keine Zahlen erfinden.
+  - Noch NICHT veröffentlichen: Studio wirbt Studio (Belohnung und Ablauf offen) und Trainer bringt Studio (3 Monate Pro-Mitgliedschaft, Leistungen und Ablauf offen). Erst nach Bestätigung des Inhabers.
+  - Kein „Teile und gewinne“, keine Belohnung fürs Teilen oder Markieren.
 - Karussell: 5 bis 6 Folien, eine klare Idee, am Ende eine Frage.
 - Mietpreise nur aus echten Inseraten, am selben Tag nachgesehen, mit Datum. Nichts erfinden: keine Kundenstimmen, Nutzerzahlen, Verdienst- oder Trainingserfolge, kein „nur noch X Plätze“.
 - KI-Räume nie als echtes Inserat zeigen. KI immer kennzeichnen (Text, `isAiGenerated`, TikTok `isAigc`).
