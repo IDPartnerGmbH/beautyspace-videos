@@ -29,8 +29,11 @@ A+=[(f"{K}/{k}.png","models/gemini-3.1-flash-image:generateContent",{"contents":
 with ThreadPoolExecutor(5) as e: F=[x for x in e.map(job,A) if x]
 if F: sys.exit("\n".join(F))
 subprocess.run(["node",f"{W}/paket.js",D],check=True)
+# optional: quellen/musik.mp3 loest ab 4,7 s den Szenenton ab; "schluss_handy": true zeigt am Schluss quellen/handy-<l>.png (werkzeug/handy.js)
+M=os.path.exists(f"{K}/musik.mp3")
+TON="[0:a]aresample=48000,afade=t=out:st=4.55:d=0.15,apad[s];[3:a]aresample=48000,volume=2.2,atrim=0:2.3,afade=t=in:d=0.25,afade=t=out:st=1.8:d=0.5,adelay=4700:all=1[m];[s][m]amix=inputs=2:normalize=0:duration=longest,alimiter=limit=0.9[ton];"
 def reel(l):
-    subprocess.run(["ffmpeg","-v","error","-y","-i",f"{K}/szene.mp4","-loop","1","-t","7","-i",f"{K}/{l}-a.png","-loop","1","-t","7","-i",f"{K}/{l}-b.png","-filter_complex","[0:v]scale=1080:1920:flags=lanczos[v];[v][1:v]overlay=enable='lt(t,4.7)'[x];[x][2:v]overlay=enable='gte(t,4.7)'","-t","7","-c:v","libx264","-crf","18","-preset","veryfast","-pix_fmt","yuv420p","-c:a","aac","-movflags","+faststart",f"{D}/{l}/reel.mp4"],check=True)
+    subprocess.run(["ffmpeg","-v","error","-y","-i",f"{K}/szene.mp4","-loop","1","-t","7","-i",f"{K}/{l}-a.png","-loop","1","-t","7","-i",f"{K}/{l}-b.png",*(["-ss","30","-t","7","-i",f"{K}/musik.mp3"] if M else []),"-filter_complex",(TON if M else "")+"[0:v]scale=1080:1920:flags=lanczos[v];[v][1:v]overlay=enable='lt(t,4.7)'[x];[x][2:v]overlay=enable='gte(t,4.7)'[o]","-map","[o]","-map","[ton]" if M else "0:a?","-t","7","-c:v","libx264","-crf","18","-preset","veryfast","-pix_fmt","yuv420p","-c:a","aac","-movflags","+faststart",f"{D}/{l}/reel.mp4"],check=True)
     subprocess.run(["ffmpeg","-v","error","-y","-i",f"{D}/{l}/reel.mp4","-vf","crop=1080:1440:0:240,fps=8/7,scale=300:-1,tile=8x1","-frames:v","1",f"{K}/kontrolle-reel-{l}.jpg"],check=True)
     if J["sprachen"][l]["folien"]: subprocess.run(["ffmpeg","-v","error","-y","-i",f"{D}/{l}/karussell-%d.jpg","-vf",f"scale=440:-1,tile={len(J['sprachen'][l]['folien'])}x1","-frames:v","1",f"{K}/kontrolle-karussell-{l}.jpg"],check=True)
 with ThreadPoolExecutor(4) as e: list(e.map(reel,J["sprachen"]))

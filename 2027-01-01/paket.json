@@ -1,0 +1,164 @@
+{
+ "schluss_handy": true,
+ "video": "Vertical 9:16 photorealistic comedy scene, 7 seconds, one continuous static medium-wide shot in a calm, warm massage room in Europe. An adult woman client lies on her back on a massage table, seen from the side, wearing a white t-shirt and covered up to the chest with a thick blanket, eyes closed, blissfully relaxed. A massage therapist in her thirties in a white tunic stands behind the head end and gently massages the client's temples. On a wooden shelf right behind them, clearly visible between them, stands one small plain round loudspeaker without any logo. First 1.5 seconds: complete calm. Then suddenly the loudspeaker blasts a loud, brash radio commercial jingle and visibly shakes and jumps on the shelf; the client's eyes snap wide open and she lifts her head in shock, hair slightly messy. By second 3.5 the therapist, hands still on the client's temples, looks straight into the camera completely deadpan and keeps looking until the end. All faces and the loudspeaker are in the upper half of the frame; the lower third shows only the blanket and the table. Soft daylight, warm neutral colours with blush and green accents. Sound: quiet room, then a loud cheesy advertising jingle with trumpets, bells and a slide whistle, no voices, no words. No dialogue, no text, no logos, no captions.",
+ "bilder": {
+  "a": "A small plain round loudspeaker without logo on a wooden shelf in a bright modern beauty salon, sharp in the foreground on the left; behind it, softly blurred but recognisable, a cheerful woman hairdresser moves to music while styling the hair of a smiling client.",
+  "b": "A calm massage: an adult woman client in a white t-shirt lies on a treatment bed under a thick blanket, eyes closed, a massage therapist in a white tunic gently massages her temples. Candle and eucalyptus branches beside them.",
+  "c": "A nail artist and her client sit at a manicure table in a bright modern salon and laugh together while the nail artist paints the client's nails. Natural hands with five fingers each.",
+  "d": "A barber with a beard and leather apron trims the beard of a relaxed male client in a classic barber chair, dark green tiles, warm evening light, both in a good mood."
+ },
+ "sprachen": {
+  "de": {
+   "hook": "Entspannung.<br>Und dann: Werbung.",
+   "schluss": "Musik für deinen<br>Salon. Ohne Werbung.",
+   "folien": [
+    {
+     "typ": "cover",
+     "bild": "a",
+     "h": "Welche Musik passt zu deinem Salon?",
+     "sub": "Drei Stimmungen. Ohne Werbung."
+    },
+    {
+     "typ": "foto",
+     "bild": "b",
+     "h": "1. Ruhig",
+     "sub": "Für Massage und Kosmetik. Damit beim Entspannen niemand Autoreifen verkauft."
+    },
+    {
+     "typ": "foto",
+     "bild": "c",
+     "h": "2. Modern",
+     "sub": "Für Haare und Nägel. Gute Laune, bei der man sich trotzdem unterhalten kann."
+    },
+    {
+     "typ": "foto",
+     "bild": "d",
+     "h": "3. Barber",
+     "sub": "Für deinen Barbershop. Weil Panflöte und Bartschnitt nicht zusammenpassen."
+    },
+    {
+     "typ": "handy",
+     "h": "1, 2 oder 3?",
+     "sub": "Was läuft bei dir im Salon?",
+     "adresse": "beautyspacebooking.com/de/music"
+    }
+   ],
+   "text_reel": "Tiefenentspannt. Für genau vier Minuten. Dann kam die Autowerbung. 📢\n\nAuf BeautySpaceBooking gibt es jetzt Musik für deinen Salon: ruhig, modern oder Barber. Ohne Werbung und ohne Unterbrechung.\n\nHörprobe gleich auf der Seite, durchgehend läuft sie mit Konto.\n👉 beautyspacebooking.com/de/music\n\nWelche Werbung hat dir schon einmal eine Behandlung ruiniert?\n\nVideo und Musik mit KI erstellt. Ob du Musik im Salon melden musst (AKM, GEMA, SUISA), klärst du bitte selbst.\n\n#Massage #Kosmetikstudio #SalonMusik",
+   "text_karussell": "Ruhig, Modern oder Barber: Was läuft bei dir? 🎶\n\nNeu auf BeautySpaceBooking: Musik für deinen Salon, ohne Werbung und ohne Unterbrechung. Such dir eine Stimmung aus und lass sie laufen, solange du arbeitest. Hörprobe auf der Seite, durchgehend mit Konto.\n\n👉 beautyspacebooking.com/de/music\n\nSchreib uns 1, 2 oder 3 in die Kommentare.\n\nBilder und Musik mit KI erstellt. Ob du Musik im Salon melden musst (AKM, GEMA, SUISA), klärst du bitte selbst.\n\n#SalonMusik #Friseursalon #Barbershop"
+  },
+  "en": {
+   "hook": "Total relaxation.<br>Then: the ads.",
+   "schluss": "Music for your<br>salon. No ads.",
+   "folien": [
+    {
+     "typ": "cover",
+     "bild": "a",
+     "h": "Which music suits your salon?",
+     "sub": "Three moods. No ads."
+    },
+    {
+     "typ": "foto",
+     "bild": "b",
+     "h": "1. Calm",
+     "sub": "For massage and skincare. So nobody sells car tyres mid-treatment."
+    },
+    {
+     "typ": "foto",
+     "bild": "c",
+     "h": "2. Modern",
+     "sub": "For hair and nails. Good mood, and you can still hear each other talk."
+    },
+    {
+     "typ": "foto",
+     "bild": "d",
+     "h": "3. Barber",
+     "sub": "For your barbershop. Because pan flutes and beard trims don’t mix."
+    },
+    {
+     "typ": "handy",
+     "h": "1, 2 or 3?",
+     "sub": "What’s playing in your salon?",
+     "adresse": "beautyspacebooking.com/en/music"
+    }
+   ],
+   "text_reel": "Fully relaxed. For exactly four minutes. Then came the car ad. 📢\n\nBeautySpaceBooking now has music for your salon: calm, modern or barber. No ads, no interruptions.\n\nListen to a sample on the page; with an account it keeps playing.\n👉 beautyspacebooking.com/en/music\n\nWhich ad has ruined a treatment for you?\n\nVideo and music made with AI. Please check yourself whether you need to register music played in your salon.\n\n#MassageTherapist #SalonMusic #BeautySalon",
+   "text_karussell": "Calm, Modern or Barber: what’s playing in your salon? 🎶\n\nNew on BeautySpaceBooking: music for your salon, with no ads and no interruptions. Pick a mood and let it play while you work. Sample on the page, full playback with an account.\n\n👉 beautyspacebooking.com/en/music\n\nComment 1, 2 or 3.\n\nImages and music made with AI. Please check yourself whether you need to register music played in your salon.\n\n#SalonMusic #HairSalon #Barbershop"
+  },
+  "es": {
+   "hook": "Relax total.<br>Y de repente: anuncios.",
+   "schluss": "Música para tu<br>salón. Sin anuncios.",
+   "folien": [
+    {
+     "typ": "cover",
+     "bild": "a",
+     "h": "¿Qué música le va a tu salón?",
+     "sub": "Tres ambientes. Sin anuncios."
+    },
+    {
+     "typ": "foto",
+     "bild": "b",
+     "h": "1. Tranquila",
+     "sub": "Para masajes y estética. Para que nadie venda neumáticos en pleno relax."
+    },
+    {
+     "typ": "foto",
+     "bild": "c",
+     "h": "2. Moderna",
+     "sub": "Para pelo y uñas. Buen rollo, y aún podéis charlar."
+    },
+    {
+     "typ": "foto",
+     "bild": "d",
+     "h": "3. Barber",
+     "sub": "Para tu barbería. Porque flauta de pan y navaja no pegan."
+    },
+    {
+     "typ": "handy",
+     "h": "¿1, 2 o 3?",
+     "sub": "¿Qué suena en tu salón?",
+     "adresse": "beautyspacebooking.com/es/music"
+    }
+   ],
+   "text_reel": "Relax absoluto. Durante cuatro minutos exactos. Luego llegó el anuncio de coches. 📢\n\nEn BeautySpaceBooking ya hay música para tu salón: tranquila, moderna o barber. Sin anuncios ni interrupciones.\n\nEscucha una muestra en la página; con cuenta suena sin parar.\n👉 beautyspacebooking.com/es/music\n\n¿Qué anuncio te ha estropeado un tratamiento?\n\nVídeo y música creados con IA. Consulta por tu cuenta si debes declarar la música de tu salón (por ejemplo, a la SGAE).\n\n#Masajista #CentroDeEstética #MúsicaParaSalones",
+   "text_karussell": "Tranquila, Moderna o Barber: ¿qué suena en tu salón? 🎶\n\nNovedad en BeautySpaceBooking: música para tu salón, sin anuncios ni interrupciones. Elige el ambiente y déjala sonar mientras trabajas. Muestra en la página, reproducción completa con cuenta.\n\n👉 beautyspacebooking.com/es/music\n\nEscríbenos 1, 2 o 3 en los comentarios.\n\nImágenes y música creadas con IA. Consulta por tu cuenta si debes declarar la música de tu salón (por ejemplo, a la SGAE).\n\n#MúsicaParaSalones #Peluquería #Barbería"
+  },
+  "pl": {
+   "hook": "Pełen relaks.<br>I nagle: reklama.",
+   "schluss": "Muzyka do salonu.<br>Bez reklam.",
+   "folien": [
+    {
+     "typ": "cover",
+     "bild": "a",
+     "h": "Jaka muzyka pasuje do Twojego salonu?",
+     "sub": "Trzy nastroje. Bez reklam."
+    },
+    {
+     "typ": "foto",
+     "bild": "b",
+     "h": "1. Spokojna",
+     "sub": "Do masażu i kosmetyki. Żeby nikt nie sprzedawał opon w środku relaksu."
+    },
+    {
+     "typ": "foto",
+     "bild": "c",
+     "h": "2. Nowoczesna",
+     "sub": "Do włosów i paznokci. Dobry nastrój, przy którym da się rozmawiać."
+    },
+    {
+     "typ": "foto",
+     "bild": "d",
+     "h": "3. Barber",
+     "sub": "Do Twojego barbershopu. Bo fletnia Pana i trymer to nie duet."
+    },
+    {
+     "typ": "handy",
+     "h": "1, 2 czy 3?",
+     "sub": "Co gra w Twoim salonie?",
+     "adresse": "beautyspacebooking.com/pl/music"
+    }
+   ],
+   "text_reel": "Pełen relaks. Dokładnie przez cztery minuty. Potem weszła reklama samochodów. 📢\n\nNa BeautySpaceBooking jest już muzyka do Twojego salonu: spokojna, nowoczesna lub barber. Bez reklam i bez przerw.\n\nPróbki posłuchasz na stronie, z kontem muzyka gra dalej.\n👉 beautyspacebooking.com/pl/music\n\nJaka reklama zepsuła Ci kiedyś zabieg?\n\nWideo i muzyka stworzone przez AI. Sprawdź we własnym zakresie, czy musisz zgłosić muzykę w salonie (np. do ZAiKS).\n\n#Masaż #SalonKosmetyczny #MuzykaDoSalonu",
+   "text_karussell": "Spokojna, Nowoczesna czy Barber: co gra u Ciebie? 🎶\n\nNowość na BeautySpaceBooking: muzyka do Twojego salonu, bez reklam i bez przerw. Wybierz nastrój i niech gra, dopóki pracujesz. Próbka na stronie, pełne odtwarzanie z kontem.\n\n👉 beautyspacebooking.com/pl/music\n\nNapisz w komentarzu 1, 2 lub 3.\n\nZdjęcia i muzyka stworzone przez AI. Sprawdź we własnym zakresie, czy musisz zgłosić muzykę w salonie (np. do ZAiKS).\n\n#MuzykaDoSalonu #SalonFryzjerski #Barbershop"
+  }
+ }
+}
