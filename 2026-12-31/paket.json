@@ -1,0 +1,79 @@
+{
+ "video": "Vertical 9:16 photorealistic deadpan comedy scene, 7 seconds, one continuous static wide full-length shot in a bright modern empty fitness studio with light wooden floor, plain light wall and large windows on one side. A studio owner, a man in his fifties with short grey hair, plain black t-shirt and black training trousers, plain black shoes without any marks, stands in the centre of the room a few metres away from the camera, holding a plain stopwatch in one hand and a small lime green towel over his shoulder. The only participant of his class is a small plain round dark grey robot vacuum cleaner without any markings, driving slowly laps across the empty wooden floor in the foreground close to the camera, wearing a tiny white terry sweatband around its body. The man coaches it with complete seriousness: he claps to encourage it, points the way with his arm, checks the stopwatch and nods with approval. In the last two seconds the robot vacuum stops in the foreground and the man looks straight into the camera, completely deadpan, motionless. His head is in the upper half of the frame, clearly below the top quarter, which shows only plain wall and ceiling; the robot vacuum stays in the lowest quarter of the frame the whole time. Nobody else is in the room. Natural daylight, neutral graphite, white and light wood colours with lime green accents. Only natural sounds: two claps, soft humming of the vacuum cleaner. No dialogue, no music, no text, no numbers, no logos, no captions.",
+ "bilder": {
+  "a": "An open blank notebook with empty pages and a simple black pen lying on a light wooden studio floor in the lower half of the picture, next to it a plain silver whistle on a black cord, a lime green resistance band and a small rolled dark towel. The upper half shows only the calm blurred empty bright studio. Nobody in the picture.",
+  "b": "A tired but cheerful personal trainer, a woman in her thirties in plain black sportswear, sits on a wooden bench in a small gym changing area, holding a small espresso cup; next to her on the bench stands a long neat row of many empty small white espresso cups. Slightly comical, dry humour. Her full head visible in the centre of the picture with space above.",
+  "c": "Close view of a large plain black sports bag standing open on a wooden floor, hopelessly overfilled: tangled resistance bands, a jump rope, single socks, a rolled towel, a lime green massage ball, and a forgotten old wrinkled apple on top. Slightly comical. Nobody in the picture.",
+  "d": "An empty bright training room in an old Viennese building with high ceiling, tall white casement windows, herringbone parquet floor, a few dark yoga mats laid out in a circle and one lime green mat among them, winter morning light, nobody in the picture."
+ },
+ "sprachen": {
+  "de": {
+   "hook": "Letzter Kurs 2026.<br>Ein Teilnehmer.<small>Leere Stunden im Studio? Vermiete sie.</small>",
+   "hook_px": 70,
+   "schluss": "Vorsatz für 2027:<br>Raum vermieten.<small>Neu: in Wien und ganz Österreich</small>",
+   "schluss_px": 72,
+   "folien": [
+    {
+     "typ": "cover",
+     "bild": "a",
+     "pos": "50% 100%",
+     "px": 66,
+     "h": "5 Vorsätze für Trainer 2027",
+     "sub": "Nummer 5 lohnt sich wirklich."
+    },
+    {
+     "typ": "foto",
+     "bild": "b",
+     "nr": "1",
+     "h": "Weniger Kaffee zwischen den Kunden.",
+     "sub": "Nur noch einen. Pro Kunde.",
+     "pos": "50% 78%",
+     "foto_h": 800
+    },
+    {
+     "typ": "text",
+     "bloecke": [
+      [
+       "2",
+       "Selbst mehr dehnen.",
+       "Nicht nur davon erzählen."
+      ],
+      [
+       "3",
+       "Pünktlich Schluss machen.",
+       "„Nur noch zehn!“ zählt nicht."
+      ]
+     ]
+    },
+    {
+     "typ": "foto",
+     "bild": "c",
+     "nr": "4",
+     "h": "Die Sporttasche ausräumen.",
+     "sub": "Der Apfel ist von 2025.",
+     "pos": "50% 50%"
+    },
+    {
+     "typ": "text",
+     "bloecke": [
+      [
+       "5",
+       "Mit deiner eigenen Gruppe starten.",
+       "Selbstständig, auch ohne eigenes Studio.<br>Neu in Wien und ganz Österreich."
+      ]
+     ]
+    },
+    {
+     "typ": "ende",
+     "bild": "d",
+     "h": "Was ist dein Vorsatz für 2027?",
+     "sub": "Schreib ihn in die Kommentare.",
+     "px": 54,
+     "pos": "50% 96%"
+    }
+   ],
+   "text_reel": "Immer pünktlich. Nie krank. Redet allerdings wenig. 🤖\n\nWenn in deinem Studio nur noch der Staubsauger Runden dreht, haben wir einen Vorsatz für dich: Vermiete die leeren Stunden an Trainerinnen und Trainer. Zeiten, Preis und Regeln bestimmst du. Keine Provision auf Buchungen.\n\n🎁 Die ersten 20 Inserate: 6 Monate gratis mit Code START6, danach 9,99 € + USt. pro Monat (Stand 30.12.2026).\n\n🚀 Neu in Wien und in ganz Österreich. Warte nicht und sei von Anfang an dabei.\n\n👉 trainingsraummieten.at\n\nWie heißt euer Saugroboter? Wir sammeln Namen!\n\nVideo mit KI erstellt.\n\n#StudioVermieten #TrainingsraumVermieten #Studioleitung #Silvester #Österreich",
+   "text_karussell": "Welcher Vorsatz hält bei dir bis Februar? 😅\n\nNummer 1 bis 4 sind schwierig, das wissen wir. Nummer 5 geht leichter: Trainiere selbstständig mit deiner eigenen Gruppe. Dafür brauchst du kein eigenes Studio, nur einen Raum für die Stunden, die du wirklich brauchst.\n\n🚀 trainingsraummieten.at ist neu, in Wien und in ganz Österreich. Wir haben gerade erst gestartet. Registriere dich kostenlos und sei von Anfang an dabei.\n\n👉 trainingsraummieten.at\n\nSchreib deinen Vorsatz für 2027 in die Kommentare und schick den Beitrag an eine Kollegin mit zu viel Kaffee.\n\nBilder mit KI erstellt.\n\n#PersonalTrainer #Trainerleben #Neujahrsvorsätze #TrainingsraumWien #Österreich"
+  }
+ }
+}

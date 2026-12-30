@@ -3,7 +3,7 @@
 Dieser Zweig (`trainingsraummieten`) gehört nur zu trainingsraummieten.at. Die Zweige `main` und `beautyspacebooking` gehören zu anderen Marken und werden hier nie angefasst. Diese Ablage ist öffentlich: keine Zahlen aus Statistik oder Werbung, keine Kontaktdaten.
 
 ## Paket bauen
-1. `<tag>/paket.json` schreiben (Vorlage: letzter Tag). Felder: `video` (Szene, englisch), `bilder` (Name: Beschreibung), `sprachen.de` mit `hook`, `schluss`, `folien`, `text_reel`, `text_karussell`. Optional `hook_oben`, `schluss_oben` (Pixel von oben), `hook_px`, `schluss_px`.
+1. `<tag>/paket.json` schreiben (Vorlage: letzter Tag). Felder: `video` (Szene, englisch), `bilder` (Name: Beschreibung), `sprachen.de` mit `hook`, `schluss`, `folien`, `text_reel`, `text_karussell`. Optional `hook_oben`, `schluss_oben` (Pixel von oben), `hook_px`, `schluss_px`, je Folie `pos` (Ausschnitt) und `foto_h` (Fotohöhe, normal 680).
 2. `python3 werkzeug/paket.py <tag>`. Meldet das Werkzeug OVERLAP: Text kürzen oder verkleinern.
 3. `quellen/kontrolle-*.jpg` und alle Folien einzeln ansehen: Köpfe nicht angeschnitten, Hände natürlich, Witz ohne Ton verständlich, Text verdeckt kein Gesicht, keine Markenzeichen (auch auf Schuhen, Kleidung, Autos). `pos` verschiebt den Bildausschnitt.
 4. Auf diesen Zweig pushen und Links mit Commit-Nummer verwenden.
@@ -41,3 +41,4 @@ Metricool-Marke 9367931, Instagram und Facebook. 10:00 nützlicher Kurzclip, 12:
 ## Bisherige Ideen (nicht wiederholen)
 - 29.12.: Reel Kurs mit Gymnastikbällen (Studios); Karussell 5 Zeichen, dass du einen Trainingsraum brauchst (Trainer)
 - 30.12.: Reel Gruppentraining im Aufzug (Trainer); Karussell Was dein Studio macht, wenn keiner da ist, Protokoll 13 bis 16 Uhr (Studios)
+- 31.12.: Reel Letzter Kurs 2026, einziger Teilnehmer ist ein Saugroboter (Studios); Karussell 5 Vorsätze für Trainer 2027 (Trainer)
