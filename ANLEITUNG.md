@@ -27,6 +27,11 @@ Metricool-Marke 9367931, Instagram und Facebook. 10:00 nützlicher Kurzclip, 12:
 - Botschaft zum Start: „Wir haben gerade gestartet, in Wien und in ganz Österreich. Warte nicht.“ Nicht so tun, als gäbe es schon Räume zum Buchen.
 - Für Trainer: Sie können selbstständig mit ihrer eigenen Gruppe trainieren, ohne eigenes Studio.
 - Für Studios (Stand 28.12.2026, vor Verwendung auf der Webseite prüfen): Preis, Zeiten und Regeln bestimmen sie selbst, keine Provision auf Buchungen.
+- STARTAKTION für Studios (vom Inhaber bestätigt 30.12.2026): Die ersten 20 Inserate sind 6 Monate gratis mit Code START6. Danach 9,99 € + USt. pro Monat, keine Bindung, jederzeit kündbar. Regeln:
+  - Vor jeder Verwendung auf der Startseite nachsehen, ob die Aktion noch dort steht. Wenn nicht: weglassen und dem Inhaber melden.
+  - Der Preis danach steht immer dabei (im Bild oder im Text), Code immer genau START6.
+  - Nie behaupten, wie viele Plätze noch frei oder schon vergeben sind.
+  - In jedem Text für Studios kurz erwähnen. Als Hauptthema im Bild etwa zweimal pro Woche, immer mit neuer Idee. Zuerst: Karussell am 1.1.2027.
 - Karussell: 5 bis 6 Folien, eine klare Idee, am Ende eine Frage.
 - Mietpreise nur aus echten Inseraten, am selben Tag nachgesehen, mit Datum. Nichts erfinden: keine Kundenstimmen, Nutzerzahlen, Verdienst- oder Trainingserfolge, kein „nur noch X Plätze“.
 - KI-Räume nie als echtes Inserat zeigen. KI immer kennzeichnen (Text, `isAiGenerated`, TikTok `isAigc`).
