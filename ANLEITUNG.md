@@ -15,6 +15,7 @@ Metricool-Marke 9367931, Instagram und Facebook. 10:00 nützlicher Kurzclip, 12:
 - Graphit #17181c, Limette #c6f432, auf Limette nur dunkle Schrift. Überschriften Archivo, Text Inter. Macht das Werkzeug.
 - Immer der volle Name trainingsraummieten.at, nie abgekürzt. Das T-Logo NIE neben dem Namen. Ab und zu darf es allein auf einer Folie stehen (`"logo":"T"`), der Name muss im Beitrag trotzdem vorkommen.
 - EIN SCHILD: Hauptsatz, kurze Zusatzzeile, dünne Linie, Webadresse stehen immer zusammen in einem Block, möglichst mittig, nie eines oben und eines unten (Wunsch des Inhabers 29.12.2026). Höchstens 3 kurze Zeilen plus Webadresse.
+- Schild über Fotos und Videos: Limette mit 65 % Deckkraft, schwarze Schrift voll deckend (Wunsch des Inhabers 30.12.2026, steht in werkzeug/paket.js). Kurzclips auf dunklem Grund: Schild deckend, sonst wird es trüb.
 - Hochformat: Text nur zwischen 240 und 1500 Pixel von oben; Instagram-Profil zeigt 240 bis 1680. Webadresse vom ersten bis zum letzten Bild. Schild im Reel ab 1000 Pixel (`schild_oben` verschiebt es), Köpfe müssen darüber bleiben. Szenen so beschreiben, dass Gesichter in der oberen Bildhälfte und der Witz nicht genau hinter dem Schild liegt.
 - Karussell: Rand mindestens 110 Pixel links und rechts, 80 oben und unten.
 - Titelbild: immer bewusst setzen (`videoCoverMilliseconds` 500). Es zeigt das große Schild mit Thema, Zusatzzeile mit der wichtigsten Information und Webadresse. Die Zusatzzeile im `hook` als `<small>`.
