@@ -22,7 +22,7 @@ Metricool-Marke 9367931, Instagram und Facebook. 10:00 nützlicher Kurzclip, 12:
 - Vor dem Einplanen Anfang, Mitte, Ende im Zuschnitt 3:4 und in Handygröße ansehen. Bilder und Videos ohne Schrift immer aufheben (`quellen/`, `nuetzlich/roh/`).
 
 ## Inhalt
-- Reel: so lang, wie die Geschichte braucht, meist 8 bis 10 Sekunden, nie über 10 (Wunsch des Inhabers 30.12.2026). `"dauer":10` in paket.json. Lehnt Google die Länge ab: 8 versuchen, sonst 7. Trockener Alltagshumor, keine Sprache nötig.
+- Reel: so lang, wie die Geschichte braucht, meist 8 bis 10 Sekunden, nie über 10 (Wunsch des Inhabers 30.12.2026). `"dauer":10` in paket.json. 10 Sekunden funktionieren (getestet 31.12.2026). Trockener Alltagshumor, keine Sprache nötig.
 - Reel, Texte: `"texte":[[von,bis,Text,Schriftgröße],...]` in Sekunden statt `hook` und `schluss`. 2 bis 3 Texte, jeder mindestens 2,5 Sekunden lesbar.
 
 ### Zuerst das Drehbuch, dann das Video (Pflicht)
@@ -36,7 +36,6 @@ Vor jeder Videoerzeugung aufschreiben und prüfen:
 Nach der Erzeugung: Ist die Geschichte ohne Erklärung verständlich? Wenn nicht, einmal neu, sonst Termin frei lassen.
 
 ### Drehbücher auf Vorrat
-- A (Trainer): Training im Schneesturm im Park. Trainerin strahlt vor Begeisterung, die Gruppe macht zugeschneit Kniebeugen. Texte: „Training im Freien“, hat sie gesagt. / „Das wird lustig“, hat sie gesagt. / Nächstes Mal mit Dach.
 - B (Trainer): Personal Training im winzigen Wohnzimmer. Kunde macht einen Ausfallschritt und steht mit einem Fuß im Hundekorb, der Hund schaut in die Kamera. Texte: Personal Training im Wohnzimmer. / „Und jetzt ein großer Schritt nach vorn.“ / Zeit für einen richtigen Raum.
 - C (Studios): Studiobesitzer schleicht auf Zehenspitzen durch das leere Studio und deckt die Kettlebells mit einer Decke zu. Texte: Pssst. Um 14 Uhr schläft unser Studio. / (nur Webadresse) / Weck es auf. Vermiete die leeren Stunden.
 
@@ -73,3 +72,4 @@ Nach der Erzeugung: Ist die Geschichte ohne Erklärung verständlich? Wenn nicht
 - 30.12.: Reel Gruppentraining im Aufzug (Trainer); Karussell Was dein Studio macht, wenn keiner da ist, Protokoll 13 bis 16 Uhr (Studios)
 - 31.12.: Reel Letzter Kurs 2026, einziger Teilnehmer ist ein Saugroboter (Studios); Karussell 5 Vorsätze für Trainer 2027 (Trainer)
 - 1.1.2027: Reel Gruppe drückt sich am Fenster eines leeren Studios die Nase platt, „Schick das deinem Studio“ (Trainer); Karussell 6 Monate gratis inserieren mit START6 in 4 Schritten (Studios)
+- 2.1.2027: Reel Training im Schneesturm, „Nächstes Mal mit Dach“ (Trainer); Karussell 5 Ausreden, warum dein Studio leer steht (Studios)

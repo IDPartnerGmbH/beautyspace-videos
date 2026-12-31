@@ -1,0 +1,97 @@
+{
+ "dauer": 10,
+ "schild_oben": 1165,
+ "video": "Vertical 9:16 photorealistic comedy scene, 10 seconds, one continuous static wide full-length shot in a city park in the middle of a heavy snowstorm. From the very first frame thick snow flies sideways through the picture. In front stands a fitness trainer, a woman in her thirties in a bright lime green winter jacket and black leggings with a ponytail, radiating with joy and enthusiasm, big smile, cheerfully clapping and demonstrating squats as if it were a perfect summer day. Behind her in one row stand four adult participants, two women and two men of different ages, in plain black and grey sportswear, completely covered in snow: thick snow on their heads, shoulders and eyebrows, stiff, frozen and miserable, slowly doing squats. During the shot the storm gets stronger and the snow piles on the heads of the participants grow higher, while the trainer becomes even more enthusiastic and gives two thumbs up. In the last three seconds all four participants stop moving, stand frozen like snowmen and look straight into the camera, completely deadpan, while the trainer in front keeps happily squatting and smiling. All faces are clearly visible in the upper half of the frame, well below the top quarter, which shows only grey snowy sky and bare trees. The bottom third shows only legs and deep snow. Everyone wears plain clothes without any marks. Natural cold winter light, graphite, white and lime green colours. Only natural sounds: howling wind, clapping hands. No dialogue, no music, no text, no logos, no captions.",
+ "bilder": {
+  "a": "A studio owner, a woman in her forties in plain black sportswear, sits alone on the wooden floor in the middle of a large empty bright fitness studio, bored, resting her chin on a lime green exercise ball in front of her. She is in the lower half of the picture, her full head visible in the vertical middle or lower. The upper half shows only the calm bright wall and windows. Slightly comical.",
+  "b": "A studio owner, a man in his fifties in plain black sportswear, lies stretched out on a neat stack of dark gym mats in an empty bright studio, wearing a lime green sleep mask on his forehead, yawning widely, one hand waving dismissively. Slightly comical. His full head and the stack are visible in the centre of the picture with space above.",
+  "c": "A small wooden reception desk in a bright empty fitness studio, completely buried under absurdly high wobbly towers of blank white paper; between the towers only the wide-open eyes and forehead of a studio owner with curly dark hair peek out. Slightly comical. Blank paper without any writing. The face is in the centre of the picture with space above.",
+  "d": "A bright empty training room with light wooden floor in warm afternoon sunlight, a large mirror wall, a single wooden chair with a small lime green towel over its back in the middle of the room, nobody in the picture."
+ },
+ "sprachen": {
+  "de": {
+   "texte": [
+    [
+     0,
+     3.2,
+     "„Training im Freien“,<br>hat sie gesagt.",
+     68
+    ],
+    [
+     3.2,
+     6.6,
+     "„Das wird lustig“,<br>hat sie gesagt.",
+     68
+    ],
+    [
+     6.6,
+     10,
+     "Nächstes Mal<br>mit Dach.<small>Neu in Wien und ganz Österreich</small>",
+     78
+    ]
+   ],
+   "folien": [
+    {
+     "typ": "cover",
+     "bild": "a",
+     "pos": "50% 100%",
+     "px": 62,
+     "h": "5 Ausreden, warum dein Studio leer steht",
+     "sub": "Und was wir darauf sagen.",
+     "oben": 85
+    },
+    {
+     "typ": "foto",
+     "bild": "b",
+     "nr": "1",
+     "h": "„Das ist mir zu viel Arbeit.“",
+     "sub": "Fotos machen, Zeiten wählen, fertig.",
+     "pos": "50% 55%"
+    },
+    {
+     "typ": "text",
+     "bloecke": [
+      [
+       "2",
+       "„Am Abend ist bei mir alles voll.“",
+       "Dann vermiete nur den Nachmittag."
+      ],
+      [
+       "3",
+       "„Ich lasse nicht jeden rein.“",
+       "Musst du nicht. Auf Wunsch bestätigst du jede Anfrage selbst."
+      ]
+     ]
+    },
+    {
+     "typ": "foto",
+     "bild": "c",
+     "nr": "4",
+     "h": "„Und der ganze Papierkram?“",
+     "sub": "Der Nutzungsvertrag kommt automatisch.",
+     "pos": "50% 55%"
+    },
+    {
+     "typ": "text",
+     "bloecke": [
+      [
+       "5",
+       "„Das kostet sicher wieder etwas.“",
+       "Die ersten 20 Inserate: 6 Monate gratis mit Code START6. Danach 9,99 € + USt. pro Monat."
+      ]
+     ]
+    },
+    {
+     "typ": "ende",
+     "bild": "d",
+     "h": "Welche Ausrede hast du schon gehört?",
+     "sub": "Schreib sie in die Kommentare.",
+     "px": 50,
+     "pos": "50% 70%"
+    }
+   ],
+   "text_reel": "Sie hatte recht. Es war lustig. Für sie. ❄️😅\n\nSchick das jemandem, der bei jedem Wetter draußen trainiert.\n\n💪 Du trainierst mit deiner eigenen Gruppe und hättest gern ein Dach über dem Kopf? Auf trainingsraummieten.at findest du künftig Räume, die du stundenweise mietest. Wir haben gerade erst gestartet, in Wien und in ganz Österreich. Registriere dich kostenlos und sei von Anfang an dabei.\n\n👉 trainingsraummieten.at\n\nWas war dein schlimmstes Wetter beim Training?\n\nVideo mit KI erstellt.\n\n#PersonalTrainer #OutdoorTraining #Gruppentraining #Trainerleben #Österreich",
+   "text_karussell": "Welche Ausrede kommt dir bekannt vor? 😏\n\nDein Studio steht am Nachmittag leer? Vermiete genau diese Stunden an Trainerinnen und Trainer. Zeiten, Preis und Regeln bestimmst du. Keine Provision auf Buchungen.\n\n🎁 Die ersten 20 Inserate: 6 Monate gratis mit Code START6. Danach 9,99 € + USt. pro Monat. In der Gratis-Zeit kostenlos kündbar, danach mit 30 Tagen Frist zum Monatsende. (Stand 31.12.2026)\n\n🚀 Neu in Wien und in ganz Österreich.\n\n👉 trainingsraummieten.at\n\nKennst du ein Studio mit einer guten Ausrede? Schick ihm diesen Beitrag.\n\nBilder mit KI erstellt.\n\n#StudioVermieten #TrainingsraumVermieten #Studioleitung #Pilatesstudio #Österreich"
+  }
+ }
+}
