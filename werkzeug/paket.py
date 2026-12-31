@@ -25,7 +25,7 @@ def job(a):
     if not x: return f"FEHLER {ziel}: {json.dumps(d)[:500]}"
     open(ziel,"wb").write(base64.b64decode(x))
 A=[(f"{K}/szene.mp4","interactions",{"model":"gemini-omni-1.2-flash","input":J["video"],"response_format":{"type":"video","aspect_ratio":"9:16","duration":J.get("szene_dauer","7s")}},"video/")]
-A+=[(f"{K}/{k}.png","models/gemini-3.1-flash-image:generateContent",{"contents":[{"parts":[{"text":p+STIL}]}],"generationConfig":{"responseModalities":["IMAGE"],"imageConfig":{"aspectRatio":"4:5"}}},"image/") for k,p in J["bilder"].items()]
+A+=[(f"{K}/{k}.png","models/gemini-3.1-flash-image:generateContent",{"contents":[{"parts":[{"text":p+(STIL.replace("4:5",J["formate"][k]) if k in J.get("formate",{}) else STIL)}]}],"generationConfig":{"responseModalities":["IMAGE"],"imageConfig":{"aspectRatio":J.get("formate",{}).get(k,"4:5")}}},"image/") for k,p in J["bilder"].items()]
 with ThreadPoolExecutor(5) as e: F=[x for x in e.map(job,A) if x]
 if F: sys.exit("\n".join(F))
 subprocess.run(["node",f"{W}/paket.js",D],check=True)

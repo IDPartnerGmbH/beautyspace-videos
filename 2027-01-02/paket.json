@@ -1,0 +1,303 @@
+{
+ "dauer": 10,
+ "musik_ab": 6.2,
+ "formate": {
+  "raum": "9:16"
+ },
+ "ablauf": [
+  {
+   "von": 0,
+   "bis": 4,
+   "typ": "schild"
+  },
+  {
+   "von": 4,
+   "bis": 6.2,
+   "typ": "schild"
+  },
+  {
+   "von": 6.2,
+   "bis": 8,
+   "typ": "bild",
+   "bild": "raum"
+  },
+  {
+   "von": 8,
+   "bis": 10.1,
+   "typ": "handy"
+  }
+ ],
+ "video": "Vertical 9:16 photorealistic comedy scene, 7 seconds, one continuous static wide shot in the bright hallway of a small European beauty salon. In the centre a closed white door. On the left stands a cheerful salon owner in her forties in a blush blouse, on the right a visiting beautician in her thirties in a dark green sweater holding a small notebook. First 1.2 seconds: the owner smiles proudly and turns the door handle. Then the door bursts open towards them and a big avalanche tumbles out of the completely overstuffed small room: cardboard boxes, rolled towels, a hairdryer hood, a plastic Christmas tree with baubles, a folded parasol and an inflatable flamingo, piling up knee-high on the floor. Nobody is hurt; both step back, the owner freezes with an embarrassed smile. By second 3.8 the visitor, a piece of tinsel hanging on her shoulder, slowly turns her head and looks straight into the camera completely deadpan, and keeps looking until the end. Both faces and the door opening are in the upper half of the frame; the lower third shows only floor and boxes. Natural daylight, warm neutral colours with blush and green accents. Only natural sounds: door handle, rumbling boxes, one last bauble rolling. No dialogue, no music, no text on the boxes, no logos, no captions.",
+ "bilder": {
+  "a": "A salon owner in her forties in a blush blouse stands with hands on hips and an amused smile in a small beauty treatment room that is used as storage: plain cardboard boxes, a plastic Christmas tree, towels and a folded parasol piled on and around a treatment bed. Her whole head clearly visible.",
+  "b": "A woman in casual clothes carries a plain cardboard box out of a nearly empty bright treatment room, a treatment bed and one plant behind her, energetic and happy.",
+  "c": "A woman takes a photo of a tidy bright beauty treatment room with her phone, seen from behind over her shoulder, curtains open, daylight, white treatment bed with fresh towels. The phone screen shows only the same room.",
+  "raum": "A tidy, bright, welcoming beauty treatment room with a white treatment bed and fresh folded towels, a small trolley, a round mirror, a plant and a large window with daylight, nobody in the picture. The treatment bed is in the middle of the frame."
+ },
+ "sprachen": {
+  "de": {
+   "hook": "„Der Raum ist<br>komplett frei.“",
+   "schluss": "Raum frei?<br>Kostenlos inserieren.",
+   "ablauf": [
+    "„Der Raum ist<br>komplett frei.“",
+    "Und was steckt in<br>deinem freien Raum?",
+    "Raum frei?<br>Kostenlos inserieren.",
+    "Raum frei?<br>Kostenlos inserieren."
+   ],
+   "folien": [
+    {
+     "typ": "cover",
+     "bild": "a",
+     "h": "Vom Abstellraum zum Mietraum",
+     "sub": "In 4 Schritten."
+    },
+    {
+     "typ": "foto",
+     "bild": "b",
+     "h": "1. Ausräumen.",
+     "sub": "Christbaum in den Keller, Kartons weg. Was bleibt, gehört zur Behandlung."
+    },
+    {
+     "typ": "foto",
+     "bild": "c",
+     "h": "2. Fotografieren.",
+     "sub": "Bei Tageslicht, Vorhänge auf. Zeig den ganzen Raum und die Ausstattung."
+    },
+    {
+     "typ": "text",
+     "h": "3. Preis festlegen.",
+     "bloecke": [
+      [
+       "Kosten ausrechnen",
+       "Was kostet dich der Raum im Monat?"
+      ],
+      [
+       "Vergleichen",
+       "Was verlangen andere Salons in deiner Stadt?"
+      ],
+      [
+       "Auswahl geben",
+       "Stunde, Tag oder Monat: So passt es für mehr Profis."
+      ]
+     ]
+    },
+    {
+     "typ": "text",
+     "h": "4. Regeln klären.",
+     "liste": [
+      "Wann ist der Raum frei?",
+      "Was ist inklusive?",
+      "Wer putzt?",
+      "Wie kommt man hinein?"
+     ]
+    },
+    {
+     "typ": "ende",
+     "bild": "raum",
+     "h": "Was steckt gerade in deinem Raum?",
+     "sub": "Schreib’s uns. Christbaum zählt."
+    }
+   ],
+   "text_reel": "„Der Raum ist komplett frei.“ Also fast. 🎄📦🦩\n\nAus der Abstellkammer kann wieder ein Arbeitsplatz werden: ausräumen, Fotos machen, inserieren. Registrieren und inserieren ist auf BeautySpaceBooking kostenlos.\n\n👉 beautyspacebooking.com/de\n\nWas steckt in deinem freien Raum? Ehrlich.\n\nVideo und Musik mit KI erstellt.\n\n#KosmetikraumVermieten #Kosmetikstudio #SalonInhaberin",
+   "text_karussell": "Ausräumen, fotografieren, Preis festlegen, Regeln klären. 👉\n\nSpeichere dir die Liste, falls dein zweiter Raum gerade als Lager dient. Registrieren und inserieren ist auf BeautySpaceBooking kostenlos.\n\n👉 beautyspacebooking.com/de\n\nWas steckt gerade in deinem Raum?\n\nBilder mit KI erstellt.\n\n#KosmetikraumVermieten #SalonInhaberin #BeautyBusiness"
+  },
+  "en": {
+   "hook": "“The room is<br>completely empty.”",
+   "schluss": "Room to spare?<br>List it for free.",
+   "ablauf": [
+    "“The room is<br>completely empty.”",
+    "What’s hiding in<br>your spare room?",
+    "Room to spare?<br>List it for free.",
+    "Room to spare?<br>List it for free."
+   ],
+   "folien": [
+    {
+     "typ": "cover",
+     "bild": "a",
+     "h": "From storage room to rental room",
+     "sub": "In 4 steps."
+    },
+    {
+     "typ": "foto",
+     "bild": "b",
+     "h": "1. Clear it out.",
+     "sub": "Christmas tree to the basement, boxes gone. Only what a treatment needs stays."
+    },
+    {
+     "typ": "foto",
+     "bild": "c",
+     "h": "2. Take photos.",
+     "sub": "Daylight, curtains open. Show the whole room and the equipment."
+    },
+    {
+     "typ": "text",
+     "h": "3. Set your price.",
+     "bloecke": [
+      [
+       "Do the maths",
+       "What does the room cost you per month?"
+      ],
+      [
+       "Compare",
+       "What do other salons in your city charge?"
+      ],
+      [
+       "Offer options",
+       "Hour, day or month: that suits more professionals."
+      ]
+     ]
+    },
+    {
+     "typ": "text",
+     "h": "4. Agree the rules.",
+     "liste": [
+      "When is the room available?",
+      "What’s included?",
+      "Who cleans?",
+      "How do people get in?"
+     ]
+    },
+    {
+     "typ": "ende",
+     "bild": "raum",
+     "h": "What’s in your spare room right now?",
+     "sub": "Tell us. Christmas trees count."
+    }
+   ],
+   "text_reel": "“The room is completely empty.” Well, almost. 🎄📦🦩\n\nA storage room can be a workspace again: clear it out, take photos, list it. Signing up and listing are free on BeautySpaceBooking.\n\n👉 beautyspacebooking.com/en\n\nWhat’s hiding in your spare room? Be honest.\n\nVideo and music made with AI.\n\n#SalonOwner #TreatmentRoom #BeautySalon",
+   "text_karussell": "Clear out, take photos, set a price, agree the rules. 👉\n\nSave the list if your second room is currently a storage room. Signing up and listing are free on BeautySpaceBooking.\n\n👉 beautyspacebooking.com/en\n\nWhat’s in your spare room right now?\n\nImages made with AI.\n\n#SalonOwner #TreatmentRoom #BeautyBusiness"
+  },
+  "es": {
+   "hook": "«La cabina está<br>totalmente libre.»",
+   "schluss": "¿Cabina libre?<br>Publícala gratis.",
+   "ablauf": [
+    "«La cabina está<br>totalmente libre.»",
+    "¿Y qué se esconde<br>en tu cabina libre?",
+    "¿Cabina libre?<br>Publícala gratis.",
+    "¿Cabina libre?<br>Publícala gratis."
+   ],
+   "folien": [
+    {
+     "typ": "cover",
+     "bild": "a",
+     "h": "De trastero a cabina de alquiler",
+     "sub": "En 4 pasos."
+    },
+    {
+     "typ": "foto",
+     "bild": "b",
+     "h": "1. Vaciar.",
+     "sub": "El árbol de Navidad, al trastero. Las cajas, fuera. Solo se queda lo necesario."
+    },
+    {
+     "typ": "foto",
+     "bild": "c",
+     "h": "2. Hacer fotos.",
+     "sub": "Con luz natural y cortinas abiertas. Enseña toda la cabina y el equipamiento."
+    },
+    {
+     "typ": "text",
+     "h": "3. Fijar el precio.",
+     "bloecke": [
+      [
+       "Calcula",
+       "¿Cuánto te cuesta la cabina al mes?"
+      ],
+      [
+       "Compara",
+       "¿Qué cobran otros salones de tu ciudad?"
+      ],
+      [
+       "Da opciones",
+       "Por horas, días o meses: encaja con más profesionales."
+      ]
+     ]
+    },
+    {
+     "typ": "text",
+     "h": "4. Aclarar las normas.",
+     "liste": [
+      "¿Cuándo está libre?",
+      "¿Qué está incluido?",
+      "¿Quién limpia?",
+      "¿Cómo se entra?"
+     ]
+    },
+    {
+     "typ": "ende",
+     "bild": "raum",
+     "h": "¿Qué hay ahora en tu cabina?",
+     "sub": "Cuéntanos. El árbol de Navidad cuenta."
+    }
+   ],
+   "text_reel": "«La cabina está totalmente libre.» Bueno, casi. 🎄📦🦩\n\nUn trastero puede volver a ser un espacio de trabajo: vacía, haz fotos y publica. En BeautySpaceBooking, registrarte y publicar es gratis.\n\n👉 beautyspacebooking.com/es\n\n¿Qué se esconde en tu cabina libre? Sé sincera.\n\nVídeo y música creados con IA.\n\n#AlquilerDeCabina #CentroDeEstética #SalónDeBelleza",
+   "text_karussell": "Vaciar, hacer fotos, fijar el precio y aclarar las normas. 👉\n\nGuarda la lista si tu segunda cabina ahora mismo es un trastero. En BeautySpaceBooking, registrarte y publicar es gratis.\n\n👉 beautyspacebooking.com/es\n\n¿Qué hay ahora en tu cabina?\n\nImágenes creadas con IA.\n\n#AlquilerDeCabina #CentroDeEstética #NegocioBeauty"
+  },
+  "pl": {
+   "hook": "„Gabinet jest<br>całkiem wolny.”",
+   "schluss": "Wolny gabinet?<br>Dodaj go bezpłatnie.",
+   "ablauf": [
+    "„Gabinet jest<br>całkiem wolny.”",
+    "A co kryje Twój<br>wolny gabinet?",
+    "Wolny gabinet?<br>Dodaj go bezpłatnie.",
+    "Wolny gabinet?<br>Dodaj go bezpłatnie."
+   ],
+   "folien": [
+    {
+     "typ": "cover",
+     "bild": "a",
+     "h": "Ze schowka w gabinet na wynajem",
+     "sub": "W 4 krokach."
+    },
+    {
+     "typ": "foto",
+     "bild": "b",
+     "h": "1. Opróżnij.",
+     "sub": "Choinka do piwnicy, kartony precz. Zostaje tylko to, co potrzebne do zabiegów."
+    },
+    {
+     "typ": "foto",
+     "bild": "c",
+     "h": "2. Zrób zdjęcia.",
+     "sub": "Przy świetle dziennym, z odsłoniętym oknem. Pokaż cały gabinet i wyposażenie."
+    },
+    {
+     "typ": "text",
+     "h": "3. Ustal cenę.",
+     "bloecke": [
+      [
+       "Policz koszty",
+       "Ile kosztuje Cię gabinet miesięcznie?"
+      ],
+      [
+       "Porównaj",
+       "Ile biorą inne salony w Twoim mieście?"
+      ],
+      [
+       "Daj wybór",
+       "Godzina, dzień lub miesiąc: to pasuje większej liczbie osób."
+      ]
+     ]
+    },
+    {
+     "typ": "text",
+     "h": "4. Ustal zasady.",
+     "liste": [
+      "Kiedy gabinet jest wolny?",
+      "Co jest w cenie?",
+      "Kto sprząta?",
+      "Jak wejść do środka?"
+     ]
+    },
+    {
+     "typ": "ende",
+     "bild": "raum",
+     "h": "Co teraz stoi w Twoim gabinecie?",
+     "sub": "Napisz nam. Choinka też się liczy."
+    }
+   ],
+   "text_reel": "„Gabinet jest całkiem wolny.” No, prawie. 🎄📦🦩\n\nSchowek może znów być miejscem pracy: opróżnij, zrób zdjęcia, dodaj ogłoszenie. Rejestracja i ogłoszenie na BeautySpaceBooking są bezpłatne.\n\n👉 beautyspacebooking.com/pl\n\nCo kryje Twój wolny gabinet? Szczerze.\n\nWideo i muzyka stworzone przez AI.\n\n#WynajemGabinetu #SalonKosmetyczny #BranżaBeauty",
+   "text_karussell": "Opróżnij, zrób zdjęcia, ustal cenę i zasady. 👉\n\nZapisz listę, jeśli Twój drugi gabinet służy teraz za schowek. Rejestracja i ogłoszenie na BeautySpaceBooking są bezpłatne.\n\n👉 beautyspacebooking.com/pl\n\nCo teraz stoi w Twoim gabinecie?\n\nZdjęcia stworzone przez AI.\n\n#WynajemGabinetu #SalonKosmetyczny #BiznesBeauty"
+  }
+ }
+}

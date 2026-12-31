@@ -35,6 +35,7 @@ Alles Wichtige muss lesbar sein, ohne dass jemand den Beitrag antippt.
 - Rohvideos ohne Schrift (`quellen/szene.mp4`) immer aufheben.
 
 - Nichts Abgeschnittenes und keine leeren Flächen (Wunsch des Inhabers vom 30.12.): Handy-Ansichten und Fotos füllen immer das ganze Bild (1080x1920), Schild an der üblichen Stelle darüber. Keine halben Handys, halben Karten auf Karussell-Folien oder halben Buchstaben neben dem Schild. Neben dem Profil-Ausschnitt immer auch das ganze Bild ansehen.
+- `node werkzeug/handy.js <tag> ""` nimmt die Startseite auf und blendet Zeilen aus, die das Schild nur halb verdecken würde. Dort steht „Registrieren und inserieren ist kostenlos“ (geprüft 31.12.), das darf man schreiben. In `ablauf` zeigt `"typ":"bild","bild":"raum"` ein Bild als Vollbild, `formate` legt dafür 9:16 fest.
 
 ## Inhalt
 - Reel: insgesamt 10 Sekunden (Wunsch des Inhabers vom 30.12.: 4 bis 5 Sekunden Szene sind zu kurz, man versteht das Thema nicht). Aufbau: 0 bis 4 s Problem, 4 bis 6 s trockener Blick in die Kamera mit Frage an den Zuschauer, 6 bis 10 s Lösung klar gezeigt (Handy-Ansicht oder Angebot). Muss ohne Ton verständlich sein: was man nur hört, zusätzlich als Sprechblase zeigen. Die Pointe nie abschneiden. Vorlage: `ablauf`, `dauer`, `blase`, `musik_ab` in 2027-01-01/paket.json. Köpfe und Handlung in der oberen Hälfte bis Mitte, unten Platz für das Schild.
@@ -50,6 +51,7 @@ Alles Wichtige muss lesbar sein, ohne dass jemand den Beitrag antippt.
 - 30.12.: Kaktus im Friseurstuhl; 5 Zeichen, dass dein Business aus dem Wohnzimmer rausmuss
 - 31.12.: Bügelbrett statt Liege; 3 Vorsätze für 2027
 - 01.01.: Radiowerbung platzt in die Massage; Welche Musik passt zu deinem Salon (Ruhig, Modern, Barber). Englisch dafür am 02.01. (Reel) und 03.01. (Karussell) um 09:30 einplanen, Dateien liegen in 2027-01-01/en.
+- 02.01.: „Der Raum ist komplett frei“ (Lawine aus dem Abstellraum, Christbaum, Flamingo); Vom Abstellraum zum Mietraum in 4 Schritten. Englisch dafür am 04.01. (Reel) und 05.01. (Karussell) um 09:30 einplanen, Dateien liegen in 2027-01-02/en.
 
 ## Vorgemerkt: Salon-Musik (Wunsch des Inhabers vom 29.12.2026, am 01.01.2027 umgesetzt, weitere Ideen unten)
 Neue Funktion auf der Webseite, online unter beautyspacebooking.com/<sprache>/music und auf der Startseite.
