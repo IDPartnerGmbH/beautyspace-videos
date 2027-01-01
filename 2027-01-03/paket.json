@@ -1,0 +1,106 @@
+{
+ "dauer": 10,
+ "schild_oben": 245,
+ "video": "Vertical 9:16 photorealistic comedy scene, 10 seconds, one continuous static wide full-length shot in a tiny, overcrowded, cosy living room. From the very first frame it is obvious that the room is far too small for a workout: a sofa, an armchair, a coffee table pushed aside, a floor lamp and a big plant leave almost no free floor. On the left, squeezed between the armchair and the wall, stands a cheerful personal trainer, a woman in her thirties in a lime green sports top and black leggings with a ponytail. In the middle stands her client, a tall slightly clumsy man in his fifties in a plain grey t-shirt and black shorts, concentrated. In front of him on the floor lies a round dog bed with a calm medium-sized brown dog in it. The trainer claps and with a wide encouraging gesture shows him to step forward. The man proudly takes one huge lunge step forward and his front foot lands right inside the dog bed next to the dog. The dog is not touched and not hurt, it just lifts its head. The man freezes in the deep lunge, wobbling slightly, the trainer's smile freezes. In the last three seconds nobody moves and the man, the trainer and the dog all slowly turn their heads and look straight into the camera, completely deadpan. All human faces stay clearly visible in the upper half of the frame, below the top quarter, which shows only the plain wall. The dog and the dog bed are in the middle of the frame, clearly visible, slightly above the vertical centre line of the lower half. The bottom quarter shows only carpet. Warm daylight, graphite, beige and lime green colours. Only natural sounds: clapping, a creaking floor, a small puzzled dog sound. No dialogue, no music, no text, no logos, no pictures with writing, no captions.",
+ "bilder": {
+  "a": "A large lime green exercise ball wearing a neat dark grey necktie sits on a simple wooden chair in the middle of an empty bright fitness studio, like a nervous applicant waiting for a job interview, a small black briefcase standing on the floor next to the chair. Comical still life, photorealistic. The ball has no face. Chair, ball and briefcase are in the lower half of the picture, the upper half shows only a calm bright wall.",
+  "b": "A large lime green exercise ball wearing a neat dark grey necktie stands in front of a big studio mirror on a light wooden floor, as if checking its tie before an interview, its reflection clearly visible. Comical still life, photorealistic. The ball has no face. Ball in the centre of the picture, space above.",
+  "c": "A large lime green exercise ball wearing a loosened dark grey necktie lies bored in a deck chair in the middle of an empty sunny fitness studio, a cup of coffee on the floor next to it. Comical still life, photorealistic. The ball has no face. Deck chair in the centre of the picture, space above.",
+  "d": "Empty bright training room with light wooden floor in warm afternoon sunlight; a small black briefcase with a dark grey necktie laid over it stands alone in the middle of the floor. Photorealistic, nobody in the picture."
+ },
+ "sprachen": {
+  "de": {
+   "texte": [
+    [
+     0,
+     3.2,
+     "Personal Training<br>im Wohnzimmer.",
+     68
+    ],
+    [
+     3.2,
+     6.6,
+     "„Und jetzt ein großer<br>Schritt nach vorn.“",
+     64
+    ],
+    [
+     6.6,
+     10,
+     "Zeit für einen<br>richtigen Raum.<small>Neu in Wien und ganz Österreich</small>",
+     74
+    ]
+   ],
+   "folien": [
+    {
+     "typ": "cover",
+     "bild": "a",
+     "pos": "50% 100%",
+     "px": 62,
+     "oben": 85,
+     "h": "Dein Studio sucht einen Nebenjob",
+     "sub": "Hier ist seine Bewerbung."
+    },
+    {
+     "typ": "foto",
+     "bild": "b",
+     "nr": "1",
+     "h": "Meine Stärken",
+     "sub": "Groß, hell und immer pünktlich.",
+     "pos": "50% 55%"
+    },
+    {
+     "typ": "foto",
+     "bild": "c",
+     "nr": "2",
+     "h": "Meine Schwäche",
+     "sub": "Am Nachmittag liege ich nur herum.",
+     "pos": "50% 55%"
+    },
+    {
+     "typ": "text",
+     "bloecke": [
+      [
+       "3",
+       "Wann ich Zeit habe",
+       "Von 13 bis 16 Uhr. Am Abend habe ich schon Kurse."
+      ],
+      [
+       "4",
+       "Was ich verdienen will",
+       "Das entscheidet meine Chefin. Keine Provision auf Buchungen."
+      ]
+     ]
+    },
+    {
+     "typ": "text",
+     "bloecke": [
+      [
+       "5",
+       "Wann ich anfangen kann",
+       "Sobald mein Inserat online ist."
+      ],
+      [
+       "🎁",
+       "6 Monate gratis",
+       "Für die ersten 20 Inserate mit Code START6. Danach 9,99 € + USt. pro Monat."
+      ]
+     ]
+    },
+    {
+     "typ": "ende",
+     "bild": "d",
+     "h": "Was kann dein Studio besonders gut?",
+     "sub": "Schreib es in die Kommentare.",
+     "px": 50,
+     "pos": "50% 85%"
+    }
+   ],
+   "text_reel": "Der Hund hat nichts gesagt. Aber wir haben es alle gehört. 🐶\n\nSchick das jemandem, der schon einmal zwischen Sofa und Couchtisch trainiert hat.\n\n💪 Du bist Trainerin oder Trainer und brauchst mehr Platz? Auf trainingsraummieten.at findest du künftig Räume, die du stundenweise mietest. Wir haben gerade erst gestartet, in Wien und in ganz Österreich. Registriere dich kostenlos und sei von Anfang an dabei.\n\n👉 trainingsraummieten.at\n\nWas stand dir beim Training schon im Weg?\n\nVideo mit KI erstellt.\n\n#PersonalTrainer #PersonalTraining #HomeWorkout #Trainerleben #Österreich",
+   "text_karussell": "Würdest du dein Studio einstellen? 💼\n\nEs hätte am Nachmittag noch Zeit. Vermiete die leeren Stunden an Trainerinnen und Trainer. Zeiten, Preis und Regeln bestimmst du. Keine Provision auf Buchungen.\n\n🎁 Die ersten 20 Inserate: 6 Monate gratis mit Code START6. Danach 9,99 € + USt. pro Monat. In der Gratis-Zeit kostenlos kündbar, danach mit 30 Tagen Frist zum Monatsende. (Stand 1.1.2027)\n\n🚀 Neu in Wien und in ganz Österreich.\n\n👉 trainingsraummieten.at\n\nKennst du ein Studio, das einen Nebenjob brauchen könnte? Schick ihm diesen Beitrag.\n\nBilder mit KI erstellt.\n\n#StudioVermieten #TrainingsraumVermieten #Studioleitung #Yogastudio #Österreich"
+  }
+ },
+ "oben_strecken": [
+  270,
+  394
+ ]
+}

@@ -35,8 +35,9 @@ Vor jeder Videoerzeugung aufschreiben und prüfen:
 6. Lustige Reels: Werbung nur im letzten Schild. Angebot und Preise gehören in die Texte unter dem Beitrag, in Karussells und Kurzclips.
 Nach der Erzeugung: Ist die Geschichte ohne Erklärung verständlich? Wenn nicht, einmal neu, sonst Termin frei lassen.
 
+- Das Schild darf die Pointe nie verdecken. `schild_oben` verschieben; ist oben nur Wand oder Himmel, mit `"oben_strecken":[270,394]` die Szene nach unten rücken.
+
 ### Drehbücher auf Vorrat
-- B (Trainer): Personal Training im winzigen Wohnzimmer. Kunde macht einen Ausfallschritt und steht mit einem Fuß im Hundekorb, der Hund schaut in die Kamera. Texte: Personal Training im Wohnzimmer. / „Und jetzt ein großer Schritt nach vorn.“ / Zeit für einen richtigen Raum.
 - C (Studios): Studiobesitzer schleicht auf Zehenspitzen durch das leere Studio und deckt die Kettlebells mit einer Decke zu. Texte: Pssst. Um 14 Uhr schläft unser Studio. / (nur Webadresse) / Weck es auf. Vermiete die leeren Stunden.
 
 - Zielgruppen abwechseln: Studios mit leeren Stunden und Trainer. Solange keine Räume online sind, mehr für Studios.
@@ -73,3 +74,4 @@ Nach der Erzeugung: Ist die Geschichte ohne Erklärung verständlich? Wenn nicht
 - 31.12.: Reel Letzter Kurs 2026, einziger Teilnehmer ist ein Saugroboter (Studios); Karussell 5 Vorsätze für Trainer 2027 (Trainer)
 - 1.1.2027: Reel Gruppe drückt sich am Fenster eines leeren Studios die Nase platt, „Schick das deinem Studio“ (Trainer); Karussell 6 Monate gratis inserieren mit START6 in 4 Schritten (Studios)
 - 2.1.2027: Reel Training im Schneesturm, „Nächstes Mal mit Dach“ (Trainer); Karussell 5 Ausreden, warum dein Studio leer steht (Studios)
+- 3.1.2027: Reel Personal Training im Wohnzimmer mit Hund (Trainer); Karussell Dein Studio sucht einen Nebenjob, Bewerbung mit Gymnastikball (Studios)

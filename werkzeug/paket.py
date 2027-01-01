@@ -32,7 +32,10 @@ subprocess.run(["node",f"{W}/paket.js",D],check=True)
 def reel(l):
     t=J["sprachen"][l];d=DAUER;X=t.get("texte") or [[0,2.2],[5,7]]
     frei="*".join(f"not(gte(t,{x[0]})*lt(t,{x[1]}))" for x in X)
-    f="[0:v]scale=1080:1920:flags=lanczos[v];[v][1:v]overlay=enable='"+frei+"'[o0]"
+    V="[0:v]scale=1080:1920:flags=lanczos[v]"
+    if J.get("oben_strecken"):  # [von,auf] Pixel: ruhige Flaeche oben strecken, Szene rutscht nach unten
+        q,z=J["oben_strecken"]; V=f"[0:v]scale=1080:1920:flags=lanczos,split[p][q];[p]crop=1080:{q}:0:0,scale=1080:{z}[p1];[q]crop=1080:{1920-z}:0:{q}[q1];[p1][q1]vstack,setsar=1[v]"
+    f=V+";[v][1:v]overlay=enable='"+frei+"'[o0]"
     for i,x in enumerate(X): f+=f";[o{i}][{i+2}:v]overlay=enable='gte(t,{x[0]})*lt(t,{x[1]})'[o{i+1}]"
     e=sum([["-loop","1","-t",str(d),"-i",f"{K}/{l}-{x}.png"] for x in ["u"]+[f"t{i}" for i in range(len(X))]],[])
     subprocess.run(["ffmpeg","-v","error","-y","-i",f"{K}/szene.mp4"]+e+["-filter_complex",f,"-map",f"[o{len(X)}]","-map","0:a?","-t",str(d),"-c:v","libx264","-crf","18","-preset","veryfast","-pix_fmt","yuv420p","-c:a","aac","-movflags","+faststart",f"{D}/{l}/reel.mp4"],check=True)
