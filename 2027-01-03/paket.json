@@ -1,0 +1,301 @@
+{
+ "dauer": 10,
+ "musik_ab": 6.6,
+ "formate": {
+  "raum": "9:16"
+ },
+ "blase": {
+  "x": 60,
+  "y": 290,
+  "w": 520
+ },
+ "ablauf": [
+  {
+   "von": 0,
+   "bis": 5,
+   "typ": "schild"
+  },
+  {
+   "von": 3,
+   "bis": 5,
+   "typ": "blase"
+  },
+  {
+   "von": 5,
+   "bis": 6.6,
+   "typ": "schild"
+  },
+  {
+   "von": 6.6,
+   "bis": 8.3,
+   "typ": "bild",
+   "bild": "raum"
+  },
+  {
+   "von": 8.3,
+   "bis": 10.1,
+   "typ": "handy"
+  }
+ ],
+ "video": "Vertical 9:16 photorealistic comedy scene, 7 seconds, one continuous static wide shot on the top-floor landing of an old European apartment building with a stone staircase. On the left a closed wooden apartment door, on the right the top of the stairs. First 2 seconds: a mobile nail technician in her thirties in a dark green coat arrives up the last steps from the right, absurdly overloaded: a folded white table under one arm, a large desk lamp around her neck, a small stool strapped to her back, a big beauty suitcase in her hand, a bag over each shoulder. She is out of breath and stops beside the door. At second 2.3 the door on the left opens inwards and a client in her fifties in a cosy pink bathrobe and a towel turban looks out, surprised, then raises both hands apologetically with an awkward smile, mouth closed. By second 4.3 the nail technician slowly turns her head and looks straight into the camera completely deadpan, breathing heavily, and keeps looking until the end. Both faces are at the same height just above the middle of the frame, about 40 percent from the top, with plain empty wall above their heads. The lower third shows only floor, suitcase and legs. Soft daylight, warm neutral colours with blush and green accents. Only natural sounds: footsteps, panting, rattling, a door opening. No dialogue, no speech, no music, no text, no door numbers, no logos, no captions.",
+ "bilder": {
+  "a": "A mobile nail technician in her thirties in a dark green coat stands on the pavement next to an open car boot full of beauty bags, a folded white table and a desk lamp, hands on hips, amused tired smile. No readable licence plate. Her whole head clearly visible.",
+  "b": "A woman packs small nail polish bottles without labels, towels and a nail lamp into a large open beauty suitcase on a wooden floor at home, seen from the side.",
+  "c": "A nail technician sets up a small folding table with a desk lamp in a stranger's cosy living room, sofa behind her, she looks for a power socket holding the lamp plug in her hand, slightly amused.",
+  "raum": "A bright, tidy manicure workstation in a small European beauty salon, camera pulled back so the whole scene is visible: one white manicure table with a desk lamp, one complete blush chair on each side, both chairs fully inside the frame with space around them, a shelf with plain unlabelled bottles, a plant and a large window, nobody in the picture. The tabletop, lamp and chair backs are exactly in the vertical middle of the frame or higher; the lower 35 percent of the picture shows only table legs and plain wooden floor."
+ },
+ "sprachen": {
+  "de": {
+   "hook": "Mobile Nägel. 4. Stock.<br>Kein Lift.",
+   "schluss": "Miete einen Platz,<br>der schon steht.",
+   "ablauf": [
+    "Mobile Nägel. 4. Stock.<br>Kein Lift.",
+    "Oh. Das war<br>doch morgen?",
+    "Wie viel schleppst du<br>zu jedem Termin?",
+    "Miete einen Platz,<br>der schon steht.",
+    "Miete einen Platz,<br>der schon steht."
+   ],
+   "folien": [
+    {
+     "typ": "cover",
+     "bild": "a",
+     "h": "1 Stunde Nägel. Und der Rest?",
+     "sub": "Was mobile Termine wirklich dauern."
+    },
+    {
+     "typ": "foto",
+     "bild": "b",
+     "h": "Vor dem Termin",
+     "sub": "Packen, einladen, fahren, Parkplatz suchen. Bezahlt wird davon meist nichts."
+    },
+    {
+     "typ": "foto",
+     "bild": "c",
+     "h": "Beim Termin",
+     "sub": "Hochtragen, aufbauen, Steckdose suchen. Und am Ende alles wieder zurück."
+    },
+    {
+     "typ": "text",
+     "h": "Rechne selbst nach.",
+     "liste": [
+      "Minuten fürs Packen",
+      "Minuten für die Fahrt, hin und zurück",
+      "Minuten für Auf- und Abbau",
+      "Mal Termine pro Woche"
+     ]
+    },
+    {
+     "typ": "text",
+     "h": "Was passt zu dir?",
+     "bloecke": [
+      [
+       "Mobil passt",
+       "Wenn deine Kundinnen nicht aus dem Haus können oder du selten Termine hast."
+      ],
+      [
+       "Ein Platz passt",
+       "Wenn du mehrere Termine am Tag hast und sie lieber nacheinander machst."
+      ]
+     ]
+    },
+    {
+     "typ": "ende",
+     "bild": "raum",
+     "h": "Mobil, fester Platz oder beides?",
+     "sub": "Schreib’s uns in die Kommentare."
+    }
+   ],
+   "text_reel": "Tisch, Lampe, Hocker, Koffer. 4. Stock. Und dann: „Das war doch morgen?“ 🫠\n\nWenn du nicht mehr alles schleppen willst: Auf BeautySpaceBooking findest du Arbeitsplätze stundenweise, tageweise oder monatlich. Was dort schon steht, siehst du im Inserat.\n\n👉 beautyspacebooking.com/de\n\nWas war dein schlimmstes Stiegenhaus?\n\nVideo und Musik mit KI erstellt.\n\n#MobileNageldesignerin #Nageldesignerin #BeautySelbstständig",
+   "text_karussell": "1 Stunde Nägel, und was kommt noch dazu? 👉\n\nRechne deine Woche einmal ehrlich durch und speichere dir die Liste. Mobil arbeiten kann genau richtig sein. Ein fester Platz auch.\n\nArbeitsplätze findest du hier:\n👉 beautyspacebooking.com/de\n\nMobil, fester Platz oder beides?\n\nBilder mit KI erstellt.\n\n#MobileNageldesignerin #Nageldesignerin #ManiküreplatzMieten"
+  },
+  "en": {
+   "hook": "Mobile nails. 4th floor.<br>No lift.",
+   "schluss": "Rent a space that’s<br>already set up.",
+   "ablauf": [
+    "Mobile nails. 4th floor.<br>No lift.",
+    "Oh. Wasn’t that<br>tomorrow?",
+    "How much do you carry<br>to every appointment?",
+    "Rent a space that’s<br>already set up.",
+    "Rent a space that’s<br>already set up."
+   ],
+   "folien": [
+    {
+     "typ": "cover",
+     "bild": "a",
+     "h": "1 hour of nails. And the rest?",
+     "sub": "What mobile appointments really take."
+    },
+    {
+     "typ": "foto",
+     "bild": "b",
+     "h": "Before the appointment",
+     "sub": "Packing, loading, driving, finding a parking spot. Mostly unpaid."
+    },
+    {
+     "typ": "foto",
+     "bild": "c",
+     "h": "At the appointment",
+     "sub": "Carry it up, set it up, find a socket. Then pack it all up again."
+    },
+    {
+     "typ": "text",
+     "h": "Do your own maths.",
+     "liste": [
+      "Minutes for packing",
+      "Minutes for driving, there and back",
+      "Minutes for setting up and packing up",
+      "Times appointments per week"
+     ]
+    },
+    {
+     "typ": "text",
+     "h": "What suits you?",
+     "bloecke": [
+      [
+       "Mobile works",
+       "If your clients can’t leave home or you only have a few appointments."
+      ],
+      [
+       "A fixed space works",
+       "If you have several appointments a day and want them back to back."
+      ]
+     ]
+    },
+    {
+     "typ": "ende",
+     "bild": "raum",
+     "h": "Mobile, fixed space or both?",
+     "sub": "Tell us in the comments."
+    }
+   ],
+   "text_reel": "Table, lamp, stool, suitcase. 4th floor. And then: “Wasn’t that tomorrow?” 🫠\n\nTired of carrying everything? On BeautySpaceBooking you’ll find workspaces by the hour, day or month. Each listing shows what’s already there.\n\n👉 beautyspacebooking.com/en\n\nWhat was your worst staircase?\n\nVideo and music made with AI.\n\n#MobileNailTech #NailTechLife #BeautyBusiness",
+   "text_karussell": "1 hour of nails, and what comes on top? 👉\n\nDo the maths for your week and save the list. Going mobile can be exactly right. So can a fixed space.\n\nFind workspaces here:\n👉 beautyspacebooking.com/en\n\nMobile, fixed space or both?\n\nImages made with AI.\n\n#MobileNailTech #NailTech #BeautyBusiness"
+  },
+  "es": {
+   "hook": "Uñas a domicilio.<br>4.º sin ascensor.",
+   "schluss": "Alquila un puesto<br>ya montado.",
+   "ablauf": [
+    "Uñas a domicilio.<br>4.º sin ascensor.",
+    "Ay. ¿No era<br>mañana?",
+    "¿Cuánto cargas<br>en cada cita?",
+    "Alquila un puesto<br>ya montado.",
+    "Alquila un puesto<br>ya montado."
+   ],
+   "folien": [
+    {
+     "typ": "cover",
+     "bild": "a",
+     "h": "1 hora de uñas. ¿Y el resto?",
+     "sub": "Lo que de verdad dura una cita a domicilio."
+    },
+    {
+     "typ": "foto",
+     "bild": "b",
+     "h": "Antes de la cita",
+     "sub": "Preparar, cargar, conducir, buscar aparcamiento. Casi nunca se cobra."
+    },
+    {
+     "typ": "foto",
+     "bild": "c",
+     "h": "En la cita",
+     "sub": "Subirlo todo, montar, buscar un enchufe. Y al final, recogerlo otra vez."
+    },
+    {
+     "typ": "text",
+     "h": "Haz tus cuentas.",
+     "liste": [
+      "Minutos para preparar la maleta",
+      "Minutos de viaje, ida y vuelta",
+      "Minutos para montar y recoger",
+      "Por el número de citas a la semana"
+     ]
+    },
+    {
+     "typ": "text",
+     "h": "¿Qué va contigo?",
+     "bloecke": [
+      [
+       "A domicilio encaja",
+       "Si tus clientas no pueden salir de casa o tienes pocas citas."
+      ],
+      [
+       "Un puesto fijo encaja",
+       "Si tienes varias citas al día y las prefieres seguidas."
+      ]
+     ]
+    },
+    {
+     "typ": "ende",
+     "bild": "raum",
+     "h": "¿A domicilio, puesto fijo o las dos?",
+     "sub": "Cuéntanos en los comentarios."
+    }
+   ],
+   "text_reel": "Mesa, lámpara, taburete, maleta. 4.º sin ascensor. Y entonces: «¿No era mañana?» 🫠\n\n¿Cansada de cargar con todo? En BeautySpaceBooking encuentras espacios de trabajo por horas, días o meses. En cada anuncio ves lo que ya hay.\n\n👉 beautyspacebooking.com/es\n\n¿Cuál ha sido tu peor escalera?\n\nVídeo y música creados con IA.\n\n#UñasADomicilio #Manicurista #AutónomasBeauty",
+   "text_karussell": "1 hora de uñas, ¿y qué más se suma? 👉\n\nHaz las cuentas de tu semana y guarda la lista. Trabajar a domicilio puede ser lo ideal. Un puesto fijo, también.\n\nEncuentra espacios de trabajo aquí:\n👉 beautyspacebooking.com/es\n\n¿A domicilio, puesto fijo o las dos?\n\nImágenes creadas con IA.\n\n#UñasADomicilio #Manicurista #NegocioBeauty"
+  },
+  "pl": {
+   "hook": "Paznokcie z dojazdem.<br>4. piętro, bez windy.",
+   "schluss": "Wynajmij gotowe<br>stanowisko.",
+   "ablauf": [
+    "Paznokcie z dojazdem.<br>4. piętro, bez windy.",
+    "Oj. To nie<br>miało być jutro?",
+    "Ile dźwigasz<br>na każdą wizytę?",
+    "Wynajmij gotowe<br>stanowisko.",
+    "Wynajmij gotowe<br>stanowisko."
+   ],
+   "folien": [
+    {
+     "typ": "cover",
+     "bild": "a",
+     "h": "Godzina paznokci. A reszta?",
+     "sub": "Ile naprawdę trwa wizyta z dojazdem."
+    },
+    {
+     "typ": "foto",
+     "bild": "b",
+     "h": "Przed wizytą",
+     "sub": "Pakowanie, ładowanie, dojazd, szukanie parkingu. Zwykle nikt za to nie płaci."
+    },
+    {
+     "typ": "foto",
+     "bild": "c",
+     "h": "Na wizycie",
+     "sub": "Wnieść, rozłożyć, znaleźć gniazdko. A na koniec wszystko z powrotem."
+    },
+    {
+     "typ": "text",
+     "h": "Policz to u siebie.",
+     "liste": [
+      "Minuty na pakowanie",
+      "Minuty na dojazd, w obie strony",
+      "Minuty na rozkładanie i składanie",
+      "Razy liczba wizyt w tygodniu"
+     ]
+    },
+    {
+     "typ": "text",
+     "h": "Co pasuje do Ciebie?",
+     "bloecke": [
+      [
+       "Dojazd pasuje",
+       "Gdy klientki nie mogą wyjść z domu albo masz mało wizyt."
+      ],
+      [
+       "Stałe miejsce pasuje",
+       "Gdy masz kilka wizyt dziennie i wolisz je jedna po drugiej."
+      ]
+     ]
+    },
+    {
+     "typ": "ende",
+     "bild": "raum",
+     "h": "Dojazd, stałe miejsce czy jedno i drugie?",
+     "sub": "Napisz nam w komentarzu."
+    }
+   ],
+   "text_reel": "Stolik, lampa, taboret, walizka. 4. piętro. A potem: „To nie miało być jutro?” 🫠\n\nMasz dość dźwigania? Na BeautySpaceBooking znajdziesz miejsca pracy na godziny, dni lub miesiące. W ogłoszeniu widać, co już jest na miejscu.\n\n👉 beautyspacebooking.com/pl\n\nJaka była Twoja najgorsza klatka schodowa?\n\nWideo i muzyka stworzone przez AI.\n\n#PaznokcieZDojazdem #StylistkaPaznokci #BranżaBeauty",
+   "text_karussell": "Godzina paznokci, a co jeszcze dochodzi? 👉\n\nPolicz swój tydzień i zapisz listę. Praca z dojazdem może być idealna. Stałe miejsce też.\n\nMiejsca pracy znajdziesz tutaj:\n👉 beautyspacebooking.com/pl\n\nDojazd, stałe miejsce czy jedno i drugie?\n\nZdjęcia stworzone przez AI.\n\n#PaznokcieZDojazdem #StylistkaPaznokci #BiznesBeauty"
+  }
+ }
+}

@@ -29,6 +29,7 @@ Alles Wichtige muss lesbar sein, ohne dass jemand den Beitrag antippt.
 - Drei Schilder nacheinander (Aufhänger, Frage, Lösung). Je höchstens 2 kurze Zeilen, der erste Satz nennt das Thema. Meldet das Werkzeug ZU LANG, kürzen.
 - Titelbild immer bewusst setzen: `videoCoverMilliseconds` 1000 bei lustigen Reels (erster Satz), bei Werbung und Kundenstimmen eine Stelle im letzten Teil mit dem Angebot.
 - Szenen so beschreiben, dass Gesichter und das Lustige über 1200 Pixel liegen, also im oberen und mittleren Teil. Das Schild darf sie nicht verdecken.
+- Kommt der Witz erst später, das Titelbild auf diese Stelle setzen (03.01.: 3600, mit Sprechblase). Im Schlussbild `raum` muss das Wichtige (Tisch, Liege) über dem Schild liegen. KI-Fotos auf dunkle Ränder prüfen und zuschneiden.
 - Karussell: Webadresse steht auf der ersten Folie unter der Überschrift, Rand mindestens 80 Pixel.
 - Vor dem Einplanen `kontrolle-reel-*.jpg` ansehen (zeigt genau den Profil-Ausschnitt in Handygröße).
 - Beiträge zu einem echten Inserat: am Schluss mindestens 1,5 Sekunden echtes Foto mit was, wo, Preis, Webadresse. Erst wenn der Inhaber die Nutzung der Vermieterfotos bestätigt hat.
@@ -52,6 +53,7 @@ Alles Wichtige muss lesbar sein, ohne dass jemand den Beitrag antippt.
 - 31.12.: Bügelbrett statt Liege; 3 Vorsätze für 2027
 - 01.01.: Radiowerbung platzt in die Massage; Welche Musik passt zu deinem Salon (Ruhig, Modern, Barber). Englisch dafür am 02.01. (Reel) und 03.01. (Karussell) um 09:30 einplanen, Dateien liegen in 2027-01-01/en.
 - 02.01.: „Der Raum ist komplett frei“ (Lawine aus dem Abstellraum, Christbaum, Flamingo); Vom Abstellraum zum Mietraum in 4 Schritten. Englisch dafür am 04.01. (Reel) und 05.01. (Karussell) um 09:30 einplanen, Dateien liegen in 2027-01-02/en.
+- 03.01.: Mobile Nageldesignerin mit Riesengepäck im 4. Stock, „Das war doch morgen?“; 1 Stunde Nägel. Und der Rest? (mobil oder fester Platz). Englisch dafür am 06.01. (Reel, Titelbild 3600) und 07.01. (Karussell) um 09:30 einplanen, Dateien liegen in 2027-01-03/en.
 
 ## Vorgemerkt: Salon-Musik (Wunsch des Inhabers vom 29.12.2026, am 01.01.2027 umgesetzt, weitere Ideen unten)
 Neue Funktion auf der Webseite, online unter beautyspacebooking.com/<sprache>/music und auf der Startseite.
