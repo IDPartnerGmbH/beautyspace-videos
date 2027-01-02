@@ -38,7 +38,8 @@ Nach der Erzeugung: Ist die Geschichte ohne Erklärung verständlich? Wenn nicht
 - Das Schild darf die Pointe nie verdecken. `schild_oben` verschieben; ist oben nur Wand oder Himmel, mit `"oben_strecken":[270,394]` die Szene nach unten rücken.
 
 ### Drehbücher auf Vorrat
-- C (Studios): Studiobesitzer schleicht auf Zehenspitzen durch das leere Studio und deckt die Kettlebells mit einer Decke zu. Texte: Pssst. Um 14 Uhr schläft unser Studio. / (nur Webadresse) / Weck es auf. Vermiete die leeren Stunden.
+- D (Trainer): Trainer schleppt im Stiegenhaus Matten, großen Ball und Hanteln in den fünften Stock, der Ball hüpft ihm davon. Texte: „Ich komme zu dir nach Hause“, hat er gesagt. / Fünfter Stock. Ohne Lift. / Nächstes Mal treffen wir uns im Studio.
+- E (Studios): Yogalehrerin begrüßt strahlend ihren Nachmittagskurs, es sitzen nur Zimmerpflanzen auf den Matten. Texte: Kurs um 14 Uhr. Alle sind da. / „Und jetzt tief einatmen.“ / Vermiete die leeren Stunden.
 
 - Zielgruppen abwechseln: Studios mit leeren Stunden und Trainer. Solange keine Räume online sind, mehr für Studios.
 - Botschaft zum Start: „Wir haben gerade gestartet, in Wien und in ganz Österreich. Warte nicht.“ Nicht so tun, als gäbe es schon Räume zum Buchen.
@@ -67,6 +68,7 @@ Nach der Erzeugung: Ist die Geschichte ohne Erklärung verständlich? Wenn nicht
 - Echte Bildschirmaufnahmen vom Inhaber, keine KI. Immer „Beispielansicht mit Musterdaten“. Keine Beispielpreise, keine graue Karte, keine fremden Marken (Kalender-Knöpfe) zeigen.
 - Nur zeigen, was wirklich so funktioniert.
 - Fertig und eingeplant: zeiten-freigeben 30.12., text-hilfe 31.12., buchungen 1.1., firmendaten 2.1., assistent 3.1., vertrag 4.1.
+- Noch offene Themen aus den Aufnahmen: Fotos hochladen und Hauptfoto wählen (Teil 4); Buchungsart wählen, Stunde bis Monat (Teil 5); Wochentage und Pausen einstellen (Teil 5); prüfen und veröffentlichen (Teil 6). Beispielpreise nicht zeigen.
 
 ## Bisherige Ideen (nicht wiederholen)
 - 29.12.: Reel Kurs mit Gymnastikbällen (Studios); Karussell 5 Zeichen, dass du einen Trainingsraum brauchst (Trainer)
@@ -75,3 +77,4 @@ Nach der Erzeugung: Ist die Geschichte ohne Erklärung verständlich? Wenn nicht
 - 1.1.2027: Reel Gruppe drückt sich am Fenster eines leeren Studios die Nase platt, „Schick das deinem Studio“ (Trainer); Karussell 6 Monate gratis inserieren mit START6 in 4 Schritten (Studios)
 - 2.1.2027: Reel Training im Schneesturm, „Nächstes Mal mit Dach“ (Trainer); Karussell 5 Ausreden, warum dein Studio leer steht (Studios)
 - 3.1.2027: Reel Personal Training im Wohnzimmer mit Hund (Trainer); Karussell Dein Studio sucht einen Nebenjob, Bewerbung mit Gymnastikball (Studios)
+- 4.1.2027: Reel Das schlafende Studio, Hanteln unter der Decke (Studios); Karussell Was Trainer sagen und was es wirklich heißt (Trainer)

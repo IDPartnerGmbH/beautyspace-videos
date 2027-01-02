@@ -1,0 +1,101 @@
+{
+ "dauer": 10,
+ "schild_oben": 245,
+ "video": "Vertical 9:16 photorealistic comedy scene, 10 seconds, one continuous static wide full-length shot with a completely fixed camera in a bright empty fitness studio with a light wooden floor in soft afternoon light. The top 40 percent of the frame shows only a plain calm light wall, nothing else. All action happens in the lower 60 percent. On the floor in the foreground stands a neat row of five black kettlebells, all lovingly tucked in under one small soft lime green blanket up to their handles, with a little white pillow beneath them, like sleeping babies; this is visible from the very first frame. A studio owner, a man in his fifties with a short grey beard, in a plain dark grey sweater and black trousers, wearing thick grey socks, tiptoes very carefully and exaggeratedly quietly from the left towards the kettlebells, one finger on his lips. He bends down tenderly and gently pulls the blanket up a little, lovingly pats one kettlebell. Then he notices the camera, slowly straightens up next to the row of kettlebells and in the last three seconds stands still, looks straight into the camera, deadly serious, and holds his finger to his lips asking for silence. His whole head always stays below the top 40 percent of the frame. Graphite, white and lime green colours. Only natural sounds: quiet room, soft creaking floor, a gentle shhh. No dialogue, no music, no text, no logos, no clock, no captions.",
+ "bilder": {
+  "a": "A cheerful personal trainer, a woman in her thirties in a lime green sports top and black leggings with a ponytail, stands with an innocent wide smile holding up two fingers; beside her on the floor an exhausted sweaty man in a plain grey t-shirt lies flat on his back on a dark mat with arms spread out. Bright fitness studio. Comical, photorealistic. Both people are in the lower half of the picture, heads below the vertical middle; the upper half shows only a calm bright wall. The hand has exactly five fingers.",
+  "b": "A group of four exhausted adults in plain black and grey sportswear in a plank position on dark mats on a wooden studio floor, trembling, sweaty, desperate faces looking towards the camera. Bright studio, comical, photorealistic. Faces in the centre of the picture.",
+  "c": "A male personal trainer in his forties in a plain black t-shirt stands in a bright studio, embarrassed, scratching his head and looking up thoughtfully as if he had lost count, while behind him two sweaty adults in squat position stare at him in horror. Comical, photorealistic. Faces in the centre of the picture with space above.",
+  "d": "A personal trainer, a woman in her thirties in a lime green sports top and black leggings, stands on a quiet city pavement in front of a plain house wall, loaded with far too much equipment: rolled mats under both arms, a big exercise ball, resistance bands around her neck, looking a little lost but friendly into the camera. Comical, photorealistic. Her face is in the centre of the picture with space above. No signs, no writing."
+ },
+ "sprachen": {
+  "de": {
+   "texte": [
+    [
+     0,
+     3.3,
+     "Pssst. Um 14 Uhr<br>schläft unser Studio.",
+     66
+    ],
+    [
+     3.3,
+     6.6,
+     "Die Hanteln schlafen<br>auch schon.",
+     66
+    ],
+    [
+     6.6,
+     10,
+     "Weck dein<br>Studio auf.<small>Vermiete die leeren Stunden.</small>",
+     62
+    ]
+   ],
+   "folien": [
+    {
+     "typ": "cover",
+     "bild": "a",
+     "pos": "50% 100%",
+     "px": 62,
+     "oben": 560,
+     "h": "Was Trainer sagen",
+     "sub": "Und was es wirklich heißt."
+    },
+    {
+     "typ": "foto",
+     "bild": "b",
+     "nr": "1",
+     "h": "„Gleich geschafft!“",
+     "sub": "Wir sind bei der Hälfte.",
+     "pos": "50% 55%"
+    },
+    {
+     "typ": "text",
+     "bloecke": [
+      [
+       "2",
+       "„Nur noch zwei!“",
+       "Es werden sechs."
+      ],
+      [
+       "3",
+       "„Heute machen wir es locker.“",
+       "Nimm dir morgen nichts vor."
+      ]
+     ]
+    },
+    {
+     "typ": "foto",
+     "bild": "c",
+     "nr": "4",
+     "h": "„Ich zähle mit.“",
+     "sub": "Ich habe mich verzählt. Noch einmal von vorn.",
+     "pos": "50% 50%"
+    },
+    {
+     "typ": "foto",
+     "bild": "d",
+     "nr": "5",
+     "h": "„Ich suche noch einen Raum.“",
+     "sub": "Bitte hilf mir.",
+     "pos": "50% 45%"
+    },
+    {
+     "typ": "text",
+     "bloecke": [
+      [
+       "?",
+       "Welchen Satz sagst du immer?",
+       "Schreib ihn in die Kommentare. Und schick das deiner Trainerin oder deinem Trainer."
+      ]
+     ]
+    }
+   ],
+   "text_reel": "Bitte leise kommentieren. 🤫\n\nSchick das jemandem, dessen Studio auch Mittagsschlaf macht.\n\nZwischen den Kursen ist es bei dir still? Vermiete genau diese Stunden an Trainerinnen und Trainer. Zeiten, Preis und Regeln bestimmst du. Keine Provision auf Buchungen.\n\n🎁 Die ersten 20 Inserate: 6 Monate gratis mit Code START6. Danach 9,99 € + USt. pro Monat. In der Gratis-Zeit kostenlos kündbar, danach mit 30 Tagen Frist zum Monatsende. (Stand 2.1.2027)\n\n🚀 Neu in Wien und in ganz Österreich.\n\n👉 trainingsraummieten.at\n\nUm wie viel Uhr schläft dein Studio?\n\nVideo mit KI erstellt.\n\n#StudioVermieten #TrainingsraumVermieten #Studioleitung #Kettlebell #Österreich",
+   "text_karussell": "„Nur noch zwei!“ Wir alle wissen, was das heißt. 😅\n\nWelchen Satz hörst oder sagst du ständig? Schreib ihn in die Kommentare und schick den Beitrag deiner Trainerin oder deinem Trainer.\n\n💪 Und falls du wirklich noch einen Raum suchst: Auf trainingsraummieten.at findest du künftig Trainingsräume, die du stundenweise mietest. Wir haben gerade erst gestartet, in Wien und in ganz Österreich. Registriere dich kostenlos und sei von Anfang an dabei.\n\n👉 trainingsraummieten.at\n\nBilder mit KI erstellt.\n\n#PersonalTrainer #Trainerleben #Gruppentraining #FitnessHumor #Österreich"
+  }
+ },
+ "oben_strecken": [
+  270,
+  420
+ ]
+}
