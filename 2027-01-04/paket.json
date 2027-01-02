@@ -1,0 +1,329 @@
+{
+ "dauer": 10,
+ "musik_ab": 6.6,
+ "formate": {
+  "raum": "9:16"
+ },
+ "blase": {
+  "x": 60,
+  "y": 290,
+  "w": 520
+ },
+ "ablauf": [
+  {
+   "von": 0,
+   "bis": 5,
+   "typ": "schild"
+  },
+  {
+   "von": 2.6,
+   "bis": 5,
+   "typ": "blase"
+  },
+  {
+   "von": 5,
+   "bis": 6.6,
+   "typ": "schild"
+  },
+  {
+   "von": 6.6,
+   "bis": 8.3,
+   "typ": "bild",
+   "bild": "raum"
+  },
+  {
+   "von": 8.3,
+   "bis": 10.1,
+   "typ": "handy"
+  }
+ ],
+ "video": "Vertical 9:16 photorealistic comedy scene, 7 seconds, one continuous static wide shot in a small cosy European home kitchen. On the right a hairdresser in her thirties in a dark green apron stands behind a seated adult client with long wet brown hair and a blush hairdressing cape, and cuts the hair with scissors. On the left, at the same small kitchen table right next to them, sits a man in his forties in a light grey sweater with a bowl of soup, his face clearly visible. First 2 seconds: the hairdresser happily snips, a few strands fly, the man lifts his spoon. At second 2.3 he stops and slowly pulls one very long brown hair out of his soup with two fingers, holding it up high. The hairdresser and the client freeze and look at the hair with an embarrassed expression. By second 4.3 the man turns his head and looks straight into the camera completely deadpan, still holding up the long hair, and keeps looking until the end. All faces are between 30 and 50 percent from the top of the frame, with plain empty wall above the man's head. The lower third shows only the table front, chair legs and hair on the floor. Soft daylight, warm neutral colours with blush and green accents. Only natural sounds: scissors snipping, spoon on the bowl, then silence. No dialogue, no speech, no music, no text, no logos, no captions.",
+ "bilder": {
+  "a": "A friendly self-employed hairdresser in her thirties with a dark green apron stands in a small bright hair salon next to an empty styling chair, holding a small notebook and a pen, looking curious. Her whole head clearly visible. No text anywhere.",
+  "b": "A tidy hairdressing workstation in a bright small salon: styling chair, mirror, trolley with plain combs, brushes and a hair dryer, folded towels, a backwash basin in the background, nobody in the picture.",
+  "c": "A hairdresser in her thirties unlocks the glass door of a small salon in the early morning light with a key, a bag over her shoulder, seen from the side, no signs or lettering on the door.",
+  "raum": "A bright, tidy hairdressing workstation in a small European hair salon, camera pulled back so the whole scene is visible: one complete blush styling chair in front of a large round mirror, a shelf with plain unlabelled bottles, a plant and a window, nobody in the picture. The seat and backrest of the chair are entirely in the upper 60 percent of the frame; the lower 35 percent of the picture shows only the chair base and plain wooden floor."
+ },
+ "sprachen": {
+  "de": {
+   "hook": "Haare schneiden<br>in der Küche.",
+   "schluss": "Miete einen Stuhl.<br>Im echten Salon.",
+   "ablauf": [
+    "Haare schneiden<br>in der Küche.",
+    "Ein Haar in<br>meiner Suppe?",
+    "Wo schneidest du<br>gerade Haare?",
+    "Miete einen Stuhl.<br>Im echten Salon.",
+    "Miete einen Stuhl.<br>Im echten Salon."
+   ],
+   "folien": [
+    {
+     "typ": "cover",
+     "bild": "a",
+     "h": "Friseurstuhl mieten: 8 Fragen vorab",
+     "sub": "Damit es keine Überraschungen gibt."
+    },
+    {
+     "typ": "foto",
+     "bild": "b",
+     "h": "Was ist dabei?",
+     "liste": [
+      "Handtücher, Föhn, Waschplatz?",
+      "Welche Produkte darf ich nutzen?"
+     ]
+    },
+    {
+     "typ": "foto",
+     "bild": "c",
+     "h": "Wann kann ich hinein?",
+     "liste": [
+      "Bekomme ich einen Schlüssel?",
+      "Gehen auch Abende und Samstage?"
+     ]
+    },
+    {
+     "typ": "text",
+     "h": "Was kostet es wirklich?",
+     "liste": [
+      "Gilt der Preis pro Stunde, Tag oder Monat?",
+      "Kommen Strom oder Reinigung dazu?",
+      "Gibt es eine Kaution?",
+      "Wie lange ist die Kündigungsfrist?"
+     ]
+    },
+    {
+     "typ": "text",
+     "h": "Erst testen, dann bleiben.",
+     "bloecke": [
+      [
+       "Klein anfangen",
+       "Miete zuerst einen Tag, wenn der Salon das anbietet."
+      ],
+      [
+       "Alles aufschreiben",
+       "Zeiten, Preis und Regeln gehören in eine schriftliche Vereinbarung."
+      ]
+     ]
+    },
+    {
+     "typ": "ende",
+     "bild": "raum",
+     "h": "Welche Frage fehlt dir noch?",
+     "sub": "Schreib sie uns in die Kommentare.",
+     "pos": "50% 45%"
+    }
+   ],
+   "text_reel": "Heute gibt’s Suppe. Mit Einlage. 🍜✂️\n\nHaare schneiden geht auch ohne Küchentisch: Auf BeautySpaceBooking findest du Friseurplätze in echten Salons, je nach Inserat stundenweise, tageweise oder monatlich.\n\n👉 beautyspacebooking.com/de\n\nWo hast du schon Haare geschnitten? Erzähl!\n\nVideo und Musik mit KI erstellt.\n\n#Friseurin #StuhlmieteFriseur #FriseurSelbstständig",
+   "text_karussell": "Acht Fragen, bevor du einen Friseurstuhl mietest. 👉\n\nSpeichere dir die Liste für deine nächste Besichtigung.\n\nFriseurplätze findest du hier:\n👉 beautyspacebooking.com/de\n\nWelche Frage würdest du noch stellen?\n\nBilder mit KI erstellt.\n\n#Stuhlmiete #Friseurin #FriseurSelbstständig"
+  },
+  "en": {
+   "hook": "Cutting hair<br>in the kitchen.",
+   "schluss": "Rent a chair.<br>In a real salon.",
+   "ablauf": [
+    "Cutting hair<br>in the kitchen.",
+    "A hair in<br>my soup?",
+    "Where are you<br>cutting hair right now?",
+    "Rent a chair.<br>In a real salon.",
+    "Rent a chair.<br>In a real salon."
+   ],
+   "folien": [
+    {
+     "typ": "cover",
+     "bild": "a",
+     "h": "Renting a salon chair: 8 questions first",
+     "sub": "So there are no surprises later."
+    },
+    {
+     "typ": "foto",
+     "bild": "b",
+     "h": "What’s included?",
+     "liste": [
+      "Towels, hair dryer, backwash?",
+      "Which products can I use?"
+     ]
+    },
+    {
+     "typ": "foto",
+     "bild": "c",
+     "h": "When can I get in?",
+     "liste": [
+      "Do I get a key?",
+      "Are evenings and Saturdays OK?"
+     ]
+    },
+    {
+     "typ": "text",
+     "h": "What does it really cost?",
+     "liste": [
+      "Is the price per hour, day or month?",
+      "Are power or cleaning extra?",
+      "Is there a deposit?",
+      "How much notice do I give?"
+     ]
+    },
+    {
+     "typ": "text",
+     "h": "Try it first, then stay.",
+     "bloecke": [
+      [
+       "Start small",
+       "Rent a single day first if the salon offers it."
+      ],
+      [
+       "Write it down",
+       "Times, price and rules belong in a written agreement."
+      ]
+     ]
+    },
+    {
+     "typ": "ende",
+     "bild": "raum",
+     "h": "Which question is missing?",
+     "sub": "Tell us in the comments.",
+     "pos": "50% 45%"
+    }
+   ],
+   "text_reel": "Soup of the day. Now with extra topping. 🍜✂️\n\nYou can cut hair without the kitchen table: on BeautySpaceBooking you’ll find hairdressing chairs in real salons, by the hour, day or month depending on the listing.\n\n👉 beautyspacebooking.com/en\n\nWhere’s the oddest place you’ve cut hair?\n\nVideo and music made with AI.\n\n#Hairdresser #ChairRental #FreelanceHairstylist",
+   "text_karussell": "Eight questions to ask before you rent a salon chair. 👉\n\nSave the list for your next viewing.\n\nFind hairdressing chairs here:\n👉 beautyspacebooking.com/en\n\nWhat else would you ask?\n\nImages made with AI.\n\n#ChairRental #Hairdresser #FreelanceHairstylist"
+  },
+  "es": {
+   "hook": "Cortar el pelo<br>en la cocina.",
+   "schluss": "Alquila un sillón.<br>En un salón de verdad.",
+   "ablauf": [
+    "Cortar el pelo<br>en la cocina.",
+    "¿Un pelo en<br>mi sopa?",
+    "¿Dónde cortas<br>el pelo ahora?",
+    "Alquila un sillón.<br>En un salón de verdad.",
+    "Alquila un sillón.<br>En un salón de verdad."
+   ],
+   "folien": [
+    {
+     "typ": "cover",
+     "bild": "a",
+     "h": "Alquilar un sillón: 8 preguntas antes",
+     "sub": "Para que luego no haya sorpresas."
+    },
+    {
+     "typ": "foto",
+     "bild": "b",
+     "h": "¿Qué incluye?",
+     "liste": [
+      "¿Toallas, secador, lavacabezas?",
+      "¿Qué productos puedo usar?"
+     ]
+    },
+    {
+     "typ": "foto",
+     "bild": "c",
+     "h": "¿Cuándo puedo entrar?",
+     "liste": [
+      "¿Me dan una llave?",
+      "¿También tardes y sábados?"
+     ]
+    },
+    {
+     "typ": "text",
+     "h": "¿Cuánto cuesta de verdad?",
+     "liste": [
+      "¿El precio es por hora, día o mes?",
+      "¿La luz o la limpieza van aparte?",
+      "¿Hay que dejar fianza?",
+      "¿Con cuánto tiempo aviso si me voy?"
+     ]
+    },
+    {
+     "typ": "text",
+     "h": "Primero prueba, luego quédate.",
+     "bloecke": [
+      [
+       "Empieza poco a poco",
+       "Alquila primero un solo día, si el salón lo ofrece."
+      ],
+      [
+       "Ponlo por escrito",
+       "Horarios, precio y normas, en un acuerdo por escrito."
+      ]
+     ]
+    },
+    {
+     "typ": "ende",
+     "bild": "raum",
+     "h": "¿Qué pregunta falta?",
+     "sub": "Escríbela en los comentarios.",
+     "pos": "50% 45%"
+    }
+   ],
+   "text_reel": "Hoy hay sopa. Con tropezones. 🍜✂️\n\nSe puede cortar el pelo sin la mesa de la cocina: en BeautySpaceBooking encuentras puestos de peluquería en salones de verdad, por horas, días o meses según el anuncio.\n\n👉 beautyspacebooking.com/es\n\n¿Cuál es el sitio más raro donde has cortado el pelo?\n\nVídeo y música creados con IA.\n\n#Peluquera #AlquilerDeSillón #PeluqueríaAutónoma",
+   "text_karussell": "Ocho preguntas antes de alquilar un sillón de peluquería. 👉\n\nGuarda la lista para tu próxima visita.\n\nEncuentra puestos de peluquería aquí:\n👉 beautyspacebooking.com/es\n\n¿Qué más preguntarías tú?\n\nImágenes creadas con IA.\n\n#AlquilerDeSillón #Peluquera #PeluqueríaAutónoma"
+  },
+  "pl": {
+   "hook": "Strzyżenie<br>w kuchni.",
+   "schluss": "Wynajmij fotel.<br>W prawdziwym salonie.",
+   "ablauf": [
+    "Strzyżenie<br>w kuchni.",
+    "Włos w mojej<br>zupie?",
+    "A Ty gdzie teraz<br>strzyżesz?",
+    "Wynajmij fotel.<br>W prawdziwym salonie.",
+    "Wynajmij fotel.<br>W prawdziwym salonie."
+   ],
+   "folien": [
+    {
+     "typ": "cover",
+     "bild": "a",
+     "h": "Wynajem fotela: 8 pytań na start",
+     "sub": "Żeby potem nie było niespodzianek."
+    },
+    {
+     "typ": "foto",
+     "bild": "b",
+     "h": "Co jest w cenie?",
+     "liste": [
+      "Ręczniki, suszarka, myjka?",
+      "Z jakich produktów mogę korzystać?"
+     ]
+    },
+    {
+     "typ": "foto",
+     "bild": "c",
+     "h": "Kiedy mogę wejść?",
+     "liste": [
+      "Czy dostanę klucz?",
+      "Czy wieczory i soboty też?"
+     ]
+    },
+    {
+     "typ": "text",
+     "h": "Ile to naprawdę kosztuje?",
+     "liste": [
+      "Cena za godzinę, dzień czy miesiąc?",
+      "Czy prąd lub sprzątanie są osobno?",
+      "Czy jest kaucja?",
+      "Jaki jest okres wypowiedzenia?"
+     ]
+    },
+    {
+     "typ": "text",
+     "h": "Najpierw próba, potem decyzja.",
+     "bloecke": [
+      [
+       "Zacznij od małego",
+       "Wynajmij najpierw jeden dzień, jeśli salon to oferuje."
+      ],
+      [
+       "Zapisz ustalenia",
+       "Godziny, cena i zasady powinny być w umowie na piśmie."
+      ]
+     ]
+    },
+    {
+     "typ": "ende",
+     "bild": "raum",
+     "h": "Jakiego pytania brakuje?",
+     "sub": "Napisz nam w komentarzu.",
+     "pos": "50% 45%"
+    }
+   ],
+   "text_reel": "Dziś zupa. Z wkładką. 🍜✂️\n\nMożna strzyc bez kuchennego stołu: na BeautySpaceBooking znajdziesz stanowiska fryzjerskie w prawdziwych salonach, zależnie od ogłoszenia na godziny, dni lub miesiące.\n\n👉 beautyspacebooking.com/pl\n\nGdzie najdziwniej zdarzyło Ci się strzyc?\n\nWideo i muzyka stworzone przez AI.\n\n#Fryzjerka #WynajemFotela #BranżaBeauty",
+   "text_karussell": "Osiem pytań, zanim wynajmiesz fotel fryzjerski. 👉\n\nZapisz listę przed kolejnym oglądaniem salonu.\n\nStanowiska fryzjerskie znajdziesz tutaj:\n👉 beautyspacebooking.com/pl\n\nO co jeszcze warto zapytać?\n\nZdjęcia stworzone przez AI.\n\n#WynajemFotela #Fryzjerka #SalonFryzjerski"
+  }
+ }
+}

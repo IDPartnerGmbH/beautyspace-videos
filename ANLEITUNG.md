@@ -54,6 +54,7 @@ Alles Wichtige muss lesbar sein, ohne dass jemand den Beitrag antippt.
 - 01.01.: Radiowerbung platzt in die Massage; Welche Musik passt zu deinem Salon (Ruhig, Modern, Barber). Englisch dafür am 02.01. (Reel) und 03.01. (Karussell) um 09:30 einplanen, Dateien liegen in 2027-01-01/en.
 - 02.01.: „Der Raum ist komplett frei“ (Lawine aus dem Abstellraum, Christbaum, Flamingo); Vom Abstellraum zum Mietraum in 4 Schritten. Englisch dafür am 04.01. (Reel) und 05.01. (Karussell) um 09:30 einplanen, Dateien liegen in 2027-01-02/en.
 - 03.01.: Mobile Nageldesignerin mit Riesengepäck im 4. Stock, „Das war doch morgen?“; 1 Stunde Nägel. Und der Rest? (mobil oder fester Platz). Englisch dafür am 06.01. (Reel, Titelbild 3600) und 07.01. (Karussell) um 09:30 einplanen, Dateien liegen in 2027-01-03/en.
+- 04.01.: Haare schneiden in der Küche, Haar in der Suppe; Friseurstuhl mieten: 8 Fragen vorab. Englisch dafür am 08.01. (Reel, Titelbild 4200) und 09.01. (Karussell) um 09:30 einplanen, Dateien liegen in 2027-01-04/en.
 
 ## Vorgemerkt: Salon-Musik (Wunsch des Inhabers vom 29.12.2026, am 01.01.2027 umgesetzt, weitere Ideen unten)
 Neue Funktion auf der Webseite, online unter beautyspacebooking.com/<sprache>/music und auf der Startseite.
